@@ -1,0 +1,161 @@
+side,id,group,beta,kept_percent
+item,14,frequent,none,20
+item,14,frequent,40,50
+item,89,frequent,none,0
+item,89,frequent,40,40
+item,99,frequent,none,40
+item,99,frequent,40,50
+item,177,frequent,none,10
+item,177,frequent,40,60
+item,218,frequent,none,40
+item,218,frequent,40,50
+item,618,frequent,none,10
+item,618,frequent,40,80
+item,768,frequent,none,20
+item,768,frequent,40,30
+item,786,frequent,none,30
+item,786,frequent,40,60
+item,941,frequent,none,30
+item,941,frequent,40,10
+item,986,frequent,none,10
+item,986,frequent,40,70
+item,5336,infrequent,none,20
+item,5336,infrequent,40,70
+item,6655,infrequent,none,30
+item,6655,infrequent,40,30
+item,7091,infrequent,none,50
+item,7091,infrequent,40,40
+item,7246,infrequent,none,30
+item,7246,infrequent,40,60
+item,7762,infrequent,none,40
+item,7762,infrequent,40,60
+item,8663,infrequent,none,10
+item,8663,infrequent,40,80
+item,8815,infrequent,none,30
+item,8815,infrequent,40,40
+item,9244,infrequent,none,30
+item,9244,infrequent,40,40
+item,9324,infrequent,none,30
+item,9324,infrequent,40,40
+item,9685,infrequent,none,20
+item,9685,infrequent,40,70
+user,41088,Part 1 target users,none,40
+user,41088,Part 1 target users,40,50
+user,18853,Part 1 target users,none,10
+user,18853,Part 1 target users,40,30
+user,17134,Part 1 target users,none,20
+user,17134,Part 1 target users,40,50
+user,5897,Part 1 target users,none,50
+user,5897,Part 1 target users,40,60
+user,27077,Part 1 target users,none,0
+user,27077,Part 1 target users,40,10
+user,53380,Part 1 target users,none,30
+user,53380,Part 1 target users,40,50
+user,746,Part 1 target users,none,0
+user,746,Part 1 target users,40,40
+user,8975,Part 1 target users,none,0
+user,8975,Part 1 target users,40,50
+user,41832,Part 1 target users,none,10
+user,41832,Part 1 target users,40,20
+user,11713,Part 1 target users,none,20
+user,11713,Part 1 target users,40,50
+user,41168,Part 1 target users,none,0
+user,41168,Part 1 target users,40,30
+user,46815,Part 1 target users,none,0
+user,46815,Part 1 target users,40,40
+user,41632,Part 1 target users,none,10
+user,41632,Part 1 target users,40,60
+user,39316,Part 1 target users,none,30
+user,39316,Part 1 target users,40,30
+user,14236,Part 1 target users,none,30
+user,14236,Part 1 target users,40,30
+user,35074,Part 1 target users,none,0
+user,35074,Part 1 target users,40,10
+user,6562,Part 1 target users,none,10
+user,6562,Part 1 target users,40,40
+user,747,Part 1 target users,none,50
+user,747,Part 1 target users,40,30
+user,48023,Part 1 target users,none,0
+user,48023,Part 1 target users,40,0
+user,35971,Part 1 target users,none,10
+user,35971,Part 1 target users,40,30
+user,12686,Part 1 target users,none,0
+user,12686,Part 1 target users,40,30
+user,7491,Part 1 target users,none,30
+user,7491,Part 1 target users,40,40
+user,1228,Part 1 target users,none,10
+user,1228,Part 1 target users,40,40
+user,51152,Part 1 target users,none,40
+user,51152,Part 1 target users,40,40
+user,43333,Part 1 target users,none,20
+user,43333,Part 1 target users,40,50
+user,1095,Part 1 target users,none,0
+user,1095,Part 1 target users,40,10
+user,19504,Part 1 target users,none,10
+user,19504,Part 1 target users,40,20
+user,49538,Part 1 target users,none,10
+user,49538,Part 1 target users,40,0
+user,41833,Part 1 target users,none,30
+user,41833,Part 1 target users,40,30
+user,51820,Part 1 target users,none,50
+user,51820,Part 1 target users,40,60
+user,52785,Part 1 target users,none,50
+user,52785,Part 1 target users,40,50
+user,34940,Part 1 target users,none,20
+user,34940,Part 1 target users,40,10
+user,8753,Part 1 target users,none,20
+user,8753,Part 1 target users,40,60
+user,30631,Part 1 target users,none,10
+user,30631,Part 1 target users,40,30
+user,37904,Part 1 target users,none,20
+user,37904,Part 1 target users,40,40
+user,20523,Part 1 target users,none,20
+user,20523,Part 1 target users,40,50
+user,35072,Part 1 target users,none,20
+user,35072,Part 1 target users,40,10
+user,1919,Part 1 target users,none,10
+user,1919,Part 1 target users,40,40
+user,17469,Part 1 target users,none,20
+user,17469,Part 1 target users,40,50
+user,30237,Part 1 target users,none,20
+user,30237,Part 1 target users,40,60
+user,36974,Part 1 target users,none,10
+user,36974,Part 1 target users,40,30
+user,6034,Part 1 target users,none,10
+user,6034,Part 1 target users,40,40
+user,7089,Part 1 target users,none,0
+user,7089,Part 1 target users,40,20
+user,21580,Part 1 target users,none,20
+user,21580,Part 1 target users,40,30
+user,30984,Part 1 target users,none,10
+user,30984,Part 1 target users,40,30
+user,29461,Part 1 target users,none,30
+user,29461,Part 1 target users,40,50
+user,2732,Part 1 target users,none,10
+user,2732,Part 1 target users,40,10
+user,9858,Part 1 target users,none,10
+user,9858,Part 1 target users,40,30
+user,26622,Part 1 target users,none,10
+user,26622,Part 1 target users,40,50
+user,30065,Part 1 target users,none,20
+user,30065,Part 1 target users,40,60
+user,49749,Part 1 target users,none,30
+user,49749,Part 1 target users,40,40
+user,42819,Part 1 target users,none,10
+user,42819,Part 1 target users,40,30
+user,3307,Part 1 target users,none,0
+user,3307,Part 1 target users,40,30
+user,34571,Part 1 target users,none,10
+user,34571,Part 1 target users,40,50
+user,8497,Part 1 target users,none,20
+user,8497,Part 1 target users,40,20
+user,12434,Part 1 target users,none,20
+user,12434,Part 1 target users,40,40
+user,4562,Part 1 target users,none,30
+user,4562,Part 1 target users,40,30
+user,35328,Part 1 target users,none,10
+user,35328,Part 1 target users,40,30
+user,15489,Part 1 target users,none,10
+user,15489,Part 1 target users,40,60
+user,20568,Part 1 target users,none,0
+user,20568,Part 1 target users,40,40

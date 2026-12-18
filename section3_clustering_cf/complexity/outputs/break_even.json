@@ -1,0 +1,12 @@
+{
+  "offline_seconds_strict": 2.337294145,
+  "offline_seconds_relaxed": 3.001045315,
+  "online_seconds_per_user_global": 0.1838182419,
+  "online_seconds_per_user_strict": 0.06170062105,
+  "online_seconds_per_user_relaxed": 0.220490784,
+  "strict_saving_seconds_per_user": 0.12211762094999999,
+  "strict_break_even_users": 19.13969603090274,
+  "relaxed_extra_seconds_per_user_vs_global": 0.036672542000000016,
+  "relaxed_break_even_users": null,
+  "note": "break-even = offline cost / per-user online saving; None = never repaid (no saving)"
+}

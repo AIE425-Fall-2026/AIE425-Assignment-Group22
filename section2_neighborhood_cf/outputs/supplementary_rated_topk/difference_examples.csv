@@ -1,0 +1,4 @@
+user_id,book_id,rating,popularity_group,user_item_specific,n_item_specific,user_user_list,n_user_list,item_prediction,item_contributors,difference,user_error,item_error,user_train_ratings,user_rating_std,item_train_ratings,median_common_raters_items,large,gain
+20913,8815,5,infrequent,3.617407815,8,,0,4.858041887,6,1.240634072,1.382592185,0.1419581126,55,0.9200351333,59,4.5,True,1.240634072
+31279,99,4,frequent,3.806943203,13,3.833831306,2,4.977646624,20,1.170703421,0.193056797,0.9776466239,55,0.5111550267,2851,163,True,-0.7845898269
+7123,99,2,frequent,2.11645305,40,2.389917334,6,3.340311581,20,1.223858531,0.1164530498,1.340311581,93,0.8180696558,2851,46,True,-1.223858531

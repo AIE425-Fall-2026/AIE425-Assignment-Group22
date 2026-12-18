@@ -1,0 +1,10 @@
+{
+  "total_ratings": 5976479,
+  "unique_users": 53424,
+  "unique_items": 10000,
+  "mean": 3.9198655261735214,
+  "median": 4.0,
+  "std_sample": 0.9910868103700793,
+  "min": 1,
+  "max": 5
+}

@@ -1,0 +1,5 @@
+case,C_global,C_cluster,reduction_percent,factor,handling
+normal,10,4,60,2.5,defined
+one user,0,0,,,undefined: C_global = 0 (fewer than two users)
+all singleton clusters,10,0,100,inf,C_cluster = 0 (every cluster has at most one user): factor is infinite
+no clustering effect (K=1),10,10,0,1,defined

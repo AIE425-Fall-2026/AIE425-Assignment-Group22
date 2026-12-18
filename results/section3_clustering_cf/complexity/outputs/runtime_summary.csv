@@ -1,0 +1,4 @@
+system,split,target_users,repetitions,statistic,similarity_seconds,similarity_min,similarity_max,cross_cluster_search_seconds,cross_cluster_search_min,cross_cluster_search_max,preparation_seconds,preparation_min,preparation_max,prediction_seconds,prediction_min,prediction_max,online_total_seconds,online_total_min,online_total_max,online_total_seconds_per_user
+global,test,60,5,median,6.951654518,6.836576455,7.137841193,0,0,0,3.183959985,3.147942433,3.284436073,0.86320126,0.829920269,0.895060154,11.02909452,10.82210739,11.31733742,0.1838182419
+strict K=5,test,60,5,median,2.068394346,2.022512627,2.095985986,0,0,0,1.099634146,1.0787954,1.118246121,0.524097596,0.50599536,0.556207086,3.702037263,3.607303387,3.770439193,0.06170062105
+relaxed L=10,test,60,5,median,2.068394346,2.022512627,2.095985986,8.737229979,8.671868524,9.03004828,1.099634146,1.0787954,1.118246121,1.328583847,1.262306262,1.344083561,13.22944704,13.03548281,13.57286423,0.220490784

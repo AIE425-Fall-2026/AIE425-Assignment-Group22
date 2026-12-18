@@ -1,0 +1,34 @@
+{
+  "frequent_min_train_ratings": 757.0,
+  "infrequent_max_train_ratings": 100.0,
+  "min_common_raters": 2,
+  "selection": {
+    "fixed_list": {
+      "beta": 40,
+      "k": 40
+    },
+    "rated_topk": {
+      "beta": 40,
+      "k": 20
+    }
+  },
+  "chosen": {
+    "mode": "rated_topk",
+    "beta": 40,
+    "k": 20
+  },
+  "pooled_rule_beta": "40",
+  "user_config": {
+    "method": "pearson",
+    "beta": 40,
+    "k": 40
+  },
+  "validation_requests": 6624,
+  "test_requests": 8289,
+  "paired_per_item": 50,
+  "candidate_pairs": 106819,
+  "undefined_pairs": 26425,
+  "negative_pairs": 43537,
+  "seconds_per_target_item_similarity": 0.005411110649998818,
+  "seconds_per_user_similarity_and_prediction": 0.1289039721177248
+}

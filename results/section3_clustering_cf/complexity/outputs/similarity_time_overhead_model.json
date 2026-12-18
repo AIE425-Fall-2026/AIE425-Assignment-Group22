@@ -1,0 +1,25 @@
+{
+  "points": 7,
+  "intercept_seconds_per_target": 0.0074916001984992,
+  "slope_seconds_per_candidate": 2.6026159086252445e-06,
+  "r_squared": 0.9988792634667572,
+  "systems": [
+    "global",
+    "5",
+    "10",
+    "15",
+    "20",
+    "30",
+    "50"
+  ],
+  "seconds_per_candidate_microseconds": [
+    2.7720584134084727,
+    3.609831320873854,
+    4.252491297444654,
+    4.8860716648948115,
+    4.951112516372719,
+    6.016525322495835,
+    8.212987393923429
+  ],
+  "interpretation": "descriptive fit over 7 timed systems; not a causal profile"
+}

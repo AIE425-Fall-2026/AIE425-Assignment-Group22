@@ -1,0 +1,4 @@
+category,n_users,percent_users,mean_ratings_per_user,median_ratings_per_user,std_ratings_per_user,average_user_rating
+strict,16348,30.600479,114.379924,113.000000,27.035666,3.423292
+moderate,20998,39.304432,112.376322,111.000000,25.331813,3.924492
+generous,16078,30.095088,108.652693,107.000000,25.695557,4.447467

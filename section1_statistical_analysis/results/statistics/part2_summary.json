@@ -1,0 +1,202 @@
+{
+  "seed": 425,
+  "targets": [
+    {
+      "target_user_id": 35971,
+      "activity_group": "low"
+    },
+    {
+      "target_user_id": 53380,
+      "activity_group": "low"
+    },
+    {
+      "target_user_id": 39316,
+      "activity_group": "low"
+    },
+    {
+      "target_user_id": 5897,
+      "activity_group": "low"
+    },
+    {
+      "target_user_id": 41088,
+      "activity_group": "low"
+    },
+    {
+      "target_user_id": 747,
+      "activity_group": "low"
+    },
+    {
+      "target_user_id": 41632,
+      "activity_group": "low"
+    },
+    {
+      "target_user_id": 46815,
+      "activity_group": "low"
+    },
+    {
+      "target_user_id": 746,
+      "activity_group": "low"
+    },
+    {
+      "target_user_id": 41168,
+      "activity_group": "low"
+    },
+    {
+      "target_user_id": 43333,
+      "activity_group": "medium"
+    },
+    {
+      "target_user_id": 20523,
+      "activity_group": "medium"
+    },
+    {
+      "target_user_id": 30631,
+      "activity_group": "medium"
+    },
+    {
+      "target_user_id": 52785,
+      "activity_group": "medium"
+    },
+    {
+      "target_user_id": 7491,
+      "activity_group": "medium"
+    },
+    {
+      "target_user_id": 8753,
+      "activity_group": "medium"
+    },
+    {
+      "target_user_id": 51820,
+      "activity_group": "medium"
+    },
+    {
+      "target_user_id": 1095,
+      "activity_group": "medium"
+    },
+    {
+      "target_user_id": 1919,
+      "activity_group": "medium"
+    },
+    {
+      "target_user_id": 51152,
+      "activity_group": "medium"
+    },
+    {
+      "target_user_id": 3307,
+      "activity_group": "high"
+    },
+    {
+      "target_user_id": 7089,
+      "activity_group": "high"
+    },
+    {
+      "target_user_id": 42819,
+      "activity_group": "high"
+    },
+    {
+      "target_user_id": 35328,
+      "activity_group": "high"
+    },
+    {
+      "target_user_id": 2732,
+      "activity_group": "high"
+    },
+    {
+      "target_user_id": 6034,
+      "activity_group": "high"
+    },
+    {
+      "target_user_id": 8497,
+      "activity_group": "high"
+    },
+    {
+      "target_user_id": 34571,
+      "activity_group": "high"
+    },
+    {
+      "target_user_id": 4562,
+      "activity_group": "high"
+    },
+    {
+      "target_user_id": 9858,
+      "activity_group": "high"
+    }
+  ],
+  "ratings_used": 5976479,
+  "pairs_overlap_ge_1": 1369709,
+  "candidates_with_zero_overlap_per_target": {
+    "746": 4213,
+    "747": 5716,
+    "1095": 2676,
+    "1919": 4080,
+    "2732": 1975,
+    "3307": 3964,
+    "4562": 4175,
+    "5897": 28605,
+    "6034": 6530,
+    "7089": 3253,
+    "7491": 11948,
+    "8497": 2293,
+    "8753": 1814,
+    "9858": 5067,
+    "20523": 26587,
+    "30631": 3167,
+    "34571": 2305,
+    "35328": 1587,
+    "35971": 8238,
+    "39316": 5950,
+    "41088": 8915,
+    "41168": 4450,
+    "41632": 14230,
+    "42819": 1551,
+    "43333": 3532,
+    "46815": 1961,
+    "51152": 26750,
+    "51820": 30008,
+    "52785": 3895,
+    "53380": 3546
+  },
+  "groups": {
+    "medium": 744896,
+    "low": 444843,
+    "single": 161988,
+    "high": 17982
+  },
+  "median_overlap": 6.0,
+  "max_overlap": 98,
+  "low_high_cosine_pool": 157202,
+  "agreement_pool": 41706,
+  "relationship": {
+    "pairs_overlap_ge_2": 1207721,
+    "jaccard_high_p99": 0.1407035175879397,
+    "jaccard_low_median": 0.03463203463203463,
+    "cosine_median": 0.9701425001453319,
+    "pearson_all_pairs": -0.2040603466161214,
+    "pearson_overlap_ge_2": -0.08555271983019891,
+    "spearman_overlap_ge_2": -0.27925199682880397,
+    "case_counts": {
+      "high cosine, low Jaccard": 180050,
+      "high cosine, high Jaccard": 252,
+      "high Jaccard, lower cosine": 8831
+    }
+  },
+  "exact_1_pairs_overlap_ge_2": 55209,
+  "exact_1_lowest_jaccard": {
+    "target_user_id": 34571,
+    "candidate_user_id": 8340,
+    "corated": 2,
+    "jaccard": 0.0058309037900874635,
+    "target_total": 161,
+    "candidate_total": 184
+  },
+  "running_example": {
+    "pair": [
+      8753,
+      11257
+    ],
+    "books": 98,
+    "increases": 36,
+    "decreases": 60,
+    "unchanged": 1
+  }
+}

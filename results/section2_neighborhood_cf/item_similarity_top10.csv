@@ -1,0 +1,201 @@
+beta,target_id,target_title,rank,candidate_id,candidate_title,similarity,weight,common_raters,candidate_train_ratings
+none,14,Animal Farm,1,4109,Making Faces,1,1,7,207
+none,14,Animal Farm,2,9957,"Inside of a Dog: What Dogs See, Smell, and Know",1,1,5,67
+none,14,Animal Farm,3,5259,Heartless,1,1,4,146
+none,14,Animal Farm,4,6103,"Forever Black (Forever, #1)",1,1,3,143
+none,14,Animal Farm,5,7729,"Left Drowning (Left Drowning, #1)",1,1,3,98
+none,14,Animal Farm,6,8693,The Murderer's Daughters,1,1,3,97
+none,14,Animal Farm,7,9312,"Crimson Shore (Pendergast, #15)",1,1,3,77
+none,14,Animal Farm,8,9353,Si-cology 1: Tales and Wisdom from Duck Dynasty’s Favorite Uncle,1,1,3,44
+none,14,Animal Farm,9,9646,"Blood Defense (Samantha Brinkman, #1)",1,1,3,45
+none,14,Animal Farm,10,9797,"Command Authority (Jack Ryan Universe, #16)",1,1,3,54
+none,89,The Princess Bride ,1,6187,His Last Bow: 8 Stories,1,1,9,126
+none,89,The Princess Bride ,2,8571,Essentials of Classic Italian Cooking,1,1,7,72
+none,89,The Princess Bride ,3,4462,"A Return to Love: Reflections on the Principles of ""A Course in Miracles""",1,1,6,125
+none,89,The Princess Bride ,4,4960,Love Is a Dog from Hell,1,1,6,103
+none,89,The Princess Bride ,5,5715,"The Venetian Betrayal (Cotton Malone, #3)",1,1,6,125
+none,89,The Princess Bride ,6,5837,"Shattered (The Iron Druid Chronicles, #7)",1,1,6,169
+none,89,The Princess Bride ,7,6704,Stone Butch Blues,1,1,6,76
+none,89,The Princess Bride ,8,7497,"The Winter Rose (The Tea Rose, #2)",1,1,6,107
+none,89,The Princess Bride ,9,5210,Discipline and Punish: The Birth of the Prison,1,1,5,108
+none,89,The Princess Bride ,10,5486,"Dark of the Moon (Virgil Flowers, #1)",1,1,5,142
+none,99,"Fifty Shades Darker (Fifty Shades, #2)",1,3662,Lady and the Tramp,1,1,8,242
+none,99,"Fifty Shades Darker (Fifty Shades, #2)",2,2236,Holy Bible: New International Version,1,1,4,223
+none,99,"Fifty Shades Darker (Fifty Shades, #2)",3,4257,"The Legacy (Forgotten Realms: Legacy of the Drow, #1; Legend of Drizzt, #7)",1,1,4,201
+none,99,"Fifty Shades Darker (Fifty Shades, #2)",4,6376,"Every Dead Thing (Charlie Parker, #1)",1,1,4,110
+none,99,"Fifty Shades Darker (Fifty Shades, #2)",5,9484,"The Abduction (Theodore Boone, #2)",1,1,4,79
+none,99,"Fifty Shades Darker (Fifty Shades, #2)",6,2548,"Awaken the Giant Within: How to Take Immediate Control of Your Mental, Emotional, Physical and Financial Destiny!",1,1,3,198
+none,99,"Fifty Shades Darker (Fifty Shades, #2)",7,5551,The Feast of the Goat,1,1,3,132
+none,99,"Fifty Shades Darker (Fifty Shades, #2)",8,6744,"The Silent Blade (Forgotten Realms: Paths of Darkness, #1; Legend of Drizzt, #11)",1,1,3,140
+none,99,"Fifty Shades Darker (Fifty Shades, #2)",9,6837,Someone,1,1,3,133
+none,99,"Fifty Shades Darker (Fifty Shades, #2)",10,7876,The One Thing: The Surprisingly Simple Truth Behind Extraordinary Results,1,1,3,56
+none,177,Crime and Punishment,1,8128,"Children of God (The Sparrow, #2)",1,1,7,139
+none,177,Crime and Punishment,2,3939,History of Art,1,1,5,77
+none,177,Crime and Punishment,3,8943,"No Place to Hide: Edward Snowden, the NSA, and the U.S. Surveillance State",1,1,5,69
+none,177,Crime and Punishment,4,3538,ڤيرتيجو,1,1,4,170
+none,177,Crime and Punishment,5,3839,"Midnight Awakening (Midnight Breed, #3)",1,1,4,181
+none,177,Crime and Punishment,6,4150,"How the Light Gets In (Chief Inspector Armand Gamache, #9)",1,1,4,196
+none,177,Crime and Punishment,7,5275,The Power of Art,1,1,4,48
+none,177,Crime and Punishment,8,5719,The Yonahlossee Riding Camp for Girls,1,1,4,178
+none,177,Crime and Punishment,9,5787,Are You My Mother?,1,1,4,116
+none,177,Crime and Punishment,10,7453,Sickened: The Memoir of a Munchausen by Proxy Childhood,1,1,4,90
+none,218,"Bared to You (Crossfire, #1)",1,3389,"Girl Online (Girl Online, #1)",1,1,6,105
+none,218,"Bared to You (Crossfire, #1)",2,7633,"Born in Death (In Death, #23)",1,1,6,157
+none,218,"Bared to You (Crossfire, #1)",3,2192,Confessions of an Ugly Stepsister,1,1,5,508
+none,218,"Bared to You (Crossfire, #1)",4,462,Ways of Seeing,1,1,4,261
+none,218,"Bared to You (Crossfire, #1)",5,619,"Thinking, Fast and Slow",1,1,4,515
+none,218,"Bared to You (Crossfire, #1)",6,3477,"Pandora (New Tales of the Vampires, #1)",1,1,4,305
+none,218,"Bared to You (Crossfire, #1)",7,4718,"Written in Red (The Others, #1)",1,1,4,198
+none,218,"Bared to You (Crossfire, #1)",8,6409,From Head to Toe,1,1,4,122
+none,218,"Bared to You (Crossfire, #1)",9,8602,Mouse Paint,1,1,4,100
+none,218,"Bared to You (Crossfire, #1)",10,9382,"Claimed By Shadow (Cassandra Palmer, #2)",1,1,4,93
+none,618,The Hound of the Baskervilles,1,6017,"Unnatural Death (Lord Peter Wimsey, #3)",1,1,7,127
+none,618,The Hound of the Baskervilles,2,1504,"The Battle for Skandia (Ranger's Apprentice, #4)",1,1,6,372
+none,618,The Hound of the Baskervilles,3,3467,"The Black Box (Harry Bosch, #18; Harry Bosch Universe, #22)",1,1,6,300
+none,618,The Hound of the Baskervilles,4,3600,Hocus Pocus,1,1,6,271
+none,618,The Hound of the Baskervilles,5,2067,The House Girl,1,1,5,358
+none,618,The Hound of the Baskervilles,6,3193,Bad Monkey,1,1,5,249
+none,618,The Hound of the Baskervilles,7,5951,"Toll the Hounds (The Malazan Book of the Fallen, #8)",1,1,5,161
+none,618,The Hound of the Baskervilles,8,9376,The Hand of Oberon (The Chronicles of Amber #4),1,1,5,116
+none,618,The Hound of the Baskervilles,9,2756,"The Viper's Nest (39 Clues, #7)",1,1,4,186
+none,618,The Hound of the Baskervilles,10,2920,"Transfer of Power (Mitch Rapp, #3)",1,1,4,280
+none,768,Shutter Island,1,2054,"Girls in Pants: The Third Summer of the Sisterhood (Sisterhood, #3)",1,1,5,448
+none,768,Shutter Island,2,1293,"The Mysterious Benedict Society (The Mysterious Benedict Society, #1)",1,1,4,606
+none,768,Shutter Island,3,1425,"Beautiful Chaos (Caster Chronicles, #3)",1,1,4,526
+none,768,Shutter Island,4,1437,The Iron Daughter,1,1,4,487
+none,768,Shutter Island,5,1453,"Everything, Everything",1,1,4,455
+none,768,Shutter Island,6,1930,"Dance Upon the Air (Three Sisters Island, #1)",1,1,4,383
+none,768,Shutter Island,7,2376,"Lord Brocktree (Redwall, #13)",1,1,4,340
+none,768,Shutter Island,8,2434,"Rurouni Kenshin, Vol. 1: Meiji Swordsman Romantic Story (Rurouni Kenshin, #1)",1,1,4,228
+none,768,Shutter Island,9,2495,Rules,1,1,4,211
+none,768,Shutter Island,10,2571,"These Happy Golden Years (Little House, #8)",1,1,4,406
+none,786,Falling Up,1,2186,The Six Wives of Henry VIII,1,1,6,304
+none,786,Falling Up,2,2294,"Enclave (Razorland, #1)",1,1,6,334
+none,786,Falling Up,3,2860,Till We Have Faces,1,1,6,296
+none,786,Falling Up,4,3342,The Myth of Sisyphus and Other Essays,1,1,6,245
+none,786,Falling Up,5,2334,The Song of Achilles,1,1,5,317
+none,786,Falling Up,6,3054,Harry Potter and the Chamber of Secrets: Sheet Music for Flute with C.D,1,1,5,189
+none,786,Falling Up,7,3318,"Birthmarked (Birthmarked, #1)",1,1,5,235
+none,786,Falling Up,8,5725,"Big Nate Strikes Again (Big Nate Novels, #2)",1,1,5,63
+none,786,Falling Up,9,7010,"The Walking Dead, Vol. 07: The Calm Before",1,1,5,119
+none,786,Falling Up,10,7116,"The Unusual Suspects (The Sisters Grimm, #2)",1,1,5,130
+none,941,The Hours,1,4475,Zorba the Greek,1,1,5,175
+none,941,The Hours,2,8781,Strip Tease,1,1,5,109
+none,941,The Hours,3,1037,The Street Lawyer,1,1,4,865
+none,941,The Hours,4,4476,Sounder,1,1,4,288
+none,941,The Hours,5,5003,Just for You (Little Critter),1,1,4,205
+none,941,The Hours,6,6491,Shrill: Notes from a Loud Woman,1,1,4,100
+none,941,The Hours,7,7557,"Yes, Chef",1,1,4,87
+none,941,The Hours,8,1337,"Going Postal (Discworld, #33; Moist von Lipwig, #1)",1,1,3,720
+none,941,The Hours,9,1375,Me and Earl and the Dying Girl,1,1,3,463
+none,941,The Hours,10,1563,"Pines (Wayward Pines, #1)",1,1,3,365
+none,986,The Girl Who Loved Tom Gordon,1,2235,"The A.B.C. Murders (Hercule Poirot, #13)",1,1,5,373
+none,986,The Girl Who Loved Tom Gordon,2,2617,The Kind Worth Killing,1,1,5,278
+none,986,The Girl Who Loved Tom Gordon,3,1227,"The Awakening (Darkest Powers, #2)",1,1,4,531
+none,986,The Girl Who Loved Tom Gordon,4,2201,"Wings (Wings, #1)",1,1,4,329
+none,986,The Girl Who Loved Tom Gordon,5,3109,Master and Commander,1,1,4,290
+none,986,The Girl Who Loved Tom Gordon,6,3579,I Feel Bad about My Neck: And Other Thoughts on Being a Woman,1,1,4,264
+none,986,The Girl Who Loved Tom Gordon,7,5540,Antony and Cleopatra,1,1,4,228
+none,986,The Girl Who Loved Tom Gordon,8,968,Cleopatra: A Life,1,1,3,411
+none,986,The Girl Who Loved Tom Gordon,9,1111,Mr. Maybe,1,1,3,415
+none,986,The Girl Who Loved Tom Gordon,10,1852,"Glass (Crank, #2)",1,1,3,212
+none,5336,The First American: The Life and Times of Benjamin Franklin,1,362,The Screwtape Letters,1,1,7,1585
+none,5336,The First American: The Life and Times of Benjamin Franklin,2,229,Alice's Adventures in Wonderland & Through the Looking-Glass,1,1,6,2986
+none,5336,The First American: The Life and Times of Benjamin Franklin,3,25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)",1,1,5,9837
+none,5336,The First American: The Life and Times of Benjamin Franklin,4,515,The Prince of Tides,1,1,5,1695
+none,5336,The First American: The Life and Times of Benjamin Franklin,5,728,"Brown Bear, Brown Bear, What Do You See?",1,1,5,827
+none,5336,The First American: The Life and Times of Benjamin Franklin,6,317,I Know Why the Caged Bird Sings,1,1,4,1948
+none,5336,The First American: The Life and Times of Benjamin Franklin,7,398,Fast Food Nation: The Dark Side of the All-American Meal,1,1,4,1342
+none,5336,The First American: The Life and Times of Benjamin Franklin,8,493,Mere Christianity,1,1,4,1148
+none,5336,The First American: The Life and Times of Benjamin Franklin,9,1106,The Great Divorce,1,1,4,517
+none,5336,The First American: The Life and Times of Benjamin Franklin,10,1683,Liar's Poker,1,1,4,337
+none,6655,"The Candymakers (The Candymakers, #1)",1,9490,"The Penderwicks on Gardam Street (The Penderwicks, #2)",1,1,5,97
+none,6655,"The Candymakers (The Candymakers, #1)",2,2428,"Only the Good Spy Young (Gallagher Girls, #4)",1,1,4,285
+none,6655,"The Candymakers (The Candymakers, #1)",3,4207,"The Medusa Plot (39 Clues: Cahills vs. Vespers, #1)",1,1,4,136
+none,6655,"The Candymakers (The Candymakers, #1)",4,6537,"The Enchantress Returns (The Land of Stories, #2)",1,1,4,77
+none,6655,"The Candymakers (The Candymakers, #1)",5,9069,A Corner of the Universe,1,1,4,76
+none,6655,"The Candymakers (The Candymakers, #1)",6,292,"The Voyage of the Dawn Treader (Chronicles of Narnia, #3)",1,1,3,2628
+none,6655,"The Candymakers (The Candymakers, #1)",7,309,"City of Fallen Angels (The Mortal Instruments, #4)",1,1,3,1982
+none,6655,"The Candymakers (The Candymakers, #1)",8,678,The Storied Life of A.J. Fikry,1,1,3,1266
+none,6655,"The Candymakers (The Candymakers, #1)",9,1335,"Poison Study (Study, #1)",1,1,3,589
+none,6655,"The Candymakers (The Candymakers, #1)",10,1760,"Keys to the Demon Prison (Fablehaven, #5)",1,1,3,356
+none,7091,"Rise of the Elgen (Michael Vey, #2)",1,1008,"The Power of Six (Lorien Legacies, #2)",1,1,7,615
+none,7091,"Rise of the Elgen (Michael Vey, #2)",2,1050,"The Knife of Never Letting Go (Chaos Walking, #1)",1,1,6,689
+none,7091,"Rise of the Elgen (Michael Vey, #2)",3,3157,"Halt's Peril (Ranger's Apprentice, #9)",1,1,5,235
+none,7091,"Rise of the Elgen (Michael Vey, #2)",4,4339,"Tiger's Quest (The Tiger Saga, #2)",1,1,5,173
+none,7091,"Rise of the Elgen (Michael Vey, #2)",5,5025,"Tiger's Voyage (The Tiger Saga, #3)",1,1,4,141
+none,7091,"Rise of the Elgen (Michael Vey, #2)",6,6756,"Wildwood Dancing (Wildwood, #1)",1,1,4,129
+none,7091,"Rise of the Elgen (Michael Vey, #2)",7,54,"The Hitchhiker's Guide to the Galaxy (Hitchhiker's Guide to the Galaxy, #1)",1,1,3,6381
+none,7091,"Rise of the Elgen (Michael Vey, #2)",8,307,"The Wise Man's Fear (The Kingkiller Chronicle, #2)",1,1,3,1924
+none,7091,"Rise of the Elgen (Michael Vey, #2)",9,429,"The Color of Magic (Discworld, #1; Rincewind #1)",1,1,3,1537
+none,7091,"Rise of the Elgen (Michael Vey, #2)",10,509,Remember Me?,1,1,3,1002
+none,7246,Loser,1,171,Emma,1,1,4,3597
+none,7246,Loser,2,7745,"Perfect Scoundrels (Heist Society, #3)",1,1,4,109
+none,7246,Loser,3,177,Crime and Punishment,1,1,3,3015
+none,7246,Loser,4,875,"Wicked Lovely (Wicked Lovely, #1)",1,1,3,803
+none,7246,Loser,5,1108,The Complete Fairy Tales,1,1,3,916
+none,7246,Loser,6,1301,The Broker,1,1,3,669
+none,7246,Loser,7,1580,A Doll's House,1,1,3,625
+none,7246,Loser,8,9272,Ruby Holler,1,1,3,88
+none,7246,Loser,9,194,"Moby-Dick or, The Whale",1,1,2,2591
+none,7246,Loser,10,220,Twilight: The Complete Illustrated Movie Companion,1,1,2,1179
+none,7762,Mornings in Jenin,1,662,Interpreter of Maladies,1,1,4,1209
+none,7762,Mornings in Jenin,2,2018,"Bring Up the Bodies (Thomas Cromwell, #2)",1,1,4,464
+none,7762,Mornings in Jenin,3,85,The Giving Tree,1,1,3,4491
+none,7762,Mornings in Jenin,4,293,Treasure Island,1,1,3,2581
+none,7762,Mornings in Jenin,5,885,House of Sand and Fog,1,1,3,1116
+none,7762,Mornings in Jenin,6,1272,"Eats, Shoots & Leaves: The Zero Tolerance Approach to Punctuation",1,1,3,921
+none,7762,Mornings in Jenin,7,1275,"An Echo in the Bone (Outlander, #7)",1,1,3,672
+none,7762,Mornings in Jenin,8,1834,The Hypnotist's Love Story,1,1,3,483
+none,7762,Mornings in Jenin,9,1920,The Luminaries,1,1,3,423
+none,7762,Mornings in Jenin,10,2000,The Hour I First Believed,1,1,3,516
+none,8663,"Locke & Key, Vol. 6: Alpha & Omega",1,282,Coraline,1,1,8,2042
+none,8663,"Locke & Key, Vol. 6: Alpha & Omega",2,2937,A Game of You (The Sandman #5),1,1,6,408
+none,8663,"Locke & Key, Vol. 6: Alpha & Omega",3,50,Where the Sidewalk Ends,1,1,5,5261
+none,8663,"Locke & Key, Vol. 6: Alpha & Omega",4,104,The Road,1,1,5,4320
+none,8663,"Locke & Key, Vol. 6: Alpha & Omega",5,1572,Dream Country (The Sandman #3),1,1,5,555
+none,8663,"Locke & Key, Vol. 6: Alpha & Omega",6,405,Breakfast of Champions,1,1,4,1726
+none,8663,"Locke & Key, Vol. 6: Alpha & Omega",7,1422,"Out from Boneville (Bone, #1)",1,1,4,293
+none,8663,"Locke & Key, Vol. 6: Alpha & Omega",8,2871,"Theft of Swords (The Riyria Revelations, #1-2)",1,1,4,329
+none,8663,"Locke & Key, Vol. 6: Alpha & Omega",9,5752,"Preacher, Volume 9: Alamo",1,1,4,149
+none,8663,"Locke & Key, Vol. 6: Alpha & Omega",10,289,"Watership Down (Watership Down, #1)",1,1,3,3014
+none,8815,Story of the Eye,1,349,'Salem's Lot,1,1,4,2144
+none,8815,Story of the Eye,2,1555,The Island of Dr. Moreau,1,1,4,642
+none,8815,Story of the Eye,3,12,"Divergent (Divergent, #1)",1,1,2,7497
+none,8815,Story of the Eye,4,150,The Red Tent,1,1,2,3455
+none,8815,Story of the Eye,5,237,Carrie,1,1,2,2597
+none,8815,Story of the Eye,6,346,"The Wonderful Wizard of Oz (Oz, #1)",1,1,2,2086
+none,8815,Story of the Eye,7,356,"The Bad Beginning (A Series of Unfortunate Events, #1)",1,1,2,1946
+none,8815,Story of the Eye,8,556,Cujo,1,1,2,1638
+none,8815,Story of the Eye,9,641,"The Last Battle (Chronicles of Narnia, #7)",1,1,2,1527
+none,8815,Story of the Eye,10,654,Freedom,1,1,2,1260
+none,9244,"Fire Burn and Cauldron Bubble (Jolie Wilkins, #1)",1,176,It,1,1,5,3164
+none,9244,"Fire Burn and Cauldron Bubble (Jolie Wilkins, #1)",2,149,"If I Stay (If I Stay, #1)",1,1,3,2218
+none,9244,"Fire Burn and Cauldron Bubble (Jolie Wilkins, #1)",3,339,Goodnight Moon,1,1,3,2210
+none,9244,"Fire Burn and Cauldron Bubble (Jolie Wilkins, #1)",4,865,Night Shift,1,1,3,1148
+none,9244,"Fire Burn and Cauldron Bubble (Jolie Wilkins, #1)",5,3611,"A Touch of Dead (Sookie Stackhouse, #4.1, #4.3, #5.1, #7.1, #8.1)",1,1,3,316
+none,9244,"Fire Burn and Cauldron Bubble (Jolie Wilkins, #1)",6,9362,"Nice Girls Don't Have Fangs (Jane Jameson, #1)",1,1,3,96
+none,9244,"Fire Burn and Cauldron Bubble (Jolie Wilkins, #1)",7,48,Fahrenheit 451,1,1,2,6590
+none,9244,"Fire Burn and Cauldron Bubble (Jolie Wilkins, #1)",8,107,A Walk to Remember,1,1,2,2421
+none,9244,"Fire Burn and Cauldron Bubble (Jolie Wilkins, #1)",9,124,Room,1,1,2,3561
+none,9244,"Fire Burn and Cauldron Bubble (Jolie Wilkins, #1)",10,249,Extremely Loud and Incredibly Close,1,1,2,2270
+none,9324,Capital,1,368,"The Subtle Knife (His Dark Materials, #2)",1,1,5,2238
+none,9324,Capital,2,92,"Freakonomics: A Rogue Economist Explores the Hidden Side of Everything (Freakonomics, #1)",1,1,4,2941
+none,9324,Capital,3,1001,The Dinner,1,1,4,847
+none,9324,Capital,4,453,Cold Mountain,1,1,3,2037
+none,9324,Capital,5,599,"The Restaurant at the End of the Universe (Hitchhiker's Guide, #2)",1,1,3,1417
+none,9324,Capital,6,616,Plain Truth,1,1,3,1075
+none,9324,Capital,7,788,Trainspotting,1,1,3,840
+none,9324,Capital,8,2436,Touching the Void: The True Story of One Man's Miraculous Survival,1,1,3,250
+none,9324,Capital,9,3070,"Labyrinth (Languedoc, #1)",1,1,3,304
+none,9324,Capital,10,3958,"When Will There Be Good News? (Jackson Brodie, #3)",1,1,3,225
+none,9685,Cape Fear,1,50,Where the Sidewalk Ends,1,1,6,5261
+none,9685,Cape Fear,2,439,A Brief History of Time,1,1,4,1218
+none,9685,Cape Fear,3,800,The Story of My Life,1,1,4,638
+none,9685,Cape Fear,4,1358,"One Shot (Jack Reacher, #9)",1,1,4,549
+none,9685,Cape Fear,5,1972,"Without Remorse (Jack Ryan Universe, #1)",1,1,4,427
+none,9685,Cape Fear,6,2296,"Unnatural Exposure (Kay Scarpetta, #8)",1,1,4,396
+none,9685,Cape Fear,7,3402,Bambi,1,1,4,247
+none,9685,Cape Fear,8,4701,The Fog,1,1,4,124
+none,9685,Cape Fear,9,101,Me Talk Pretty One Day,1,1,3,3342
+none,9685,Cape Fear,10,159,"The Battle of the Labyrinth (Percy Jackson and the Olympians, #4)",1,1,3,2524

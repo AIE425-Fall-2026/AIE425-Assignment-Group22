@@ -1,0 +1,4 @@
+list,neighbor,common,original sim.,DS,rating of book,neighbor mean,target_id,book_id,beta
+before,38408,11,1,0.275,3,3.942857143,49749,598,40
+before,46664,11,1,0.275,5,4.397590361,49749,598,40
+after,50342,24,0.6622661785,0.3973597071,1,3.677966102,49749,598,40

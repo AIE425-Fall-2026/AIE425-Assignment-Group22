@@ -1,0 +1,21 @@
+book_id,title,popularity_group,train_ratings,validation_ratings,test_ratings,eligible_pool_size
+14,Animal Farm,frequent,9084,2257,2987,1001
+89,The Princess Bride ,frequent,3928,987,1187,1001
+99,"Fifty Shades Darker (Fifty Shades, #2)",frequent,2851,729,872,1001
+177,Crime and Punishment,frequent,3015,757,907,1001
+218,"Bared to You (Crossfire, #1)",frequent,1341,308,399,1001
+618,The Hound of the Baskervilles,frequent,1333,355,405,1001
+768,Shutter Island,frequent,972,254,300,1001
+786,Falling Up,frequent,932,255,297,1001
+941,The Hours,frequent,1065,258,324,1001
+986,The Girl Who Loved Tom Gordon,frequent,1027,232,349,1001
+5336,The First American: The Life and Times of Benjamin Franklin,infrequent,85,19,26,2501
+6655,"The Candymakers (The Candymakers, #1)",infrequent,69,28,23,2501
+7091,"Rise of the Elgen (Michael Vey, #2)",infrequent,77,17,32,2501
+7246,Loser,infrequent,94,27,40,2501
+7762,Mornings in Jenin,infrequent,87,30,22,2501
+8663,"Locke & Key, Vol. 6: Alpha & Omega",infrequent,84,28,29,2501
+8815,Story of the Eye,infrequent,59,14,19,2501
+9244,"Fire Burn and Cauldron Bubble (Jolie Wilkins, #1)",infrequent,73,13,24,2501
+9324,Capital,infrequent,73,24,21,2501
+9685,Cape Fear,infrequent,94,32,26,2501

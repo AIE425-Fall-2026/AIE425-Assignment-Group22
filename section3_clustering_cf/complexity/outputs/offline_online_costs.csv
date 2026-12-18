@@ -1,0 +1,7 @@
+stage,phase,seconds,min,max,repetitions
+data loading (split files + user means),data loading,0.999421897,0.975282745,1.024793571,3
+feature extraction and Z-score standardization,offline preprocessing,0.153639061,0.151793244,0.163517844,3
+K-means training K=5 (10 restarts),offline preprocessing,2.012262588,1.987138684,2.059495839,3
+cluster assignment of every user,offline preprocessing,0.000290237,0.000285521,0.000310214,3
+similarity preprocessing: split training rows into cluster tables (strict),offline preprocessing,0.171102259,0.163544845,0.171874404,3
+similarity preprocessing: cluster + outside-cluster row tables (relaxed),offline preprocessing,0.834853429,0.813746005,0.880301721,3

@@ -1,0 +1,76 @@
+repetition,system,stage,seconds
+1,global,similarity,7.022508995
+1,global,cross_cluster_search,0
+1,global,preparation,3.228152205
+1,global,prediction,0.86320126
+1,global,online_total,11.11386246
+1,strict K=5,similarity,2.068394346
+1,strict K=5,cross_cluster_search,0
+1,strict K=5,preparation,1.10802793
+1,strict K=5,prediction,0.525614987
+1,strict K=5,online_total,3.702037263
+1,relaxed L=10,similarity,2.068394346
+1,relaxed L=10,cross_cluster_search,8.913135
+1,relaxed L=10,preparation,1.10802793
+1,relaxed L=10,prediction,1.344083561
+1,relaxed L=10,online_total,13.43364084
+2,global,similarity,7.137841193
+2,global,cross_cluster_search,0
+2,global,preparation,3.284436073
+2,global,prediction,0.895060154
+2,global,online_total,11.31733742
+2,strict K=5,similarity,2.095985986
+2,strict K=5,cross_cluster_search,0
+2,strict K=5,preparation,1.118246121
+2,strict K=5,prediction,0.556207086
+2,strict K=5,online_total,3.770439193
+2,relaxed L=10,similarity,2.095985986
+2,relaxed L=10,cross_cluster_search,9.03004828
+2,relaxed L=10,preparation,1.118246121
+2,relaxed L=10,prediction,1.328583847
+2,relaxed L=10,online_total,13.57286423
+3,global,similarity,6.951654518
+3,global,cross_cluster_search,0
+3,global,preparation,3.183959985
+3,global,prediction,0.893480013
+3,global,online_total,11.02909452
+3,strict K=5,similarity,2.089844484
+3,strict K=5,cross_cluster_search,0
+3,strict K=5,preparation,1.099634146
+3,strict K=5,prediction,0.524097596
+3,strict K=5,online_total,3.713576226
+3,relaxed L=10,similarity,2.089844484
+3,relaxed L=10,cross_cluster_search,8.737229979
+3,relaxed L=10,preparation,1.099634146
+3,relaxed L=10,prediction,1.302738433
+3,relaxed L=10,online_total,13.22944704
+4,global,similarity,6.836576455
+4,global,cross_cluster_search,0
+4,global,preparation,3.155610668
+4,global,prediction,0.829920269
+4,global,online_total,10.82210739
+4,strict K=5,similarity,2.022512627
+4,strict K=5,cross_cluster_search,0
+4,strict K=5,preparation,1.0787954
+4,strict K=5,prediction,0.50599536
+4,strict K=5,online_total,3.607303387
+4,relaxed L=10,similarity,2.022512627
+4,relaxed L=10,cross_cluster_search,8.671868524
+4,relaxed L=10,preparation,1.0787954
+4,relaxed L=10,prediction,1.262306262
+4,relaxed L=10,online_total,13.03548281
+5,global,similarity,6.894590232
+5,global,cross_cluster_search,0
+5,global,preparation,3.147942433
+5,global,prediction,0.850220285
+5,global,online_total,10.89275295
+5,strict K=5,similarity,2.046045855
+5,strict K=5,cross_cluster_search,0
+5,strict K=5,preparation,1.089638923
+5,strict K=5,prediction,0.520693363
+5,strict K=5,online_total,3.656378141
+5,relaxed L=10,similarity,2.046045855
+5,relaxed L=10,cross_cluster_search,8.728968775
+5,relaxed L=10,preparation,1.089638923
+5,relaxed L=10,prediction,1.331558146
+5,relaxed L=10,online_total,13.1962117

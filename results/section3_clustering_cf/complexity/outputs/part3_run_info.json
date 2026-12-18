@@ -1,0 +1,26 @@
+{
+  "online_predictions_reproduce_saved_part2_test": true,
+  "kmeans_K5_labels_reproduce_saved_assignment": true,
+  "timing_repeats_online": 5,
+  "timing_repeats_offline": 3,
+  "environment": {
+    "python": "3.12.3",
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "system": "Linux-6.18.44-fc-v2771-x86_64-with-glibc2.39",
+    "logical_cpus": 1
+  },
+  "k_sweep_predictions_reproduce_saved_validation": {
+    "global": true,
+    "5": true,
+    "10": true,
+    "15": true,
+    "20": true,
+    "30": true,
+    "50": true
+  },
+  "timing_repeats_k_sweep": 3,
+  "cluster_lookup_seconds_for_60_targets_median": 4.3078499999182895e-05,
+  "repetitions": 500,
+  "machine_ram_gb_decimal": 4.185665536
+}

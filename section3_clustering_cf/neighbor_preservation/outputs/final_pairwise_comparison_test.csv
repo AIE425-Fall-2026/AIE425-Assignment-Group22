@@ -1,0 +1,3 @@
+comparison,global_common_pairs,global_common_mae,global_common_rmse,other_common_pairs,other_common_mae,other_common_rmse
+global vs strict K=5,1373,0.609610163,0.7922962271,1373,0.6302179391,0.814058934
+global vs relaxed L=10,1380,0.6104681455,0.7946587914,1380,0.6123993525,0.7977124678

@@ -1,0 +1,7 @@
+target_user_id,candidate_user_id,corated,mean_abs_diff,target_total,candidate_total,raw_cosine,cosine_is_exactly_1,jaccard,relative_overlap_target,relative_overlap_candidate,overlap_group
+46702,597,13,0.384615,135,132,0.988024,False,0.051181,0.096296,0.098485,medium
+42727,119,12,0.416667,121,137,0.987702,False,0.048780,0.099174,0.087591,medium
+42079,192,11,0.363636,114,111,0.991379,False,0.051402,0.096491,0.099099,medium
+8527,3519,10,0.500000,103,155,0.986272,False,0.040323,0.097087,0.064516,medium
+3324,2990,9,0.333333,90,102,0.990415,False,0.049180,0.100000,0.088235,medium
+8723,376,8,0.375000,85,144,0.985188,False,0.036199,0.094118,0.055556,medium

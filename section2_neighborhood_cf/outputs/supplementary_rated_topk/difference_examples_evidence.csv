@@ -1,0 +1,31 @@
+example,side,id,title,similarity,overlap,weight,rating_used
+1,user neighbor,51296,,0.8703882798,4,0.08703882798,3
+1,user neighbor,1587,,0.6666666667,5,0.08333333333,4
+1,user neighbor,11022,,0.5345224838,5,0.06681531048,2
+1,user neighbor,1420,,0.4082482905,5,0.05103103631,3
+1,user neighbor,10533,,1,2,0.05,5
+1,similar item,7232,Crash,0.9999473308,2,0.04999736654,5
+1,similar item,7872,The Acid House,0.9506508927,2,0.04753254464,5
+1,similar item,1250,The Dharma Bums,0.2341757387,6,0.03512636081,5
+1,similar item,1940,The Wasp Factory,0.2960032002,3,0.02220024002,5
+1,similar item,59,Charlotte's Web,0.06749540747,6,0.01012431112,3
+2,user neighbor,26674,,0.6454972244,7,0.1129620143,2
+2,user neighbor,15922,,0.5516772844,8,0.1103354569,3
+2,user neighbor,17604,,1,4,0.1,3
+2,user neighbor,46182,,1,4,0.1,5
+2,user neighbor,6808,,0.5400617249,7,0.09451080185,1
+2,similar item,96,"Fifty Shades Freed (Fifty Shades, #3)",0.8746193884,1541,0.8746193884,5
+2,similar item,1979,"Dead Ever After (Sookie Stackhouse, #13)",0.4437368173,88,0.4437368173,5
+2,similar item,655,"Crossed (Matched, #2)",0.3809893217,132,0.3809893217,5
+2,similar item,52,"Eclipse (Twilight, #3)",0.3252781285,761,0.3252781285,5
+2,similar item,3,"Twilight (Twilight, #1)",0.2836699724,916,0.2836699724,5
+3,user neighbor,36743,,0.8808303293,10,0.2202075823,1
+3,user neighbor,31638,,0.8695819912,10,0.2173954978,3
+3,user neighbor,36891,,0.797752809,10,0.1994382022,2
+3,user neighbor,19504,,0.7902066853,10,0.1975516713,3
+3,user neighbor,938,,0.6829479559,11,0.1878106879,3
+3,similar item,843,"Fifty Shades Trilogy (Fifty Shades, #1-3)",0.883778856,90,0.883778856,3
+3,similar item,34,"Fifty Shades of Grey (Fifty Shades, #1)",0.8410936321,1636,0.8410936321,2
+3,similar item,484,Choke,0.4140995556,34,0.3519846222,5
+3,similar item,122,"Wicked: The Life and Times of the Wicked Witch of the West (The Wicked Years, #1)",0.3266194847,210,0.3266194847,3
+3,similar item,501,"The No. 1 Ladies' Detective Agency  (No. 1 Ladies' Detective Agency, #1)",0.2954179504,57,0.2954179504,3

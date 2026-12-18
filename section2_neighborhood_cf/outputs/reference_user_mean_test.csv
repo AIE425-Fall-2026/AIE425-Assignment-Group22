@@ -1,0 +1,2 @@
+predictor,requested,successful,failed,coverage_percent,mae,rmse
+target user's mean rating,1380,1380,0,100,0.6793578719,0.861391811

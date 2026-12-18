@@ -1,0 +1,73 @@
+{
+  "selected_K": 5,
+  "elbow_K": 15,
+  "best_silhouette_K": 5,
+  "selection_rule": "Final K = 5 chosen on the all-K common-pair validation comparison: lowest common-pair RMSE, highest silhouette and higher coverage than K=10; K=10 has lower common-pair MAE and the difference is not statistically significant. Test data was not used.",
+  "beta": 40,
+  "k_neighbours": 40,
+  "similarity": "mean_centered_cosine",
+  "neighbourhood": "item_specific",
+  "seed": 425,
+  "n_init": 10,
+  "max_iter": 300,
+  "tolerance": 1e-06,
+  "init": "k-means++",
+  "silhouette_sample": 10000,
+  "eligible_users": 53424,
+  "users_with_zero_std": 357,
+  "min_training_ratings": 10,
+  "target_users": 60,
+  "candidates_per_user_global": 41120.28333333333,
+  "candidates_per_user_clustered": 9660.65,
+  "data_loading_seconds": 2.6829977860000014,
+  "environment": {
+    "python": "3.12.3",
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "system": "Linux-6.18.44-fc-v1782-x86_64-with-glibc2.39",
+    "processor": "x86_64",
+    "logical_cpus": 1
+  },
+  "k_selection_review": {
+    "status": "final selection rationale (documentation review of saved validation evidence; no model was rerun)",
+    "primary_evidence": "validation_common_pairs_all_k.csv: all tested K on the same pairs",
+    "all_k_cohort": "pairs predicted by global CF and every tested K",
+    "all_k_cohort_pairs": 935,
+    "lowest_common_pair_rmse": "K=5",
+    "lowest_common_pair_mae": "K=10",
+    "common_rmse": {
+      "5": 0.8148095812981649,
+      "10": 0.8155817839224664,
+      "15": 0.8339599376967303,
+      "20": 0.8324751276063053,
+      "30": 0.8534388509629679,
+      "50": 0.8680141762684734
+    },
+    "common_mae": {
+      "5": 0.6288541696181819,
+      "10": 0.6242714100192512,
+      "15": 0.6414865527679143,
+      "20": 0.6419385959550802,
+      "30": 0.6540878270577539,
+      "50": 0.6585785343411765
+    },
+    "k10_minus_k5_squared_error": {
+      "mean": 0.0012589924908616556,
+      "ci95": [
+        -0.02276316044380776,
+        0.025438934644573072
+      ]
+    },
+    "k10_minus_k5_absolute_error": {
+      "mean": -0.004582759598930487,
+      "ci95": [
+        -0.01681560594644387,
+        0.007738469814491958
+      ]
+    },
+    "elbow_note": "elbow is weak and does not measure recommendation quality",
+    "own_cohort_metrics": "supplementary only; predicted pairs differ across K, so they are not comparable",
+    "conclusion": "K=5 retained as a practical choice, not a statistically proven winner; K=10 is also defensible"
+  },
+  "selection_rule_executed_in_code": "criteria disagree: lower validation RMSE of the two candidates, coverage within 95%"
+}

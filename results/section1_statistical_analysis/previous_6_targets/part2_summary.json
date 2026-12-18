@@ -1,0 +1,82 @@
+{
+  "seed": 425,
+  "targets": [
+    {
+      "target_user_id": 3324,
+      "category": "strict"
+    },
+    {
+      "target_user_id": 8527,
+      "category": "strict"
+    },
+    {
+      "target_user_id": 46702,
+      "category": "moderate"
+    },
+    {
+      "target_user_id": 8723,
+      "category": "moderate"
+    },
+    {
+      "target_user_id": 42727,
+      "category": "generous"
+    },
+    {
+      "target_user_id": 42079,
+      "category": "generous"
+    }
+  ],
+  "ratings_used": 5976479,
+  "pairs_overlap_ge_1": 281730,
+  "candidates_with_zero_overlap_per_target": {
+    "3324": 18185,
+    "8527": 8823,
+    "8723": 1430,
+    "42079": 3512,
+    "42727": 1944,
+    "46702": 4914
+  },
+  "groups": {
+    "medium": 138704,
+    "low": 100179,
+    "single": 41193,
+    "high": 1654
+  },
+  "median_overlap": 5.0,
+  "max_overlap": 59,
+  "low_high_cosine_pool": 31301,
+  "agreement_pool": 7857,
+  "relationship": {
+    "pairs_overlap_ge_2": 240537,
+    "jaccard_high_p99": 0.136986301369863,
+    "jaccard_low_median": 0.03125,
+    "cosine_median": 0.970725343394151,
+    "pearson_all_pairs": -0.2205797708822046,
+    "pearson_overlap_ge_2": -0.0818699807158344,
+    "spearman_overlap_ge_2": -0.2374816155422707,
+    "case_counts": {
+      "high cosine, low Jaccard": 34056,
+      "high cosine, high Jaccard": 6,
+      "high Jaccard, lower cosine": 2063
+    }
+  },
+  "exact_1_pairs_overlap_ge_2": 7647,
+  "exact_1_lowest_jaccard": {
+    "target_user_id": 46702,
+    "candidate_user_id": 24834,
+    "corated": 2,
+    "jaccard": 0.006211180124223602,
+    "target_total": 135,
+    "candidate_total": 189
+  },
+  "running_example": {
+    "pair": [
+      8723,
+      12944
+    ],
+    "books": 59,
+    "increases": 37,
+    "decreases": 21,
+    "unchanged": 0
+  }
+}

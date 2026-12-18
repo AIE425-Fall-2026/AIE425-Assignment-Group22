@@ -1,0 +1,21 @@
+{
+  "eligible_users": 51955,
+  "low_max": 65.0,
+  "medium_max": 78.0,
+  "targets": 60,
+  "train": 3824946,
+  "validation": 956237,
+  "test": 1195296,
+  "validation_requests": 1022,
+  "test_requests": 1380,
+  "candidate_pairs": 2467217,
+  "overlap_percent_at_least": {
+    "2": 78.14602444778875,
+    "5": 34.519622716607415,
+    "10": 6.719190083401664,
+    "20": 0.11385297685610953,
+    "40": 0.00032425198107827565
+  },
+  "overlap_median": 3.0,
+  "overlap_max": 47
+}

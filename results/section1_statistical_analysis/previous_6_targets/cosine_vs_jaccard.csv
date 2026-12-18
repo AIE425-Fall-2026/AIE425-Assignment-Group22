@@ -1,0 +1,27 @@
+target_user_id,candidate_user_id,selection,corated,raw_cosine,jaccard
+3324,24506,"low overlap, high cosine",2,0.998460,0.010811
+8527,46998,"low overlap, high cosine",4,0.993884,0.018182
+46702,17481,"low overlap, high cosine",2,1.000000,0.008811
+8723,1768,"low overlap, high cosine",2,0.993884,0.010929
+42727,49783,"low overlap, high cosine",3,0.994937,0.011494
+42079,7190,"low overlap, high cosine",4,0.995568,0.018868
+8723,12944,large overlap,59,0.917428,0.371069
+46702,35645,large overlap,59,0.963096,0.253219
+42727,11911,large overlap,45,0.986551,0.182927
+42079,12193,large overlap,33,0.976879,0.129412
+3324,46398,large overlap,32,0.956417,0.148837
+46702,597,"high agreement, low relative overlap",13,0.988024,0.051181
+42727,119,"high agreement, low relative overlap",12,0.987702,0.048780
+42079,192,"high agreement, low relative overlap",11,0.991379,0.051402
+8527,3519,"high agreement, low relative overlap",10,0.986272,0.040323
+3324,2990,"high agreement, low relative overlap",9,0.990415,0.049180
+8723,376,"high agreement, low relative overlap",8,0.985188,0.036199
+46702,9806,"high cosine, low Jaccard",2,0.993884,0.006079
+46702,24834,"high cosine, low Jaccard",2,1.000000,0.006211
+46702,35146,"high cosine, low Jaccard",2,0.997054,0.006309
+46702,12319,"high cosine, high Jaccard",37,0.991133,0.160173
+46702,35209,"high cosine, high Jaccard",32,0.991927,0.153846
+42727,30044,"high cosine, high Jaccard",31,0.990670,0.151220
+8723,12354,"high Jaccard, lower cosine",56,0.835664,0.486957
+8723,13015,"high Jaccard, lower cosine",51,0.918202,0.485714
+8723,14542,"high Jaccard, lower cosine",53,0.841029,0.473214

@@ -1,0 +1,10 @@
+target_user_id,candidate_user_id,corated,mean_abs_diff,target_total,candidate_total,raw_cosine,cosine_is_exactly_1,jaccard,relative_overlap_target,relative_overlap_candidate,overlap_group,case
+34571,2487,2,1.000000,100,135,0.999512,False,0.008584,0.020000,0.014815,low,"high cosine, low Jaccard"
+9858,30871,2,0.000000,104,124,1.000000,True,0.008850,0.019231,0.016129,low,"high cosine, low Jaccard"
+34571,9125,2,2.000000,100,127,0.996241,False,0.008889,0.020000,0.015748,low,"high cosine, low Jaccard"
+51820,46286,29,0.034483,70,52,0.999326,False,0.311828,0.414286,0.557692,medium,"high cosine, high Jaccard"
+51820,48421,21,0.000000,70,54,1.000000,True,0.203883,0.300000,0.388889,medium,"high cosine, high Jaccard"
+5897,34076,20,0.450000,61,65,0.991551,False,0.188679,0.327869,0.307692,medium,"high cosine, high Jaccard"
+8753,11260,39,1.051282,77,60,0.955192,False,0.397959,0.506494,0.650000,high,"high Jaccard, lower cosine"
+8753,8535,47,0.829787,77,90,0.949199,False,0.391667,0.610390,0.522222,high,"high Jaccard, lower cosine"
+8753,10990,41,1.024390,77,73,0.942105,False,0.376147,0.532468,0.561644,high,"high Jaccard, lower cosine"

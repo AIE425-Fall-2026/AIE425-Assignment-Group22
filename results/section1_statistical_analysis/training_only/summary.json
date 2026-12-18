@@ -1,0 +1,29 @@
+{
+  "data_used": "training split only",
+  "training_ratings": 3824946,
+  "pairs_overlap_ge_1": 1192977,
+  "groups": {
+    "low": 627985,
+    "medium": 291007,
+    "single": 273913,
+    "high": 72
+  },
+  "median_overlap": 3.0,
+  "max_overlap": 47,
+  "low_high_cosine_pool": 239485,
+  "agreement_pool": 12274,
+  "relationship": {
+    "pairs_overlap_ge_2": 919064,
+    "jaccard_high_p99": 0.1,
+    "jaccard_low_median": 0.02857142857142857,
+    "cosine_median": 0.9764672918705589,
+    "pearson_all_pairs": -0.2921262431223745,
+    "pearson_overlap_ge_2": -0.10990925279811145,
+    "spearman_overlap_ge_2": -0.30303042416842274,
+    "case_counts": {
+      "high cosine, low Jaccard": 198142,
+      "high cosine, high Jaccard": 317,
+      "high Jaccard, lower cosine": 7162
+    }
+  }
+}

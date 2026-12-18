@@ -1,0 +1,114 @@
+{
+  "recommended_configuration": "Global user-based CF",
+  "recommended_key": "global",
+  "specification": {
+    "similarity": "mean-centered cosine",
+    "beta": 40,
+    "k_max_neighbors": 40,
+    "neighbourhood": "item-specific",
+    "candidates": "all training users"
+  },
+  "decision_rule": "1) eligibility: test coverage >= 99% on the system's own cohort; 2) drop systems dominated on test common-pair RMSE and measured online time; 3) among the remaining, a cheaper system replaces the most accurate one only if its RMSE and MAE increases have 95% user-bootstrap intervals that include zero; 4) cheapest of the qualified systems.",
+  "analysis": {
+    "names": {
+      "global": "Global user-based CF",
+      "strict": "Strict clustering-based user CF",
+      "relaxed": "Boundary-relaxed clustering-based user CF",
+      "item": "Global item-based CF"
+    },
+    "eligible": {
+      "global": true,
+      "strict": true,
+      "relaxed": true,
+      "item": false
+    },
+    "dominated_by": {
+      "global": [],
+      "strict": [],
+      "relaxed": [
+        "global"
+      ]
+    },
+    "pareto_front": [
+      "global",
+      "strict"
+    ],
+    "best_accuracy_on_front": "global",
+    "qualified_for_cost_tiebreak": [
+      "global"
+    ],
+    "chosen_key": "global",
+    "chosen_method": "Global user-based CF",
+    "bootstrap": {
+      "global_to_strict": {
+        "pairs": 1373,
+        "users": 60,
+        "resamples": 2000,
+        "seed": 425,
+        "mae_diff": 0.020607776074290096,
+        "mae_diff_ci95": [
+          0.006809163872198237,
+          0.03712760599103208
+        ],
+        "mse_diff": 0.034958636637702156,
+        "mse_diff_ci95": [
+          0.009542371450541454,
+          0.06261238387176067
+        ],
+        "rmse_diff": 0.02176270695600946,
+        "rmse_diff_ci95": [
+          0.006066792940008783,
+          0.038595431094387594
+        ],
+        "interval_excludes_zero_mae": true,
+        "interval_excludes_zero_rmse": true
+      },
+      "global_to_relaxed": {
+        "pairs": 1380,
+        "users": 60,
+        "resamples": 2000,
+        "seed": 425,
+        "mae_diff": 0.001931207023188497,
+        "mae_diff_ci95": [
+          -0.004509082050833666,
+          0.009020347171125528
+        ],
+        "mse_diff": 0.004862586513486922,
+        "mse_diff_ci95": [
+          -0.006481369479023944,
+          0.016803733724152028
+        ],
+        "rmse_diff": 0.003053676387072768,
+        "rmse_diff_ci95": [
+          -0.004199608569185128,
+          0.010594933157046934
+        ],
+        "interval_excludes_zero_mae": false,
+        "interval_excludes_zero_rmse": false
+      },
+      "strict_to_relaxed": {
+        "pairs": 1373,
+        "users": 60,
+        "resamples": 2000,
+        "seed": 425,
+        "mae_diff": -0.019034518390386057,
+        "mae_diff_ci95": [
+          -0.03327495834077709,
+          -0.006381665484255754
+        ],
+        "mse_diff": -0.030545744162039035,
+        "mse_diff_ci95": [
+          -0.05518893665284025,
+          -0.00727531571022742
+        ],
+        "rmse_diff": -0.018982708809153648,
+        "rmse_diff_ci95": [
+          -0.03414947790430634,
+          -0.004642228293846658
+        ],
+        "interval_excludes_zero_mae": true,
+        "interval_excludes_zero_rmse": true
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+measure,kind,strict_K5,relaxed_L10,note
+"pair-comparison reduction, ALL-PAIRS population (formula, m=53,424)",theoretical,77.17573053,,relaxed: not defined for all pairs (cross-cluster search is run only for the 60 targets)
+"pair-comparison reduction, TARGET-COHORT executed comparisons",theoretical,77.1893816,0,relaxed searches all outside users too
+candidates with usable co-rating evidence (measured count),measured count,76.50636324,0,counts of similarities actually obtained
+training rows read by the similarity step,measured count,76.5814232,0,data-access proxy
+similarity-computation time (similarity + cross-cluster search),measured time,70.24601351,-55.43960502,"median of 5, test"
+total online execution time (all four online stages),measured time,66.43389667,-19.95043669,"median of 5, test"
+"total online + offline preprocessing, one batch of 60 users",measured time,45.2418202,-47.16069688,offline cost charged once to this batch
+total including data loading (same load for every system),measured time,41.48278091,-43.24222252,reduction shrinks as shared cost is added

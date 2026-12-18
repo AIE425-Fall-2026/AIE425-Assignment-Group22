@@ -1,0 +1,7 @@
+population,K,target_users,m,C_global_target,C_cluster_target,reduction_percent,factor,note
+target cohort (60 targets x candidates),5,60,53424,3205380,731167,77.1893816,4.383923235,defined
+target cohort (60 targets x candidates),10,60,53424,3205380,379341,88.16549052,8.44986437,defined
+target cohort (60 targets x candidates),15,60,53424,3205380,265345,91.72188633,12.08004673,defined
+target cohort (60 targets x candidates),20,60,53424,3205380,205139,93.60016597,15.62540521,defined
+target cohort (60 targets x candidates),30,60,53424,3205380,143181,95.53310372,22.38690888,defined
+target cohort (60 targets x candidates),50,60,53424,3205380,87776,97.26160393,36.51772694,defined

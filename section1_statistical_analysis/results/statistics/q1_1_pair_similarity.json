@@ -1,0 +1,10 @@
+{
+  "seed": 425,
+  "pairs_sampled": 200000,
+  "min_co_rated": 10,
+  "pairs_evaluated": 52294,
+  "median_pearson": 0.11217185176671457,
+  "mean_pearson": 0.11064407877500612,
+  "percent_negative": 35.7192029678357,
+  "percent_above_0_5": 11.393276475312655
+}

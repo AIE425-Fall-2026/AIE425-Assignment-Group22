@@ -1,0 +1,10 @@
+{
+  "mean_of_user_means": 3.9285121861910053,
+  "sd_of_user_means": 0.44954283403965745,
+  "strict_below": 3.7037407691711763,
+  "generous_above": 4.153283603210834,
+  "users_flagged_low_activity": 1,
+  "kruskal_H": 490.52244220751925,
+  "p_value": 3.050738970257421e-107,
+  "epsilon_squared": 0.009181858791298117
+}

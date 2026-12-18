@@ -1,0 +1,5 @@
+split,group,coverage % none,coverage % discounted,common pairs,common RMSE none,common RMSE discounted
+validation,frequent,1.767834793,42.92866083,8,1.322875656,0.8077444674
+validation,infrequent,31.46551724,76.72413793,44,1.343004697,1.052641015
+test,frequent,1.494954528,43.04223247,47,1.33687473,0.7293242853
+test,infrequent,34.35114504,77.48091603,71,1.051491228,0.7692650033

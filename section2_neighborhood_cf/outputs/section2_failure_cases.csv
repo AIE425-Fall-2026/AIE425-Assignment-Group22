@@ -1,0 +1,9 @@
+method,user,book,actual,predicted,abs error,contributors
+user-based,35072,9345,5,1.736687946,3.263312054,2
+user-based,51152,3649,1,4.157171759,3.1571717589999997,40
+user-based,21580,205,1,3.999700914,2.999700914,40
+user-based errors >= 2 stars (%),,,,,1.5228426395939088,
+item-based,15729,14,5,1.0,4.0,1
+item-based,30952,14,1,5.0,4.0,1
+item-based,32919,177,5,1.0,4.0,1
+item-based errors >= 2 stars (%),,,,,7.3264078731547295,

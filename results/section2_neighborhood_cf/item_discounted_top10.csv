@@ -1,0 +1,801 @@
+beta,target_id,target_title,rank,candidate_id,candidate_title,similarity,weight,common_raters,candidate_train_ratings
+5,14,Animal Farm,1,4109,Making Faces,1,1,7,207
+5,14,Animal Farm,2,9957,"Inside of a Dog: What Dogs See, Smell, and Know",1,1,5,67
+5,14,Animal Farm,3,2333,"The Mighty Storm (The Storm, #1)",0.9171702098,0.9171702098,5,319
+5,14,Animal Farm,4,7793,"The Ambassador's Mission (Traitor Spy Trilogy, #1)",0.8936555319,0.8936555319,8,87
+5,14,Animal Farm,5,7843,The Returned,0.8928215255,0.8928215255,6,107
+5,14,Animal Farm,6,5943,"By the Time You Read This, I'll Be Dead",0.8725627907,0.8725627907,8,73
+5,14,Animal Farm,7,4975,"11 Birthdays (Willow Falls, #1)",0.8703349422,0.8703349422,7,103
+5,14,Animal Farm,8,4174,The Vow: The Kim & Krickitt Carpenter Story,0.8660462517,0.8660462517,5,118
+5,14,Animal Farm,9,8763,Full Tilt (Full #2),0.8482147561,0.8482147561,7,111
+5,14,Animal Farm,10,6360,Summer People,0.8469780199,0.8469780199,5,108
+10,14,Animal Farm,1,6538,"The Master Magician (The Paper Magician Trilogy, #3)",0.8409478717,0.8409478717,13,108
+10,14,Animal Farm,2,8677,What's Eating Gilbert Grape,0.8297037091,0.8297037091,14,110
+10,14,Animal Farm,3,6526,Kitten's First Full Moon,0.7640512857,0.7640512857,10,99
+10,14,Animal Farm,4,5486,"Dark of the Moon (Virgil Flowers, #1)",0.8068414239,0.7261572815,9,142
+10,14,Animal Farm,5,5959,"One Crazy Summer (Gaither Sisters, #1)",0.7228680126,0.7228680126,10,104
+10,14,Animal Farm,6,7793,"The Ambassador's Mission (Traitor Spy Trilogy, #1)",0.8936555319,0.7149244255,8,87
+10,14,Animal Farm,7,4109,Making Faces,1,0.7,7,207
+10,14,Animal Farm,8,5943,"By the Time You Read This, I'll Be Dead",0.8725627907,0.6980502326,8,73
+10,14,Animal Farm,9,6548,Willpower: Rediscovering the Greatest Human Strength,0.6967522222,0.6967522222,12,60
+10,14,Animal Farm,10,9349,"A Modern Witch (A Modern Witch, #1)",0.6967480757,0.6967480757,10,92
+20,14,Animal Farm,1,846,Animal Farm / 1984,0.6572403976,0.6572403976,309,913
+20,14,Animal Farm,2,7869,The Consolations of Philosophy,0.6822064874,0.648096163,19,83
+20,14,Animal Farm,3,7172,The Overcoat,0.6209646649,0.6209646649,27,92
+20,14,Animal Farm,4,6827,Vampires in the Lemon Grove,0.6081063222,0.6081063222,22,123
+20,14,Animal Farm,5,3661,The Innovator's Dilemma: The Revolutionary Book that Will Change the Way You Do Business (Collins Business Essentials),0.6023134929,0.6023134929,22,120
+20,14,Animal Farm,6,8452,In the Skin of a Lion,0.6016388351,0.6016388351,20,103
+20,14,Animal Farm,7,8774,Where's Spot?,0.6246711534,0.5934375957,19,118
+20,14,Animal Farm,8,8677,What's Eating Gilbert Grape,0.8297037091,0.5807925964,14,110
+20,14,Animal Farm,9,6892,CivilWarLand in Bad Decline,0.5737211999,0.5737211999,24,108
+20,14,Animal Farm,10,8752,Miles: The Autobiography,0.5692849711,0.5692849711,21,67
+40,14,Animal Farm,1,846,Animal Farm / 1984,0.6572403976,0.6572403976,309,913
+40,14,Animal Farm,2,3093,ثلاثية غرناطة,0.4696059478,0.4696059478,46,190
+40,14,Animal Farm,3,13,1984,0.468471759,0.468471759,3588,9314
+40,14,Animal Farm,4,1899,Lone Wolf,0.459246982,0.459246982,48,450
+40,14,Animal Farm,5,3645,Bad Science,0.4403405525,0.4403405525,43,129
+40,14,Animal Farm,6,5563,Earth Abides,0.4370032813,0.4370032813,40,171
+40,14,Animal Farm,7,2633,Mercy,0.4307227365,0.4307227365,48,356
+40,14,Animal Farm,8,7172,The Overcoat,0.6209646649,0.4191511488,27,92
+40,14,Animal Farm,9,4266,"Startide Rising (The Uplift Saga, #2)",0.4141724794,0.4141724794,51,218
+40,14,Animal Farm,10,7092,Cabal,0.5197207262,0.4027835628,31,139
+5,89,The Princess Bride ,1,6187,His Last Bow: 8 Stories,1,1,9,126
+5,89,The Princess Bride ,2,8571,Essentials of Classic Italian Cooking,1,1,7,72
+5,89,The Princess Bride ,3,4462,"A Return to Love: Reflections on the Principles of ""A Course in Miracles""",1,1,6,125
+5,89,The Princess Bride ,4,4960,Love Is a Dog from Hell,1,1,6,103
+5,89,The Princess Bride ,5,5715,"The Venetian Betrayal (Cotton Malone, #3)",1,1,6,125
+5,89,The Princess Bride ,6,5837,"Shattered (The Iron Druid Chronicles, #7)",1,1,6,169
+5,89,The Princess Bride ,7,6704,Stone Butch Blues,1,1,6,76
+5,89,The Princess Bride ,8,7497,"The Winter Rose (The Tea Rose, #2)",1,1,6,107
+5,89,The Princess Bride ,9,5210,Discipline and Punish: The Birth of the Prison,1,1,5,108
+5,89,The Princess Bride ,10,5486,"Dark of the Moon (Virgil Flowers, #1)",1,1,5,142
+10,89,The Princess Bride ,1,9230,Tawny Scrawny Lion,0.9049525855,0.9049525855,16,139
+10,89,The Princess Bride ,2,6187,His Last Bow: 8 Stories,1,0.9,9,126
+10,89,The Princess Bride ,3,7947,ESV Study Bible,0.8971699453,0.8971699453,10,58
+10,89,The Princess Bride ,4,7969,"The Secret History of the Pink Carnation (Pink Carnation, #1)",0.845895242,0.845895242,11,103
+10,89,The Princess Bride ,5,3875,"Twice Bitten (Chicagoland Vampires, #3)",0.8375219452,0.8375219452,12,190
+10,89,The Princess Bride ,6,6502,"The Sword in the Stone (The Once and Future King, #1)",0.8302230271,0.8302230271,21,174
+10,89,The Princess Bride ,7,9308,The Dark Is Rising Sequence  (The Dark Is Rising #1-5),0.8234293016,0.8234293016,20,95
+10,89,The Princess Bride ,8,7323,Jamberry,0.8219254008,0.8219254008,10,149
+10,89,The Princess Bride ,9,4171,Stolen Lives: Twenty Years in a Desert Jail,0.8181231686,0.8181231686,11,193
+10,89,The Princess Bride ,10,5295,"A Stroke of Midnight (Merry Gentry, #4)",0.8015315303,0.8015315303,12,199
+20,89,The Princess Bride ,1,6502,"The Sword in the Stone (The Once and Future King, #1)",0.8302230271,0.8302230271,21,174
+20,89,The Princess Bride ,2,9308,The Dark Is Rising Sequence  (The Dark Is Rising #1-5),0.8234293016,0.8234293016,20,95
+20,89,The Princess Bride ,3,2459,Mastering the Art of French Cooking,0.732421869,0.732421869,24,257
+20,89,The Princess Bride ,4,9230,Tawny Scrawny Lion,0.9049525855,0.7239620684,16,139
+20,89,The Princess Bride ,5,3086,Fables and Reflections (The Sandman #6),0.6708117661,0.6708117661,35,388
+20,89,The Princess Bride ,6,6751,The Declaration of Independence and The Constitution of the United States,0.6629039858,0.6629039858,23,202
+20,89,The Princess Bride ,7,5840,Complete Works of Oscar Wilde,0.6606269188,0.6606269188,23,180
+20,89,The Princess Bride ,8,5207,The Days Are Just Packed: A Calvin and Hobbes Collection,0.6597647874,0.6597647874,22,171
+20,89,The Princess Bride ,9,4483,It's a Magical World: A Calvin and Hobbes Collection,0.6495421581,0.6495421581,37,245
+20,89,The Princess Bride ,10,7829,King Arthur and His Knights: Selected Tales,0.6470493841,0.6470493841,29,139
+40,89,The Princess Bride ,1,3628,The Complete Calvin and Hobbes,0.6274094267,0.6274094267,45,313
+40,89,The Princess Bride ,2,4483,It's a Magical World: A Calvin and Hobbes Collection,0.6495421581,0.6008264963,37,245
+40,89,The Princess Bride ,3,3086,Fables and Reflections (The Sandman #6),0.6708117661,0.5869602953,35,388
+40,89,The Princess Bride ,4,987,A Monster Calls,0.5768934717,0.5768934717,43,613
+40,89,The Princess Bride ,5,2937,A Game of You (The Sandman #5),0.5714503833,0.5714503833,46,408
+40,89,The Princess Bride ,6,1010,The Essential Calvin and Hobbes: A Calvin and Hobbes Treasury,0.5586610743,0.5586610743,120,771
+40,89,The Princess Bride ,7,3082,Brief Lives (The Sandman #7),0.5375373121,0.5375373121,45,380
+40,89,The Princess Bride ,8,1342,"Night Watch (Discworld, #29; City Watch, #6)",0.5296003779,0.5296003779,89,710
+40,89,The Princess Bride ,9,1313,"Band of Brothers: E Company, 506th Regiment, 101st Airborne from Normandy to Hitler's Eagle's Nest",0.5059053388,0.5059053388,44,468
+40,89,The Princess Bride ,10,2103,The Importance of Being Earnest and Other Plays,0.5049955909,0.5049955909,64,396
+5,99,"Fifty Shades Darker (Fifty Shades, #2)",1,3662,Lady and the Tramp,1,1,8,242
+5,99,"Fifty Shades Darker (Fifty Shades, #2)",2,6167,"The 39 Steps (Richard Hannay, #1)",0.9834879291,0.9834879291,5,128
+5,99,"Fifty Shades Darker (Fifty Shades, #2)",3,7031,"Why We Suck: A Feel Good Guide to Staying Fat, Loud, Lazy and Stupid",0.9662090755,0.9662090755,5,95
+5,99,"Fifty Shades Darker (Fifty Shades, #2)",4,3476,Fever Pitch,0.9503144348,0.9503144348,5,223
+5,99,"Fifty Shades Darker (Fifty Shades, #2)",5,5094,Deceptively Delicious: Simple Secrets to Get Your Kids Eating Good Food,0.9336757759,0.9336757759,5,119
+5,99,"Fifty Shades Darker (Fifty Shades, #2)",6,3412,Enduring Love,0.9267404926,0.9267404926,5,267
+5,99,"Fifty Shades Darker (Fifty Shades, #2)",7,4687,"The Seeing Stone (The Spiderwick Chronicles, #2)",0.9126828478,0.9126828478,5,161
+5,99,"Fifty Shades Darker (Fifty Shades, #2)",8,9697,"The Finding (Law of the Lycans, #5)",0.9124908997,0.9124908997,10,55
+5,99,"Fifty Shades Darker (Fifty Shades, #2)",9,8986,Your Heart Belongs to Me,0.9118258742,0.9118258742,8,122
+5,99,"Fifty Shades Darker (Fifty Shades, #2)",10,4991,Can Love Happen Twice?,0.9003692666,0.9003692666,5,49
+10,99,"Fifty Shades Darker (Fifty Shades, #2)",1,9697,"The Finding (Law of the Lycans, #5)",0.9124908997,0.9124908997,10,55
+10,99,"Fifty Shades Darker (Fifty Shades, #2)",2,843,"Fifty Shades Trilogy (Fifty Shades, #1-3)",0.883778856,0.883778856,90,347
+10,99,"Fifty Shades Darker (Fifty Shades, #2)",3,96,"Fifty Shades Freed (Fifty Shades, #3)",0.8746193884,0.8746193884,1541,2676
+10,99,"Fifty Shades Darker (Fifty Shades, #2)",4,34,"Fifty Shades of Grey (Fifty Shades, #1)",0.8410936321,0.8410936321,1636,5004
+10,99,"Fifty Shades Darker (Fifty Shades, #2)",5,2472,"The Field Guide (The Spiderwick Chronicles, #1)",0.8229401902,0.8229401902,11,297
+10,99,"Fifty Shades Darker (Fifty Shades, #2)",6,1822,"Revolution 2020: Love, Corruption, Ambition",0.8165813592,0.8165813592,14,134
+10,99,"Fifty Shades Darker (Fifty Shades, #2)",7,3662,Lady and the Tramp,1,0.8,8,242
+10,99,"Fifty Shades Darker (Fifty Shades, #2)",8,3273,Bleachers,0.789262458,0.789262458,10,284
+10,99,"Fifty Shades Darker (Fifty Shades, #2)",9,3322,The Lady and the Unicorn,0.7804080901,0.7804080901,10,285
+10,99,"Fifty Shades Darker (Fifty Shades, #2)",10,4899,A Short History of Tractors in Ukrainian,0.8570345595,0.7713311035,9,167
+20,99,"Fifty Shades Darker (Fifty Shades, #2)",1,843,"Fifty Shades Trilogy (Fifty Shades, #1-3)",0.883778856,0.883778856,90,347
+20,99,"Fifty Shades Darker (Fifty Shades, #2)",2,96,"Fifty Shades Freed (Fifty Shades, #3)",0.8746193884,0.8746193884,1541,2676
+20,99,"Fifty Shades Darker (Fifty Shades, #2)",3,34,"Fifty Shades of Grey (Fifty Shades, #1)",0.8410936321,0.8410936321,1636,5004
+20,99,"Fifty Shades Darker (Fifty Shades, #2)",4,2243,The Good Neighbor,0.6873470761,0.6873470761,26,259
+20,99,"Fifty Shades Darker (Fifty Shades, #2)",5,1409,The 3 Mistakes of My Life,0.6933693829,0.6587009138,19,198
+20,99,"Fifty Shades Darker (Fifty Shades, #2)",6,3165,"Hourglass (Evernight, #3)",0.6324415332,0.6324415332,23,194
+20,99,"Fifty Shades Darker (Fifty Shades, #2)",7,5857,Bloodrose (Nightshade #3; Nightshade World #6),0.6191119396,0.6191119396,21,134
+20,99,"Fifty Shades Darker (Fifty Shades, #2)",8,3862,"Kiss of Death (The Morganville Vampires, #8)",0.6164983522,0.6164983522,20,163
+20,99,"Fifty Shades Darker (Fifty Shades, #2)",9,865,Night Shift,0.6059561019,0.6059561019,30,1148
+20,99,"Fifty Shades Darker (Fifty Shades, #2)",10,2021,"The Twilight Collection (Twilight, #1-3)",0.599642192,0.599642192,25,277
+40,99,"Fifty Shades Darker (Fifty Shades, #2)",1,843,"Fifty Shades Trilogy (Fifty Shades, #1-3)",0.883778856,0.883778856,90,347
+40,99,"Fifty Shades Darker (Fifty Shades, #2)",2,96,"Fifty Shades Freed (Fifty Shades, #3)",0.8746193884,0.8746193884,1541,2676
+40,99,"Fifty Shades Darker (Fifty Shades, #2)",3,34,"Fifty Shades of Grey (Fifty Shades, #1)",0.8410936321,0.8410936321,1636,5004
+40,99,"Fifty Shades Darker (Fifty Shades, #2)",4,1701,"I Hope They Serve Beer in Hell (Tucker Max, #1)",0.5358839783,0.4822955805,36,381
+40,99,"Fifty Shades Darker (Fifty Shades, #2)",5,7202,"Remy (Real, #3)",0.5267176434,0.4740458791,36,142
+40,99,"Fifty Shades Darker (Fifty Shades, #2)",6,573,"Men Are from Mars, Women Are from Venus",0.5743460953,0.4738355287,33,885
+40,99,"Fifty Shades Darker (Fifty Shades, #2)",7,1899,Lone Wolf,0.4710571796,0.4710571796,53,450
+40,99,"Fifty Shades Darker (Fifty Shades, #2)",8,865,Night Shift,0.6059561019,0.4544670764,30,1148
+40,99,"Fifty Shades Darker (Fifty Shades, #2)",9,531,Beowulf,0.4512582541,0.4512582541,44,1668
+40,99,"Fifty Shades Darker (Fifty Shades, #2)",10,992,"The Twilight Saga (Twilight, #1-4)",0.4490023476,0.4490023476,93,586
+5,177,Crime and Punishment,1,8128,"Children of God (The Sparrow, #2)",1,1,7,139
+5,177,Crime and Punishment,2,3939,History of Art,1,1,5,77
+5,177,Crime and Punishment,3,8943,"No Place to Hide: Edward Snowden, the NSA, and the U.S. Surveillance State",1,1,5,69
+5,177,Crime and Punishment,4,9900,Guts,0.9386397485,0.9386397485,10,69
+5,177,Crime and Punishment,5,2851,"Chobits, Vol. 1",0.9034061913,0.9034061913,5,198
+5,177,Crime and Punishment,6,2840,Homegoing,0.8809602033,0.8809602033,8,325
+5,177,Crime and Punishment,7,9504,"The Obelisk Gate (The Broken Earth, #2)",0.8618667961,0.8618667961,5,95
+5,177,Crime and Punishment,8,4823,Execution: The Discipline of Getting Things Done,0.8523571123,0.8523571123,5,104
+5,177,Crime and Punishment,9,5528,"The Watchman (Elvis Cole, #11; Joe Pike, #1)",0.8476283453,0.8476283453,5,153
+5,177,Crime and Punishment,10,7661,Dom Casmurro,0.8474520301,0.8474520301,10,51
+10,177,Crime and Punishment,1,9900,Guts,0.9386397485,0.9386397485,10,69
+10,177,Crime and Punishment,2,7661,Dom Casmurro,0.8474520301,0.8474520301,10,51
+10,177,Crime and Punishment,3,5604,Confederates in the Attic: Dispatches from the Unfinished Civil War,0.7695816088,0.7695816088,10,149
+10,177,Crime and Punishment,4,2093,The Stand: Soul Survivors,0.7582012155,0.7582012155,12,338
+10,177,Crime and Punishment,5,7728,The Earthsea Trilogy,0.7454587262,0.7454587262,10,119
+10,177,Crime and Punishment,6,8818,"Will You Please Be Quiet, Please?",0.7430722235,0.7430722235,16,70
+10,177,Crime and Punishment,7,9606,Innocent Erendira and Other Stories,0.8118518794,0.7306666914,9,63
+10,177,Crime and Punishment,8,2840,Homegoing,0.8809602033,0.7047681626,8,325
+10,177,Crime and Punishment,9,3722,"The Story of the Lost Child (The Neapolitan Novels, #4)",0.701251702,0.701251702,23,249
+10,177,Crime and Punishment,10,8128,"Children of God (The Sparrow, #2)",1,0.7,7,139
+20,177,Crime and Punishment,1,3722,"The Story of the Lost Child (The Neapolitan Novels, #4)",0.701251702,0.701251702,23,249
+20,177,Crime and Punishment,2,6863,Everything That Rises Must Converge: Stories,0.685011955,0.685011955,20,159
+20,177,Crime and Punishment,3,4939,The Complete Stories,0.6679022514,0.6679022514,35,159
+20,177,Crime and Punishment,4,5907,Our Mutual Friend,0.6211805891,0.6211805891,26,159
+20,177,Crime and Punishment,5,2535,The Story of a New Name (The Neapolitan Novels #2),0.5945507065,0.5945507065,25,349
+20,177,Crime and Punishment,6,8818,"Will You Please Be Quiet, Please?",0.7430722235,0.5944577788,16,70
+20,177,Crime and Punishment,7,8768,The Annotated Sherlock Holmes: The Four Novels and the Fifty-Six Short Stories Complete (2 Volume Set),0.6695004657,0.5690753958,17,98
+20,177,Crime and Punishment,8,5551,The Feast of the Goat,0.5600043694,0.5600043694,21,132
+20,177,Crime and Punishment,9,852,When Breath Becomes Air,0.5569672647,0.5569672647,27,767
+20,177,Crime and Punishment,10,1815,Anne Frank Remembered: The Story of the Woman Who Helped to Hide the Frank Family,0.5532545087,0.5532545087,32,368
+40,177,Crime and Punishment,1,4939,The Complete Stories,0.6679022514,0.58441447,35,159
+40,177,Crime and Punishment,2,3124,Ficciones,0.5309650756,0.5309650756,47,225
+40,177,Crime and Punishment,3,485,The Brothers Karamazov,0.5142409887,0.5142409887,492,1507
+40,177,Crime and Punishment,4,2869,What We Talk About When We Talk About Love,0.486875239,0.474703358,39,260
+40,177,Crime and Punishment,5,3482,The Castle,0.4719202066,0.4719202066,60,213
+40,177,Crime and Punishment,6,983,Between the World and Me,0.4697479196,0.4697479196,42,670
+40,177,Crime and Punishment,7,3508,"Swann's Way (In Search of Lost Time, #1)",0.4692653188,0.4692653188,52,236
+40,177,Crime and Punishment,8,3535,The Collected Poems of W.B. Yeats,0.473407534,0.4497371573,38,264
+40,177,Crime and Punishment,9,1815,Anne Frank Remembered: The Story of the Woman Who Helped to Hide the Frank Family,0.5532545087,0.442603607,32,368
+40,177,Crime and Punishment,10,3868,The Symposium,0.5153094466,0.4251302935,33,170
+5,218,"Bared to You (Crossfire, #1)",1,3389,"Girl Online (Girl Online, #1)",1,1,6,105
+5,218,"Bared to You (Crossfire, #1)",2,7633,"Born in Death (In Death, #23)",1,1,6,157
+5,218,"Bared to You (Crossfire, #1)",3,2192,Confessions of an Ugly Stepsister,1,1,5,508
+5,218,"Bared to You (Crossfire, #1)",4,4038,"Marked / Betrayed / Chosen / Untamed (House of Night, #1-4)",0.9732811914,0.9732811914,6,128
+5,218,"Bared to You (Crossfire, #1)",5,1506,The Zahir,0.9490554909,0.9490554909,10,331
+5,218,"Bared to You (Crossfire, #1)",6,9192,"Thorn Queen (Dark Swan, #2)",0.9487820828,0.9487820828,8,98
+5,218,"Bared to You (Crossfire, #1)",7,3832,"Danse Macabre (Anita Blake, Vampire Hunter, #14)",0.9379660907,0.9379660907,17,294
+5,218,"Bared to You (Crossfire, #1)",8,2213,Lightning,0.9242502051,0.9242502051,7,470
+5,218,"Bared to You (Crossfire, #1)",9,6719,Storm Born (Dark Swan #1),0.9011225443,0.9011225443,7,160
+5,218,"Bared to You (Crossfire, #1)",10,1596,Gray Mountain,0.884917377,0.884917377,6,450
+10,218,"Bared to You (Crossfire, #1)",1,1506,The Zahir,0.9490554909,0.9490554909,10,331
+10,218,"Bared to You (Crossfire, #1)",2,3832,"Danse Macabre (Anita Blake, Vampire Hunter, #14)",0.9379660907,0.9379660907,17,294
+10,218,"Bared to You (Crossfire, #1)",3,3701,"After (After, #1)",0.8529795746,0.8529795746,18,149
+10,218,"Bared to You (Crossfire, #1)",4,2206,Lies That Chelsea Handler Told Me,0.8349539792,0.8349539792,11,215
+10,218,"Bared to You (Crossfire, #1)",5,2996,"The Gathering (Darkness Rising, #1)",0.7849760275,0.7849760275,10,284
+10,218,"Bared to You (Crossfire, #1)",6,8862,"The Bourbon Kings (The Bourbon Kings, #1)",0.7810621353,0.7810621353,10,76
+10,218,"Bared to You (Crossfire, #1)",7,573,"Men Are from Mars, Women Are from Venus",0.7668927892,0.7668927892,16,885
+10,218,"Bared to You (Crossfire, #1)",8,9192,"Thorn Queen (Dark Swan, #2)",0.9487820828,0.7590256663,8,98
+10,218,"Bared to You (Crossfire, #1)",9,372,Dress Your Family in Corduroy and Denim,0.713963522,0.713963522,11,1844
+10,218,"Bared to You (Crossfire, #1)",10,9244,"Fire Burn and Cauldron Bubble (Jolie Wilkins, #1)",0.7908991596,0.7118092437,9,73
+20,218,"Bared to You (Crossfire, #1)",1,3832,"Danse Macabre (Anita Blake, Vampire Hunter, #14)",0.9379660907,0.7972711771,17,294
+20,218,"Bared to You (Crossfire, #1)",2,3701,"After (After, #1)",0.8529795746,0.7676816172,18,149
+20,218,"Bared to You (Crossfire, #1)",3,334,"Reflected in You (Crossfire, #2)",0.6629235697,0.6629235697,551,967
+20,218,"Bared to You (Crossfire, #1)",4,573,"Men Are from Mars, Women Are from Venus",0.7668927892,0.6135142313,16,885
+20,218,"Bared to You (Crossfire, #1)",5,7760,"Damaged 2 (Damaged, #2)",0.5581747721,0.5581747721,36,98
+20,218,"Bared to You (Crossfire, #1)",6,441,Under the Dome,0.5417708868,0.5417708868,25,1708
+20,218,"Bared to You (Crossfire, #1)",7,5546,"Found in You (Fixed, #2)",0.5325874119,0.5325874119,41,113
+20,218,"Bared to You (Crossfire, #1)",8,7903,"It Ain't Me, Babe (Hades Hangmen, #1)",0.569691541,0.5127223869,18,82
+20,218,"Bared to You (Crossfire, #1)",9,617,Orange Is the New Black,0.5089664754,0.5089664754,31,1070
+20,218,"Bared to You (Crossfire, #1)",10,3031,"Everlasting (The Immortals, #6)",0.5135675264,0.4878891501,19,229
+40,218,"Bared to You (Crossfire, #1)",1,334,"Reflected in You (Crossfire, #2)",0.6629235697,0.6629235697,551,967
+40,218,"Bared to You (Crossfire, #1)",2,5546,"Found in You (Fixed, #2)",0.5325874119,0.5325874119,41,113
+40,218,"Bared to You (Crossfire, #1)",3,7760,"Damaged 2 (Damaged, #2)",0.5581747721,0.5023572949,36,98
+40,218,"Bared to You (Crossfire, #1)",4,676,"Entwined with You (Crossfire, #3)",0.4386871176,0.4386871176,405,750
+40,218,"Bared to You (Crossfire, #1)",5,6098,"If I Were You (Inside Out, #1)",0.4148486411,0.4148486411,46,123
+40,218,"Bared to You (Crossfire, #1)",6,4241,"Reaper's Property (Reapers MC, #1)",0.411287249,0.411287249,59,173
+40,218,"Bared to You (Crossfire, #1)",7,4564,"Checkmate (Neighbor from Hell, #3)",0.4017830776,0.4017830776,50,207
+40,218,"Bared to You (Crossfire, #1)",8,3832,"Danse Macabre (Anita Blake, Vampire Hunter, #14)",0.9379660907,0.3986355886,17,294
+40,218,"Bared to You (Crossfire, #1)",9,617,Orange Is the New Black,0.5089664754,0.3944490185,31,1070
+40,218,"Bared to You (Crossfire, #1)",10,3701,"After (After, #1)",0.8529795746,0.3838408086,18,149
+5,618,The Hound of the Baskervilles,1,6017,"Unnatural Death (Lord Peter Wimsey, #3)",1,1,7,127
+5,618,The Hound of the Baskervilles,2,1504,"The Battle for Skandia (Ranger's Apprentice, #4)",1,1,6,372
+5,618,The Hound of the Baskervilles,3,3467,"The Black Box (Harry Bosch, #18; Harry Bosch Universe, #22)",1,1,6,300
+5,618,The Hound of the Baskervilles,4,3600,Hocus Pocus,1,1,6,271
+5,618,The Hound of the Baskervilles,5,2067,The House Girl,1,1,5,358
+5,618,The Hound of the Baskervilles,6,3193,Bad Monkey,1,1,5,249
+5,618,The Hound of the Baskervilles,7,5951,"Toll the Hounds (The Malazan Book of the Fallen, #8)",1,1,5,161
+5,618,The Hound of the Baskervilles,8,9376,The Hand of Oberon (The Chronicles of Amber #4),1,1,5,116
+5,618,The Hound of the Baskervilles,9,6427,The Whipping Boy,0.9551729886,0.9551729886,6,181
+5,618,The Hound of the Baskervilles,10,3427,The Buddha in the Attic,0.9349520856,0.9349520856,5,301
+10,618,The Hound of the Baskervilles,1,2914,Special Topics in Calamity Physics,0.8092956998,0.8092956998,10,335
+10,618,The Hound of the Baskervilles,2,1320,"The Complete Sherlock Holmes, Vol 2",0.8078461839,0.8078461839,42,653
+10,618,The Hound of the Baskervilles,3,3366,"Echo Park (Harry Bosch, #12; Harry Bosch Universe, #14)",0.8772223673,0.7895001306,9,321
+10,618,The Hound of the Baskervilles,4,769,The Complete Sherlock Holmes,0.7508790083,0.7508790083,142,1039
+10,618,The Hound of the Baskervilles,5,2834,The Guns of August,0.7464854139,0.7464854139,12,248
+10,618,The Hound of the Baskervilles,6,3737,"Gods and Generals (The Civil War Trilogy, #1)",0.736755384,0.736755384,10,250
+10,618,The Hound of the Baskervilles,7,721,"Hyperbole and a Half: Unfortunate Situations, Flawed Coping Mechanisms, Mayhem, and Other Things That Happened",0.7094384306,0.7094384306,10,666
+10,618,The Hound of the Baskervilles,8,6017,"Unnatural Death (Lord Peter Wimsey, #3)",1,0.7,7,127
+10,618,The Hound of the Baskervilles,9,2861,"Point Blank (Alex Rider, #2)",0.6966468393,0.6966468393,11,256
+10,618,The Hound of the Baskervilles,10,3521,Neil Gaiman's Neverwhere,0.6958882056,0.6958882056,11,282
+20,618,The Hound of the Baskervilles,1,1320,"The Complete Sherlock Holmes, Vol 2",0.8078461839,0.8078461839,42,653
+20,618,The Hound of the Baskervilles,2,769,The Complete Sherlock Holmes,0.7508790083,0.7508790083,142,1039
+20,618,The Hound of the Baskervilles,3,1240,"A Scandal in Bohemia (The Adventures of Sherlock Holmes, #1)",0.5706757938,0.5706757938,71,422
+20,618,The Hound of the Baskervilles,4,6187,His Last Bow: 8 Stories,0.5601531829,0.5601531829,51,126
+20,618,The Hound of the Baskervilles,5,1956,"Little Town on the Prairie  (Little House, #7)",0.5594336494,0.5594336494,22,588
+20,618,The Hound of the Baskervilles,6,988,"Towers of Midnight (Wheel of Time, #13)",0.6906673976,0.5525339181,16,755
+20,618,The Hound of the Baskervilles,7,2464,"Rabbit, Run (Rabbit Angstrom #1)",0.5463333264,0.5463333264,25,490
+20,618,The Hound of the Baskervilles,8,4443,"The Long Goodbye (Philip Marlowe, #6)",0.5428480929,0.5428480929,23,219
+20,618,The Hound of the Baskervilles,9,5961,"Right Ho, Jeeves (Jeeves, #6)",0.655540479,0.5244323832,16,155
+20,618,The Hound of the Baskervilles,10,2397,The Further Adventures of Sherlock Holmes: After Sir Arthur Conan Doyle (Classic Crime),0.5155252602,0.5155252602,31,355
+40,618,The Hound of the Baskervilles,1,1320,"The Complete Sherlock Holmes, Vol 2",0.8078461839,0.8078461839,42,653
+40,618,The Hound of the Baskervilles,2,769,The Complete Sherlock Holmes,0.7508790083,0.7508790083,142,1039
+40,618,The Hound of the Baskervilles,3,1240,"A Scandal in Bohemia (The Adventures of Sherlock Holmes, #1)",0.5706757938,0.5706757938,71,422
+40,618,The Hound of the Baskervilles,4,6187,His Last Bow: 8 Stories,0.5601531829,0.5601531829,51,126
+40,618,The Hound of the Baskervilles,5,514,The Adventures of Sherlock Holmes,0.494337771,0.494337771,280,1451
+40,618,The Hound of the Baskervilles,6,8979,The Case-Book of Sherlock Holmes,0.492896926,0.492896926,45,105
+40,618,The Hound of the Baskervilles,7,1631,The Sign of Four,0.4825541453,0.4825541453,150,476
+40,618,The Hound of the Baskervilles,8,446,A Study in Scarlet,0.4804399002,0.4804399002,238,1279
+40,618,The Hound of the Baskervilles,9,653,Blindness,0.4916345395,0.479343676,39,995
+40,618,The Hound of the Baskervilles,10,1461,The Memoirs of Sherlock Holmes,0.4624601923,0.4624601923,117,480
+5,768,Shutter Island,1,2054,"Girls in Pants: The Third Summer of the Sisterhood (Sisterhood, #3)",1,1,5,448
+5,768,Shutter Island,2,4329,"Rot & Ruin (Rot & Ruin, #1)",0.9688054482,0.9688054482,5,151
+5,768,Shutter Island,3,7851,"The Apostle (Scot Harvath, #8)",0.930669559,0.930669559,6,100
+5,768,Shutter Island,4,4504,"Winesburg, Ohio",0.9239889251,0.9239889251,6,236
+5,768,Shutter Island,5,5726,Don't You Cry,0.9065275665,0.9065275665,5,155
+5,768,Shutter Island,6,2953,Super Sad True Love Story,0.9017213613,0.9017213613,6,338
+5,768,Shutter Island,7,394,"Shadow Kiss (Vampire Academy, #3)",0.8956228895,0.8956228895,6,1329
+5,768,Shutter Island,8,4027,"Morality for Beautiful Girls (No. 1 Ladies' Detective Agency, #3)",0.8893935649,0.8893935649,6,255
+5,768,Shutter Island,9,5819,The Farm,0.8757707554,0.8757707554,6,115
+5,768,Shutter Island,10,5164,"14th Deadly Sin (Women’s Murder Club, #14)",0.8740485728,0.8740485728,5,131
+10,768,Shutter Island,1,4420,Natchez Burning,0.8138618658,0.8138618658,10,225
+10,768,Shutter Island,2,4546,"Broken (Will Trent, #4)",0.8236854889,0.74131694,9,171
+10,768,Shutter Island,3,1957,I Capture the Castle,0.7314889657,0.7314889657,12,551
+10,768,Shutter Island,4,3690,"Second Son (Jack Reacher, #15.5)",0.7278353818,0.7278353818,11,188
+10,768,Shutter Island,5,3028,Sarum: The Novel of England,0.7225492127,0.7225492127,11,330
+10,768,Shutter Island,6,1069,"SuperFreakonomics: Global Cooling, Patriotic Prostitutes And Why Suicide Bombers Should Buy Life Insurance",0.7056306895,0.7056306895,12,516
+10,768,Shutter Island,7,3254,"The Stupidest Angel: A Heartwarming Tale of Christmas Terror (Pine Cove, #3)",0.7730914884,0.6957823396,9,322
+10,768,Shutter Island,8,2923,"Practical Demonkeeping (Pine Cove, #1)",0.6913146633,0.6913146633,10,290
+10,768,Shutter Island,9,756,"The Iron King (The Iron Fey, #1)",0.8494602213,0.679568177,8,779
+10,768,Shutter Island,10,2504,"Sin City, Vol. 1: The Hard Goodbye (Sin City, #1)",0.8451524493,0.6761219594,8,350
+20,768,Shutter Island,1,314,"Inkheart (Inkworld, #1)",0.5825026537,0.5825026537,23,1827
+20,768,Shutter Island,2,1868,I Am Legend,0.5542816515,0.5542816515,22,438
+20,768,Shutter Island,3,391,The Lorax,0.5463155281,0.5463155281,24,1763
+20,768,Shutter Island,4,356,"The Bad Beginning (A Series of Unfortunate Events, #1)",0.5378682038,0.5378682038,21,1946
+20,768,Shutter Island,5,886,The Girl with All the Gifts,0.5557705493,0.5279820218,19,828
+20,768,Shutter Island,6,739,Different Seasons,0.5166314795,0.5166314795,62,1295
+20,768,Shutter Island,7,1770,NOS4A2,0.5393732266,0.5124045653,19,475
+20,768,Shutter Island,8,746,"The Lies of Locke Lamora (Gentleman Bastard, #1)",0.5676170589,0.510855353,18,1007
+20,768,Shutter Island,9,1153,"A Dirty Job (Grim Reaper, #1)",0.5312017572,0.5046416694,19,657
+20,768,Shutter Island,10,5528,"The Watchman (Elvis Cole, #11; Joe Pike, #1)",0.5936351032,0.5045898377,17,153
+40,768,Shutter Island,1,739,Different Seasons,0.5166314795,0.5166314795,62,1295
+40,768,Shutter Island,2,1176,Mystic River,0.4419483427,0.4419483427,198,777
+40,768,Shutter Island,3,1160,"The Big Sleep (Philip Marlowe, #1)",0.4305769287,0.4305769287,40,733
+40,768,Shutter Island,4,1974,Ghost Story,0.3888931501,0.3888931501,47,497
+40,768,Shutter Island,5,1247,Rosemary's Baby,0.3719714748,0.3719714748,56,679
+40,768,Shutter Island,6,344,Naked,0.3734684394,0.3641317284,39,1756
+40,768,Shutter Island,7,414,Little Bee,0.3469841395,0.3469841395,49,1873
+40,768,Shutter Island,8,295,11/22/63,0.3365093702,0.3365093702,115,2385
+40,768,Shutter Island,9,314,"Inkheart (Inkworld, #1)",0.5825026537,0.3349390259,23,1827
+40,768,Shutter Island,10,353,Othello,0.3503498694,0.332832376,38,2206
+5,786,Falling Up,1,2186,The Six Wives of Henry VIII,1,1,6,304
+5,786,Falling Up,2,2294,"Enclave (Razorland, #1)",1,1,6,334
+5,786,Falling Up,3,2860,Till We Have Faces,1,1,6,296
+5,786,Falling Up,4,3342,The Myth of Sisyphus and Other Essays,1,1,6,245
+5,786,Falling Up,5,2334,The Song of Achilles,1,1,5,317
+5,786,Falling Up,6,3054,Harry Potter and the Chamber of Secrets: Sheet Music for Flute with C.D,1,1,5,189
+5,786,Falling Up,7,3318,"Birthmarked (Birthmarked, #1)",1,1,5,235
+5,786,Falling Up,8,5725,"Big Nate Strikes Again (Big Nate Novels, #2)",1,1,5,63
+5,786,Falling Up,9,7010,"The Walking Dead, Vol. 07: The Calm Before",1,1,5,119
+5,786,Falling Up,10,7116,"The Unusual Suspects (The Sisters Grimm, #2)",1,1,5,130
+10,786,Falling Up,1,3596,Llama Llama Red Pajama,0.8363416951,0.8363416951,12,187
+10,786,Falling Up,2,7853,Wemberly Worried,0.907069402,0.8163624618,9,96
+10,786,Falling Up,3,3648,"Wolf-Speaker (Immortals, #2)",0.8983404202,0.8085063782,9,301
+10,786,Falling Up,4,6860,Frédéric,0.7661684159,0.7661684159,14,171
+10,786,Falling Up,5,2903,The Power of Myth,0.7657191346,0.7657191346,11,396
+10,786,Falling Up,6,2123,George's Marvellous Medicine,0.7520828288,0.7520828288,18,410
+10,786,Falling Up,7,278,A Light in the Attic,0.7428846471,0.7428846471,461,2550
+10,786,Falling Up,8,8455,The Missing Piece Meets the Big O ,0.7413207353,0.7413207353,36,104
+10,786,Falling Up,9,677,"Born to Run: A Hidden Tribe, Superathletes, and the Greatest Race the World Has Never Seen",0.8236585474,0.7412926926,9,827
+10,786,Falling Up,10,2490,The Legend of Sleepy Hollow and Other Stories,0.7389532504,0.7389532504,14,457
+20,786,Falling Up,1,278,A Light in the Attic,0.7428846471,0.7428846471,461,2550
+20,786,Falling Up,2,8455,The Missing Piece Meets the Big O ,0.7413207353,0.7413207353,36,104
+20,786,Falling Up,3,8619,Every Thing on It,0.7349025765,0.7349025765,31,94
+20,786,Falling Up,4,1258,The Twits,0.6865542597,0.6865542597,42,692
+20,786,Falling Up,5,2123,George's Marvellous Medicine,0.7520828288,0.6768745459,18,410
+20,786,Falling Up,6,6702,Animalia,0.6558779856,0.6558779856,28,151
+20,786,Falling Up,7,50,Where the Sidewalk Ends,0.6551563978,0.6551563978,390,5261
+20,786,Falling Up,8,513,The Hiding Place: The Triumphant True Story of Corrie Ten Boom,0.6486367,0.6486367,27,1111
+20,786,Falling Up,9,3344,The Road Not Taken and Other Poems,0.7115050065,0.6403545059,18,327
+20,786,Falling Up,10,2078,The Complete Tales,0.6397041529,0.6397041529,37,561
+40,786,Falling Up,1,278,A Light in the Attic,0.7428846471,0.7428846471,461,2550
+40,786,Falling Up,2,1258,The Twits,0.6865542597,0.6865542597,42,692
+40,786,Falling Up,3,8455,The Missing Piece Meets the Big O ,0.7413207353,0.6671886618,36,104
+40,786,Falling Up,4,50,Where the Sidewalk Ends,0.6551563978,0.6551563978,390,5261
+40,786,Falling Up,5,4862,The Missing Piece,0.5923947456,0.5923947456,69,204
+40,786,Falling Up,6,2078,The Complete Tales,0.6397041529,0.5917263415,37,561
+40,786,Falling Up,7,8619,Every Thing on It,0.7349025765,0.5695494968,31,94
+40,786,Falling Up,8,3101,The Raven and other poems,0.5765718699,0.5189146829,36,288
+40,786,Falling Up,9,158,"Charlie and the Chocolate Factory (Charlie Bucket, #1)",0.478088791,0.478088791,133,3805
+40,786,Falling Up,10,3363,Dr. Seuss's ABC: An Amazing Alphabet Book! (Bright and Early Board Books),0.4777616251,0.4777616251,47,263
+5,941,The Hours,1,4475,Zorba the Greek,1,1,5,175
+5,941,The Hours,2,8781,Strip Tease,1,1,5,109
+5,941,The Hours,3,5926,The Night Watch,0.9300006948,0.9300006948,5,133
+5,941,The Hours,4,1115,A Stolen Life,0.9144003707,0.9144003707,5,433
+5,941,The Hours,5,4261,"Moo, Baa, La La La!",0.9143879445,0.9143879445,5,244
+5,941,The Hours,6,2885,Dewey: The Small-Town Library Cat Who Touched the World,0.8899479677,0.8899479677,5,266
+5,941,The Hours,7,2397,The Further Adventures of Sherlock Holmes: After Sir Arthur Conan Doyle (Classic Crime),0.8896104442,0.8896104442,6,355
+5,941,The Hours,8,1685,Salem Falls,0.8826236316,0.8826236316,5,490
+5,941,The Hours,9,6569,"Birds of a Feather (Maisie Dobbs, #2)",0.8778035694,0.8778035694,5,125
+5,941,The Hours,10,2108,The Letters of Vincent van Gogh,0.8645494231,0.8645494231,5,155
+10,941,The Hours,1,6125,Runaway,0.839923349,0.839923349,13,128
+10,941,The Hours,2,564,It's Kind of a Funny Story,0.737147741,0.737147741,10,611
+10,941,The Hours,3,1113,Thus Spoke Zarathustra,0.7188836434,0.7188836434,11,453
+10,941,The Hours,4,3911,Drown,0.7167874831,0.7167874831,14,209
+10,941,The Hours,5,5051,"Galileo's Daughter: A Historical Memoir of Science, Faith and Love",0.7126708183,0.7126708183,11,180
+10,941,The Hours,6,1629,"The Tombs of Atuan (Earthsea Cycle, #2)",0.7867061375,0.7080355238,9,564
+10,941,The Hours,7,1538,A Spool of Blue Thread,0.6930891627,0.6930891627,15,561
+10,941,The Hours,8,5257,The Edible Woman,0.6895293046,0.6895293046,12,173
+10,941,The Hours,9,2967,The Bookseller of Kabul,0.6838619979,0.6838619979,12,302
+10,941,The Hours,10,5950,Ella Minnow Pea: A Novel in Letters,0.748767885,0.6738910965,9,144
+20,941,The Hours,1,3311,The Hundred Secret Senses,0.5794898912,0.5794898912,20,316
+20,941,The Hours,2,6125,Runaway,0.839923349,0.5459501768,13,128
+20,941,The Hours,3,555,"Hamlet: Screenplay, Introduction And Film Diary",0.5260874864,0.5260874864,25,971
+20,941,The Hours,4,1017,The Girl You Left Behind,0.5798198484,0.5218378636,18,662
+20,941,The Hours,5,1538,A Spool of Blue Thread,0.6930891627,0.519816872,15,561
+20,941,The Hours,6,3911,Drown,0.7167874831,0.5017512382,14,209
+20,941,The Hours,7,4508,Five Quarters of the Orange,0.5822786914,0.4949368877,17,236
+20,941,The Hours,8,665,"The Passage (The Passage, #1)",0.4873255276,0.4873255276,24,1257
+20,941,The Hours,9,1695,The Jungle Books,0.5373801345,0.483642121,18,709
+20,941,The Hours,10,908,The Tenth Circle,0.4774590699,0.4774590699,22,851
+40,941,The Hours,1,1312,White Noise,0.4607605829,0.4377225538,38,627
+40,941,The Hours,2,1393,Brideshead Revisited: The Sacred and Profane Memories of Captain Charles Ryder,0.4081738765,0.4081738765,41,670
+40,941,The Hours,3,1144,Prodigal Summer,0.4080335906,0.4080335906,59,795
+40,941,The Hours,4,2603,Here on Earth,0.4399370456,0.395943341,36,419
+40,941,The Hours,5,2314,Light in August,0.4039131521,0.3736196657,37,502
+40,941,The Hours,6,1566,Ethan Frome,0.3675458798,0.3675458798,42,747
+40,941,The Hours,7,4793,Bee Season,0.3948915027,0.36527464,37,285
+40,941,The Hours,8,2079,"American Pastoral (The American Trilogy, #1)",0.3546688797,0.3546688797,51,471
+40,941,The Hours,9,1317,Drowning Ruth,0.3342373811,0.3342373811,49,687
+40,941,The Hours,10,1319,"All the Pretty Horses (The Border Trilogy, #1)",0.3323438965,0.3323438965,40,720
+5,986,The Girl Who Loved Tom Gordon,1,2235,"The A.B.C. Murders (Hercule Poirot, #13)",1,1,5,373
+5,986,The Girl Who Loved Tom Gordon,2,2617,The Kind Worth Killing,1,1,5,278
+5,986,The Girl Who Loved Tom Gordon,3,3652,"Revenge of the Witch (The Last Apprentice / Wardstone Chronicles, #1)",0.9737943332,0.9737943332,5,205
+5,986,The Girl Who Loved Tom Gordon,4,2282,"Max (Maximum Ride, #5)",0.9683565284,0.9683565284,6,395
+5,986,The Girl Who Loved Tom Gordon,5,810,"Ouran High School Host Club, Vol. 1 (Ouran High School Host Club, #1)",0.926692074,0.926692074,5,423
+5,986,The Girl Who Loved Tom Gordon,6,4081,I am Charlotte Simmons,0.9236970625,0.9236970625,9,242
+5,986,The Girl Who Loved Tom Gordon,7,5326,"VALIS (VALIS Trilogy, #1)",0.9191317994,0.9191317994,5,168
+5,986,The Girl Who Loved Tom Gordon,8,4447,"The Cat Who Could Read Backwards (Cat Who..., #1)",0.9091415915,0.9091415915,5,182
+5,986,The Girl Who Loved Tom Gordon,9,4686,"The Big Over Easy (Nursery Crime, #1)",0.9080803731,0.9080803731,5,222
+5,986,The Girl Who Loved Tom Gordon,10,5097,Scarlet Feather,0.9065493671,0.9065493671,5,159
+10,986,The Girl Who Loved Tom Gordon,1,4081,I am Charlotte Simmons,0.9236970625,0.8313273562,9,242
+10,986,The Girl Who Loved Tom Gordon,2,4639,Back Roads,0.7755759606,0.7755759606,11,195
+10,986,The Girl Who Loved Tom Gordon,3,3979,The Rule of Four,0.7734323112,0.7734323112,12,270
+10,986,The Girl Who Loved Tom Gordon,4,1286,Quidditch Through the Ages,0.8493667274,0.7644300547,9,589
+10,986,The Girl Who Loved Tom Gordon,5,2056,"New Spring (Wheel of Time, #0)",0.849133017,0.7642197153,9,444
+10,986,The Girl Who Loved Tom Gordon,6,2673,"Rainbow Six (Jack Ryan Universe, #10)",0.7381537657,0.7381537657,10,296
+10,986,The Girl Who Loved Tom Gordon,7,4590,"The Overlook (Harry Bosch, #13; Harry Bosch Universe, #15)",0.7778303458,0.7000473112,9,252
+10,986,The Girl Who Loved Tom Gordon,8,664,Breakfast at Tiffany's,0.6840159987,0.6840159987,16,1133
+10,986,The Girl Who Loved Tom Gordon,9,8630,Blockade Billy,0.6734346601,0.6734346601,33,146
+10,986,The Girl Who Loved Tom Gordon,10,1526,The Red Badge of Courage,0.6709181658,0.6709181658,15,833
+20,986,The Girl Who Loved Tom Gordon,1,8630,Blockade Billy,0.6734346601,0.6734346601,33,146
+20,986,The Girl Who Loved Tom Gordon,2,4187,Suffer the Children,0.5984148739,0.5984148739,30,195
+20,986,The Girl Who Loved Tom Gordon,3,706,Around the World in Eighty Days,0.5812802885,0.5812802885,24,1152
+20,986,The Girl Who Loved Tom Gordon,4,773,The Taming of the Shrew,0.5664803588,0.5664803588,20,1424
+20,986,The Girl Who Loved Tom Gordon,5,882,Eye of the Needle,0.566370858,0.566370858,33,950
+20,986,The Girl Who Loved Tom Gordon,6,446,A Study in Scarlet,0.5548638078,0.5548638078,21,1279
+20,986,The Girl Who Loved Tom Gordon,7,664,Breakfast at Tiffany's,0.6840159987,0.5472127989,16,1133
+20,986,The Girl Who Loved Tom Gordon,8,5568,The Colorado Kid (Hard Case Crime #13),0.5432292183,0.5432292183,60,201
+20,986,The Girl Who Loved Tom Gordon,9,473,"In the Woods (Dublin Murder Squad, #1)",0.5346210709,0.5346210709,36,1348
+20,986,The Girl Who Loved Tom Gordon,10,646,The Canterbury Tales,0.5330588636,0.5330588636,24,1706
+40,986,The Girl Who Loved Tom Gordon,1,8630,Blockade Billy,0.6734346601,0.5555835946,33,146
+40,986,The Girl Who Loved Tom Gordon,2,5568,The Colorado Kid (Hard Case Crime #13),0.5432292183,0.5432292183,60,201
+40,986,The Girl Who Loved Tom Gordon,3,7887,Storm of the Century: An Original Screenplay,0.5270005804,0.5270005804,52,160
+40,986,The Girl Who Loved Tom Gordon,4,911,Gerald's Game,0.4849605993,0.4849605993,304,1075
+40,986,The Girl Who Loved Tom Gordon,5,473,"In the Woods (Dublin Murder Squad, #1)",0.5346210709,0.4811589638,36,1348
+40,986,The Girl Who Loved Tom Gordon,6,1592,Airframe,0.4762040898,0.4762040898,42,624
+40,986,The Girl Who Loved Tom Gordon,7,882,Eye of the Needle,0.566370858,0.4672559578,33,950
+40,986,The Girl Who Loved Tom Gordon,8,609,Cell,0.4517814694,0.4517814694,290,1163
+40,986,The Girl Who Loved Tom Gordon,9,4187,Suffer the Children,0.5984148739,0.4488111554,30,195
+40,986,The Girl Who Loved Tom Gordon,10,3937,Blaze,0.4363167927,0.4363167927,92,293
+5,5336,The First American: The Life and Times of Benjamin Franklin,1,362,The Screwtape Letters,1,1,7,1585
+5,5336,The First American: The Life and Times of Benjamin Franklin,2,229,Alice's Adventures in Wonderland & Through the Looking-Glass,1,1,6,2986
+5,5336,The First American: The Life and Times of Benjamin Franklin,3,25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)",1,1,5,9837
+5,5336,The First American: The Life and Times of Benjamin Franklin,4,515,The Prince of Tides,1,1,5,1695
+5,5336,The First American: The Life and Times of Benjamin Franklin,5,728,"Brown Bear, Brown Bear, What Do You See?",1,1,5,827
+5,5336,The First American: The Life and Times of Benjamin Franklin,6,8174,Washington's Crossing,0.8783807079,0.8783807079,7,54
+5,5336,The First American: The Life and Times of Benjamin Franklin,7,2053,All the King's Men,0.8528602927,0.8528602927,5,540
+5,5336,The First American: The Life and Times of Benjamin Franklin,8,317,I Know Why the Caged Bird Sings,1,0.8,4,1948
+5,5336,The First American: The Life and Times of Benjamin Franklin,9,398,Fast Food Nation: The Dark Side of the All-American Meal,1,0.8,4,1342
+5,5336,The First American: The Life and Times of Benjamin Franklin,10,493,Mere Christianity,1,0.8,4,1148
+10,5336,The First American: The Life and Times of Benjamin Franklin,1,109,Les Misérables,0.7800684116,0.7800684116,13,3057
+10,5336,The First American: The Life and Times of Benjamin Franklin,2,362,The Screwtape Letters,1,0.7,7,1585
+10,5336,The First American: The Life and Times of Benjamin Franklin,3,83,A Tale of Two Cities,0.6759045557,0.6759045557,11,4198
+10,5336,The First American: The Life and Times of Benjamin Franklin,4,8174,Washington's Crossing,0.8783807079,0.6148664955,7,54
+10,5336,The First American: The Life and Times of Benjamin Franklin,5,2175,Alexander Hamilton,0.6135497976,0.6135497976,11,272
+10,5336,The First American: The Life and Times of Benjamin Franklin,6,229,Alice's Adventures in Wonderland & Through the Looking-Glass,1,0.6,6,2986
+10,5336,The First American: The Life and Times of Benjamin Franklin,7,97,Dracula,0.7310234483,0.5848187586,8,4191
+10,5336,The First American: The Life and Times of Benjamin Franklin,8,160,Great Expectations,0.707745916,0.5661967328,8,4046
+10,5336,The First American: The Life and Times of Benjamin Franklin,9,2651,Undaunted Courage: The Pioneering First Mission to Explore America's Wild Frontier,0.7960199501,0.5572139651,7,293
+10,5336,The First American: The Life and Times of Benjamin Franklin,10,2253,1491: New Revelations of the Americas Before Columbus,0.7635103604,0.5344572523,7,293
+20,5336,The First American: The Life and Times of Benjamin Franklin,1,16,"The Girl with the Dragon Tattoo (Millennium, #1)",0.5295082427,0.5295082427,21,9092
+20,5336,The First American: The Life and Times of Benjamin Franklin,2,109,Les Misérables,0.7800684116,0.5070444676,13,3057
+20,5336,The First American: The Life and Times of Benjamin Franklin,3,7,The Hobbit,0.484721777,0.4362495993,18,9821
+20,5336,The First American: The Life and Times of Benjamin Franklin,4,83,A Tale of Two Cities,0.6759045557,0.3717475056,11,4198
+20,5336,The First American: The Life and Times of Benjamin Franklin,5,362,The Screwtape Letters,1,0.35,7,1585
+20,5336,The First American: The Life and Times of Benjamin Franklin,6,2175,Alexander Hamilton,0.6135497976,0.3374523887,11,272
+20,5336,The First American: The Life and Times of Benjamin Franklin,7,8174,Washington's Crossing,0.8783807079,0.3074332478,7,54
+20,5336,The First American: The Life and Times of Benjamin Franklin,8,229,Alice's Adventures in Wonderland & Through the Looking-Glass,1,0.3,6,2986
+20,5336,The First American: The Life and Times of Benjamin Franklin,9,97,Dracula,0.7310234483,0.2924093793,8,4191
+20,5336,The First American: The Life and Times of Benjamin Franklin,10,160,Great Expectations,0.707745916,0.2830983664,8,4046
+40,5336,The First American: The Life and Times of Benjamin Franklin,1,16,"The Girl with the Dragon Tattoo (Millennium, #1)",0.5295082427,0.2779918274,21,9092
+40,5336,The First American: The Life and Times of Benjamin Franklin,2,109,Les Misérables,0.7800684116,0.2535222338,13,3057
+40,5336,The First American: The Life and Times of Benjamin Franklin,3,7,The Hobbit,0.484721777,0.2181247996,18,9821
+40,5336,The First American: The Life and Times of Benjamin Franklin,4,83,A Tale of Two Cities,0.6759045557,0.1858737528,11,4198
+40,5336,The First American: The Life and Times of Benjamin Franklin,5,362,The Screwtape Letters,1,0.175,7,1585
+40,5336,The First American: The Life and Times of Benjamin Franklin,6,2175,Alexander Hamilton,0.6135497976,0.1687261943,11,272
+40,5336,The First American: The Life and Times of Benjamin Franklin,7,366,John Adams,0.2110883981,0.1635935086,31,812
+40,5336,The First American: The Life and Times of Benjamin Franklin,8,8174,Washington's Crossing,0.8783807079,0.1537166239,7,54
+40,5336,The First American: The Life and Times of Benjamin Franklin,9,229,Alice's Adventures in Wonderland & Through the Looking-Glass,1,0.15,6,2986
+40,5336,The First American: The Life and Times of Benjamin Franklin,10,97,Dracula,0.7310234483,0.1462046897,8,4191
+5,6655,"The Candymakers (The Candymakers, #1)",1,9490,"The Penderwicks on Gardam Street (The Penderwicks, #2)",1,1,5,97
+5,6655,"The Candymakers (The Candymakers, #1)",2,536,"Red Queen (Red Queen, #1)",0.8709552069,0.8709552069,6,1151
+5,6655,"The Candymakers (The Candymakers, #1)",3,3947,"The Mysterious Benedict Society and the Perilous Journey (The Mysterious Benedict Society, #2)",0.8463262055,0.8463262055,6,221
+5,6655,"The Candymakers (The Candymakers, #1)",4,2428,"Only the Good Spy Young (Gallagher Girls, #4)",1,0.8,4,285
+5,6655,"The Candymakers (The Candymakers, #1)",5,4207,"The Medusa Plot (39 Clues: Cahills vs. Vespers, #1)",1,0.8,4,136
+5,6655,"The Candymakers (The Candymakers, #1)",6,6537,"The Enchantress Returns (The Land of Stories, #2)",1,0.8,4,77
+5,6655,"The Candymakers (The Candymakers, #1)",7,9069,A Corner of the Universe,1,0.8,4,76
+5,6655,"The Candymakers (The Candymakers, #1)",8,206,"The Selection (The Selection, #1)",0.7652188534,0.7652188534,9,1896
+5,6655,"The Candymakers (The Candymakers, #1)",9,4814,Because of Mr. Terupt,0.7640061145,0.7640061145,5,107
+5,6655,"The Candymakers (The Candymakers, #1)",10,2146,"The Wishing Spell (The Land of Stories, #1)",0.9426748332,0.7541398665,4,157
+10,6655,"The Candymakers (The Candymakers, #1)",1,6643,Every Soul a Star,0.7423039705,0.7423039705,11,98
+10,6655,"The Candymakers (The Candymakers, #1)",2,42,"Little Women (Little Women, #1)",0.7183932742,0.7183932742,11,6796
+10,6655,"The Candymakers (The Candymakers, #1)",3,428,"The Mark of Athena (The Heroes of Olympus, #3)",0.7011843096,0.7011843096,10,1200
+10,6655,"The Candymakers (The Candymakers, #1)",4,206,"The Selection (The Selection, #1)",0.7652188534,0.6886969681,9,1896
+10,6655,"The Candymakers (The Candymakers, #1)",5,5913,A Mango-Shaped Space,0.6793518372,0.6793518372,12,120
+10,6655,"The Candymakers (The Candymakers, #1)",6,41,"The Lightning Thief (Percy Jackson and the Olympians, #1)",0.6124095793,0.6124095793,18,4827
+10,6655,"The Candymakers (The Candymakers, #1)",7,23,"Harry Potter and the Chamber of Secrets (Harry Potter, #2)",0.555635335,0.555635335,19,10065
+10,6655,"The Candymakers (The Candymakers, #1)",8,684,"The House of Hades (The Heroes of Olympus, #4)",0.597167102,0.5374503918,9,972
+10,6655,"The Candymakers (The Candymakers, #1)",9,837,"Every Day (Every Day, #1)",0.7515277117,0.5260693982,7,689
+10,6655,"The Candymakers (The Candymakers, #1)",10,536,"Red Queen (Red Queen, #1)",0.8709552069,0.5225731241,6,1151
+20,6655,"The Candymakers (The Candymakers, #1)",1,41,"The Lightning Thief (Percy Jackson and the Olympians, #1)",0.6124095793,0.5511686213,18,4827
+20,6655,"The Candymakers (The Candymakers, #1)",2,23,"Harry Potter and the Chamber of Secrets (Harry Potter, #2)",0.555635335,0.5278535682,19,10065
+20,6655,"The Candymakers (The Candymakers, #1)",3,25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)",0.4789095023,0.431018552,18,9837
+20,6655,"The Candymakers (The Candymakers, #1)",4,6643,Every Soul a Star,0.7423039705,0.4082671838,11,98
+20,6655,"The Candymakers (The Candymakers, #1)",5,5913,A Mango-Shaped Space,0.6793518372,0.4076111023,12,120
+20,6655,"The Candymakers (The Candymakers, #1)",6,42,"Little Women (Little Women, #1)",0.7183932742,0.3951163008,11,6796
+20,6655,"The Candymakers (The Candymakers, #1)",7,428,"The Mark of Athena (The Heroes of Olympus, #3)",0.7011843096,0.3505921548,10,1200
+20,6655,"The Candymakers (The Candymakers, #1)",8,206,"The Selection (The Selection, #1)",0.7652188534,0.344348484,9,1896
+20,6655,"The Candymakers (The Candymakers, #1)",9,163,"The Lost Hero (The Heroes of Olympus, #1)",0.3390383418,0.3220864247,19,2002
+20,6655,"The Candymakers (The Candymakers, #1)",10,184,Matilda,0.4945555771,0.2967333463,12,3010
+40,6655,"The Candymakers (The Candymakers, #1)",1,41,"The Lightning Thief (Percy Jackson and the Olympians, #1)",0.6124095793,0.2755843107,18,4827
+40,6655,"The Candymakers (The Candymakers, #1)",2,23,"Harry Potter and the Chamber of Secrets (Harry Potter, #2)",0.555635335,0.2639267841,19,10065
+40,6655,"The Candymakers (The Candymakers, #1)",3,25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)",0.4789095023,0.215509276,18,9837
+40,6655,"The Candymakers (The Candymakers, #1)",4,6643,Every Soul a Star,0.7423039705,0.2041335919,11,98
+40,6655,"The Candymakers (The Candymakers, #1)",5,5913,A Mango-Shaped Space,0.6793518372,0.2038055512,12,120
+40,6655,"The Candymakers (The Candymakers, #1)",6,42,"Little Women (Little Women, #1)",0.7183932742,0.1975581504,11,6796
+40,6655,"The Candymakers (The Candymakers, #1)",7,428,"The Mark of Athena (The Heroes of Olympus, #3)",0.7011843096,0.1752960774,10,1200
+40,6655,"The Candymakers (The Candymakers, #1)",8,206,"The Selection (The Selection, #1)",0.7652188534,0.172174242,9,1896
+40,6655,"The Candymakers (The Candymakers, #1)",9,163,"The Lost Hero (The Heroes of Olympus, #1)",0.3390383418,0.1610432124,19,2002
+40,6655,"The Candymakers (The Candymakers, #1)",10,184,Matilda,0.4945555771,0.1483666731,12,3010
+5,7091,"Rise of the Elgen (Michael Vey, #2)",1,1008,"The Power of Six (Lorien Legacies, #2)",1,1,7,615
+5,7091,"Rise of the Elgen (Michael Vey, #2)",2,1050,"The Knife of Never Letting Go (Chaos Walking, #1)",1,1,6,689
+5,7091,"Rise of the Elgen (Michael Vey, #2)",3,3157,"Halt's Peril (Ranger's Apprentice, #9)",1,1,5,235
+5,7091,"Rise of the Elgen (Michael Vey, #2)",4,4339,"Tiger's Quest (The Tiger Saga, #2)",1,1,5,173
+5,7091,"Rise of the Elgen (Michael Vey, #2)",5,1634,"The Magician (The Secrets of the Immortal Nicholas Flamel, #2)",0.885409949,0.885409949,7,437
+5,7091,"Rise of the Elgen (Michael Vey, #2)",6,1192,Between Shades of Gray,0.8623642744,0.8623642744,5,549
+5,7091,"Rise of the Elgen (Michael Vey, #2)",7,2599,"The Fall of Five (Lorien Legacies, #4)",0.8487130255,0.8487130255,6,315
+5,7091,"Rise of the Elgen (Michael Vey, #2)",8,607,"City of Heavenly Fire (The Mortal Instruments, #6)",0.8472921959,0.8472921959,5,1162
+5,7091,"Rise of the Elgen (Michael Vey, #2)",9,1353,"Winter (The Lunar Chronicles, #4)",0.8370839634,0.8370839634,6,661
+5,7091,"Rise of the Elgen (Michael Vey, #2)",10,1716,"The Rise of Nine (Lorien Legacies, #3)",0.8297423323,0.8297423323,7,445
+10,7091,"Rise of the Elgen (Michael Vey, #2)",1,2719,"The Sorcerer in the North (Ranger's Apprentice, #5)",0.7735814307,0.7735814307,10,298
+10,7091,"Rise of the Elgen (Michael Vey, #2)",2,4596,"The Prisoner of Cell 25 (Michael Vey, #1)",0.7461027131,0.7461027131,41,139
+10,7091,"Rise of the Elgen (Michael Vey, #2)",3,53,"Eragon (The Inheritance Cycle, #1)",0.7367099426,0.7367099426,12,4463
+10,7091,"Rise of the Elgen (Michael Vey, #2)",4,134,"City of Glass (The Mortal Instruments, #3)",0.7069619274,0.7069619274,11,2878
+10,7091,"Rise of the Elgen (Michael Vey, #2)",5,1008,"The Power of Six (Lorien Legacies, #2)",1,0.7,7,615
+10,7091,"Rise of the Elgen (Michael Vey, #2)",6,69,"Insurgent (Divergent, #2)",0.6621531651,0.6621531651,22,5231
+10,7091,"Rise of the Elgen (Michael Vey, #2)",7,340,"I Am Number Four (Lorien Legacies, #1)",0.6218180165,0.6218180165,11,1453
+10,7091,"Rise of the Elgen (Michael Vey, #2)",8,1634,"The Magician (The Secrets of the Immortal Nicholas Flamel, #2)",0.885409949,0.6197869643,7,437
+10,7091,"Rise of the Elgen (Michael Vey, #2)",9,51,"City of Bones (The Mortal Instruments, #1)",0.6067630553,0.6067630553,10,4169
+10,7091,"Rise of the Elgen (Michael Vey, #2)",10,1050,"The Knife of Never Letting Go (Chaos Walking, #1)",1,0.6,6,689
+20,7091,"Rise of the Elgen (Michael Vey, #2)",1,4596,"The Prisoner of Cell 25 (Michael Vey, #1)",0.7461027131,0.7461027131,41,139
+20,7091,"Rise of the Elgen (Michael Vey, #2)",2,69,"Insurgent (Divergent, #2)",0.6621531651,0.6621531651,22,5231
+20,7091,"Rise of the Elgen (Michael Vey, #2)",3,175,"The Last Olympian (Percy Jackson and the Olympians, #5)",0.4908491985,0.4908491985,23,2519
+20,7091,"Rise of the Elgen (Michael Vey, #2)",4,41,"The Lightning Thief (Percy Jackson and the Olympians, #1)",0.4645136408,0.4645136408,23,4827
+20,7091,"Rise of the Elgen (Michael Vey, #2)",5,53,"Eragon (The Inheritance Cycle, #1)",0.7367099426,0.4420259656,12,4463
+20,7091,"Rise of the Elgen (Michael Vey, #2)",6,1359,"The Serpent's Shadow (Kane Chronicles, #3)",0.5805831486,0.4354373615,15,581
+20,7091,"Rise of the Elgen (Michael Vey, #2)",7,134,"City of Glass (The Mortal Instruments, #3)",0.7069619274,0.3888290601,11,2878
+20,7091,"Rise of the Elgen (Michael Vey, #2)",8,2719,"The Sorcerer in the North (Ranger's Apprentice, #5)",0.7735814307,0.3867907153,10,298
+20,7091,"Rise of the Elgen (Michael Vey, #2)",9,25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)",0.3823200147,0.3823200147,21,9837
+20,7091,"Rise of the Elgen (Michael Vey, #2)",10,370,"The Red Pyramid (Kane Chronicles, #1)",0.4617945499,0.3694356399,16,1276
+40,7091,"Rise of the Elgen (Michael Vey, #2)",1,4596,"The Prisoner of Cell 25 (Michael Vey, #1)",0.7461027131,0.7461027131,41,139
+40,7091,"Rise of the Elgen (Michael Vey, #2)",2,69,"Insurgent (Divergent, #2)",0.6621531651,0.3641842408,22,5231
+40,7091,"Rise of the Elgen (Michael Vey, #2)",3,175,"The Last Olympian (Percy Jackson and the Olympians, #5)",0.4908491985,0.2822382892,23,2519
+40,7091,"Rise of the Elgen (Michael Vey, #2)",4,41,"The Lightning Thief (Percy Jackson and the Olympians, #1)",0.4645136408,0.2670953435,23,4827
+40,7091,"Rise of the Elgen (Michael Vey, #2)",5,53,"Eragon (The Inheritance Cycle, #1)",0.7367099426,0.2210129828,12,4463
+40,7091,"Rise of the Elgen (Michael Vey, #2)",6,1359,"The Serpent's Shadow (Kane Chronicles, #3)",0.5805831486,0.2177186807,15,581
+40,7091,"Rise of the Elgen (Michael Vey, #2)",7,151,"The Sea of Monsters (Percy Jackson and the Olympians, #2)",0.3021779961,0.2039701474,27,2608
+40,7091,"Rise of the Elgen (Michael Vey, #2)",8,25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)",0.3823200147,0.2007180077,21,9837
+40,7091,"Rise of the Elgen (Michael Vey, #2)",9,134,"City of Glass (The Mortal Instruments, #3)",0.7069619274,0.19441453,11,2878
+40,7091,"Rise of the Elgen (Michael Vey, #2)",10,2719,"The Sorcerer in the North (Ranger's Apprentice, #5)",0.7735814307,0.1933953577,10,298
+5,7246,Loser,1,392,"Diary of a Wimpy Kid (Diary of a Wimpy Kid, #1)",0.8663444421,0.8663444421,7,744
+5,7246,Loser,2,3160,Elsewhere,0.8304495149,0.8304495149,8,239
+5,7246,Loser,3,5913,A Mango-Shaped Space,0.8043046793,0.8043046793,6,120
+5,7246,Loser,4,171,Emma,1,0.8,4,3597
+5,7246,Loser,5,7745,"Perfect Scoundrels (Heist Society, #3)",1,0.8,4,109
+5,7246,Loser,6,414,Little Bee,0.7968457554,0.7968457554,6,1873
+5,7246,Loser,7,903,Anthem,0.7273696676,0.7273696676,7,902
+5,7246,Loser,8,5455,"Brian's Winter (Brian's Saga, #3)",0.7218805995,0.7218805995,6,105
+5,7246,Loser,9,294,"The Son of Neptune (The Heroes of Olympus, #2)",0.7106548934,0.7106548934,5,1546
+5,7246,Loser,10,118,The Joy Luck Club,0.7025177192,0.7025177192,5,4035
+10,7246,Loser,1,3084,"The People of Sparks (Book of Ember, #2)",0.6669041571,0.6669041571,10,337
+10,7246,Loser,2,3160,Elsewhere,0.8304495149,0.6643596119,8,239
+10,7246,Loser,3,392,"Diary of a Wimpy Kid (Diary of a Wimpy Kid, #1)",0.8663444421,0.6064411095,7,744
+10,7246,Loser,4,873,"The Reptile Room (A Series of Unfortunate Events, #2)",0.5680655033,0.5680655033,11,896
+10,7246,Loser,5,335,James and the Giant Peach,0.5619078099,0.5619078099,14,2605
+10,7246,Loser,6,1774,"The Grim Grotto (A Series of Unfortunate Events, #11)",0.5584935341,0.5584935341,10,563
+10,7246,Loser,7,2343,The Watsons Go to Birmingham - 1963,0.6589313577,0.5271450861,8,312
+10,7246,Loser,8,53,"Eragon (The Inheritance Cycle, #1)",0.5163501082,0.5163501082,11,4463
+10,7246,Loser,9,903,Anthem,0.7273696676,0.5091587673,7,902
+10,7246,Loser,10,91,"The Maze Runner (Maze Runner, #1)",0.5434523064,0.4891070758,9,3207
+20,7246,Loser,1,37,"The Lion, the Witch, and the Wardrobe (Chronicles of Narnia, #1)",0.4821195355,0.4098016051,17,8378
+20,7246,Loser,2,335,James and the Giant Peach,0.5619078099,0.3933354669,14,2605
+20,7246,Loser,3,56,"Breaking Dawn (Twilight, #4)",0.3733087806,0.3733087806,21,6123
+20,7246,Loser,4,3084,"The People of Sparks (Book of Ember, #2)",0.6669041571,0.3334520786,10,337
+20,7246,Loser,5,3160,Elsewhere,0.8304495149,0.332179806,8,239
+20,7246,Loser,6,36,"The Giver (The Giver, #1)",0.3223763628,0.3223763628,30,6991
+20,7246,Loser,7,873,"The Reptile Room (A Series of Unfortunate Events, #2)",0.5680655033,0.3124360268,11,896
+20,7246,Loser,8,392,"Diary of a Wimpy Kid (Diary of a Wimpy Kid, #1)",0.8663444421,0.3032205547,7,744
+20,7246,Loser,9,158,"Charlie and the Chocolate Factory (Charlie Bucket, #1)",0.35084453,0.2982178505,17,3805
+20,7246,Loser,10,1225,"The Austere Academy (A Series of Unfortunate Events, #5)",0.4857535068,0.2914521041,12,725
+40,7246,Loser,1,36,"The Giver (The Giver, #1)",0.3223763628,0.2417822721,30,6991
+40,7246,Loser,2,37,"The Lion, the Witch, and the Wardrobe (Chronicles of Narnia, #1)",0.4821195355,0.2049008026,17,8378
+40,7246,Loser,3,335,James and the Giant Peach,0.5619078099,0.1966677335,14,2605
+40,7246,Loser,4,56,"Breaking Dawn (Twilight, #4)",0.3733087806,0.1959871098,21,6123
+40,7246,Loser,5,3084,"The People of Sparks (Book of Ember, #2)",0.6669041571,0.1667260393,10,337
+40,7246,Loser,6,3160,Elsewhere,0.8304495149,0.166089903,8,239
+40,7246,Loser,7,873,"The Reptile Room (A Series of Unfortunate Events, #2)",0.5680655033,0.1562180134,11,896
+40,7246,Loser,8,392,"Diary of a Wimpy Kid (Diary of a Wimpy Kid, #1)",0.8663444421,0.1516102774,7,744
+40,7246,Loser,9,158,"Charlie and the Chocolate Factory (Charlie Bucket, #1)",0.35084453,0.1491089253,17,3805
+40,7246,Loser,10,24,"Harry Potter and the Goblet of Fire (Harry Potter, #4)",0.1902037376,0.1474078967,31,9859
+5,7762,Mornings in Jenin,1,113,Catch-22,0.9184886146,0.9184886146,5,4419
+5,7762,Mornings in Jenin,2,2292,ساق البامبو,0.8532505131,0.8532505131,6,217
+5,7762,Mornings in Jenin,3,144,"Unbroken: A World War II Story of Survival, Resilience, and Redemption",0.8421175796,0.8421175796,9,2981
+5,7762,Mornings in Jenin,4,610,The Boys in the Boat: Nine Americans and Their Epic Quest for Gold at the 1936 Berlin Olympics,0.8129862908,0.8129862908,9,1086
+5,7762,Mornings in Jenin,5,662,Interpreter of Maladies,1,0.8,4,1209
+5,7762,Mornings in Jenin,6,2018,"Bring Up the Bodies (Thomas Cromwell, #2)",1,0.8,4,464
+5,7762,Mornings in Jenin,7,3802,The Island,0.988815951,0.7910527608,4,124
+5,7762,Mornings in Jenin,8,791,House Rules,0.7649041605,0.7649041605,6,847
+5,7762,Mornings in Jenin,9,1081,Winter of the World (The Century Trilogy #2),0.7548931671,0.7548931671,5,711
+5,7762,Mornings in Jenin,10,673,Americanah,0.7519943962,0.7519943962,7,974
+10,7762,Mornings in Jenin,1,144,"Unbroken: A World War II Story of Survival, Resilience, and Redemption",0.8421175796,0.7579058217,9,2981
+10,7762,Mornings in Jenin,2,610,The Boys in the Boat: Nine Americans and Their Epic Quest for Gold at the 1936 Berlin Olympics,0.8129862908,0.7316876617,9,1086
+10,7762,Mornings in Jenin,3,6,The Fault in Our Stars,0.6668517239,0.6668517239,24,7207
+10,7762,Mornings in Jenin,4,231,Sarah's Key,0.6224939924,0.6224939924,10,2560
+10,7762,Mornings in Jenin,5,5990,الطنطورية,0.7473095698,0.5978476559,8,110
+10,7762,Mornings in Jenin,6,320,"Where'd You Go, Bernadette",0.7359191725,0.588735338,8,2141
+10,7762,Mornings in Jenin,7,118,The Joy Luck Club,0.5744827671,0.5744827671,12,4035
+10,7762,Mornings in Jenin,8,673,Americanah,0.7519943962,0.5263960773,7,974
+10,7762,Mornings in Jenin,9,15,The Diary of a Young Girl,0.5261973852,0.5261973852,12,7760
+10,7762,Mornings in Jenin,10,140,"The Girl Who Kicked the Hornet's Nest (Millennium, #3)",0.6486494809,0.5189195847,8,4322
+20,7762,Mornings in Jenin,1,6,The Fault in Our Stars,0.6668517239,0.6668517239,24,7207
+20,7762,Mornings in Jenin,2,47,The Book Thief,0.4401159047,0.4401159047,22,6596
+20,7762,Mornings in Jenin,3,146,The Goldfinch,0.4287320963,0.4072954915,19,3382
+20,7762,Mornings in Jenin,4,143,All the Light We Cannot See,0.4411044571,0.3969940114,18,3845
+20,7762,Mornings in Jenin,5,144,"Unbroken: A World War II Story of Survival, Resilience, and Redemption",0.8421175796,0.3789529108,9,2981
+20,7762,Mornings in Jenin,6,359,And the Mountains Echoed,0.3663298716,0.3663298716,20,1886
+20,7762,Mornings in Jenin,7,610,The Boys in the Boat: Nine Americans and Their Epic Quest for Gold at the 1936 Berlin Olympics,0.8129862908,0.3658438309,9,1086
+20,7762,Mornings in Jenin,8,118,The Joy Luck Club,0.5744827671,0.3446896603,12,4035
+20,7762,Mornings in Jenin,9,15,The Diary of a Young Girl,0.5261973852,0.3157184311,12,7760
+20,7762,Mornings in Jenin,10,231,Sarah's Key,0.6224939924,0.3112469962,10,2560
+40,7762,Mornings in Jenin,1,6,The Fault in Our Stars,0.6668517239,0.4001110344,24,7207
+40,7762,Mornings in Jenin,2,47,The Book Thief,0.4401159047,0.2420637476,22,6596
+40,7762,Mornings in Jenin,3,146,The Goldfinch,0.4287320963,0.2036477457,19,3382
+40,7762,Mornings in Jenin,4,143,All the Light We Cannot See,0.4411044571,0.1984970057,18,3845
+40,7762,Mornings in Jenin,5,144,"Unbroken: A World War II Story of Survival, Resilience, and Redemption",0.8421175796,0.1894764554,9,2981
+40,7762,Mornings in Jenin,6,359,And the Mountains Echoed,0.3663298716,0.1831649358,20,1886
+40,7762,Mornings in Jenin,7,610,The Boys in the Boat: Nine Americans and Their Epic Quest for Gold at the 1936 Berlin Olympics,0.8129862908,0.1829219154,9,1086
+40,7762,Mornings in Jenin,8,118,The Joy Luck Club,0.5744827671,0.1723448301,12,4035
+40,7762,Mornings in Jenin,9,15,The Diary of a Young Girl,0.5261973852,0.1578592156,12,7760
+40,7762,Mornings in Jenin,10,231,Sarah's Key,0.6224939924,0.1556234981,10,2560
+5,8663,"Locke & Key, Vol. 6: Alpha & Omega",1,282,Coraline,1,1,8,2042
+5,8663,"Locke & Key, Vol. 6: Alpha & Omega",2,2937,A Game of You (The Sandman #5),1,1,6,408
+5,8663,"Locke & Key, Vol. 6: Alpha & Omega",3,50,Where the Sidewalk Ends,1,1,5,5261
+5,8663,"Locke & Key, Vol. 6: Alpha & Omega",4,104,The Road,1,1,5,4320
+5,8663,"Locke & Key, Vol. 6: Alpha & Omega",5,1572,Dream Country (The Sandman #3),1,1,5,555
+5,8663,"Locke & Key, Vol. 6: Alpha & Omega",6,3191,"Saga, Vol. 4 (Saga, #4)",0.9380490584,0.9380490584,11,227
+5,8663,"Locke & Key, Vol. 6: Alpha & Omega",7,3086,Fables and Reflections (The Sandman #6),0.9129014436,0.9129014436,6,388
+5,8663,"Locke & Key, Vol. 6: Alpha & Omega",8,2300,"Locke & Key, Vol. 1: Welcome to Lovecraft",0.8862422927,0.8862422927,42,288
+5,8663,"Locke & Key, Vol. 6: Alpha & Omega",9,173,A Clockwork Orange,0.8726593629,0.8726593629,6,3224
+5,8663,"Locke & Key, Vol. 6: Alpha & Omega",10,6720,"Locke & Key, Vol. 4: Keys to the Kingdom",0.8701117593,0.8701117593,45,139
+10,8663,"Locke & Key, Vol. 6: Alpha & Omega",1,3191,"Saga, Vol. 4 (Saga, #4)",0.9380490584,0.9380490584,11,227
+10,8663,"Locke & Key, Vol. 6: Alpha & Omega",2,2300,"Locke & Key, Vol. 1: Welcome to Lovecraft",0.8862422927,0.8862422927,42,288
+10,8663,"Locke & Key, Vol. 6: Alpha & Omega",3,6720,"Locke & Key, Vol. 4: Keys to the Kingdom",0.8701117593,0.8701117593,45,139
+10,8663,"Locke & Key, Vol. 6: Alpha & Omega",4,6642,"Locke & Key, Vol. 5: Clockworks",0.8257176204,0.8257176204,43,112
+10,8663,"Locke & Key, Vol. 6: Alpha & Omega",5,5113,"Locke & Key, Vol. 2: Head Games",0.8017170342,0.8017170342,38,169
+10,8663,"Locke & Key, Vol. 6: Alpha & Omega",6,282,Coraline,1,0.8,8,2042
+10,8663,"Locke & Key, Vol. 6: Alpha & Omega",7,5674,"Locke & Key, Vol. 3: Crown of Shadows",0.7942053613,0.7942053613,45,160
+10,8663,"Locke & Key, Vol. 6: Alpha & Omega",8,135,"A Storm of Swords (A Song of Ice and Fire, #3)",0.7741634228,0.7741634228,15,3980
+10,8663,"Locke & Key, Vol. 6: Alpha & Omega",9,39,"A Game of Thrones (A Song of Ice and Fire, #1)",0.7484643517,0.7484643517,21,6835
+10,8663,"Locke & Key, Vol. 6: Alpha & Omega",10,766,Preludes & Nocturnes (The Sandman #1),0.667040604,0.667040604,13,1005
+20,8663,"Locke & Key, Vol. 6: Alpha & Omega",1,2300,"Locke & Key, Vol. 1: Welcome to Lovecraft",0.8862422927,0.8862422927,42,288
+20,8663,"Locke & Key, Vol. 6: Alpha & Omega",2,6720,"Locke & Key, Vol. 4: Keys to the Kingdom",0.8701117593,0.8701117593,45,139
+20,8663,"Locke & Key, Vol. 6: Alpha & Omega",3,6642,"Locke & Key, Vol. 5: Clockworks",0.8257176204,0.8257176204,43,112
+20,8663,"Locke & Key, Vol. 6: Alpha & Omega",4,5113,"Locke & Key, Vol. 2: Head Games",0.8017170342,0.8017170342,38,169
+20,8663,"Locke & Key, Vol. 6: Alpha & Omega",5,5674,"Locke & Key, Vol. 3: Crown of Shadows",0.7942053613,0.7942053613,45,160
+20,8663,"Locke & Key, Vol. 6: Alpha & Omega",6,39,"A Game of Thrones (A Song of Ice and Fire, #1)",0.7484643517,0.7484643517,21,6835
+20,8663,"Locke & Key, Vol. 6: Alpha & Omega",7,135,"A Storm of Swords (A Song of Ice and Fire, #3)",0.7741634228,0.5806225671,15,3980
+20,8663,"Locke & Key, Vol. 6: Alpha & Omega",8,3191,"Saga, Vol. 4 (Saga, #4)",0.9380490584,0.5159269821,11,227
+20,8663,"Locke & Key, Vol. 6: Alpha & Omega",9,2767,"Saga, Vol. 3 (Saga, #3)",0.6618610463,0.4633027324,14,286
+20,8663,"Locke & Key, Vol. 6: Alpha & Omega",10,766,Preludes & Nocturnes (The Sandman #1),0.667040604,0.4335763926,13,1005
+40,8663,"Locke & Key, Vol. 6: Alpha & Omega",1,2300,"Locke & Key, Vol. 1: Welcome to Lovecraft",0.8862422927,0.8862422927,42,288
+40,8663,"Locke & Key, Vol. 6: Alpha & Omega",2,6720,"Locke & Key, Vol. 4: Keys to the Kingdom",0.8701117593,0.8701117593,45,139
+40,8663,"Locke & Key, Vol. 6: Alpha & Omega",3,6642,"Locke & Key, Vol. 5: Clockworks",0.8257176204,0.8257176204,43,112
+40,8663,"Locke & Key, Vol. 6: Alpha & Omega",4,5674,"Locke & Key, Vol. 3: Crown of Shadows",0.7942053613,0.7942053613,45,160
+40,8663,"Locke & Key, Vol. 6: Alpha & Omega",5,5113,"Locke & Key, Vol. 2: Head Games",0.8017170342,0.7616311825,38,169
+40,8663,"Locke & Key, Vol. 6: Alpha & Omega",6,39,"A Game of Thrones (A Song of Ice and Fire, #1)",0.7484643517,0.3929437847,21,6835
+40,8663,"Locke & Key, Vol. 6: Alpha & Omega",7,135,"A Storm of Swords (A Song of Ice and Fire, #3)",0.7741634228,0.2903112835,15,3980
+40,8663,"Locke & Key, Vol. 6: Alpha & Omega",8,3191,"Saga, Vol. 4 (Saga, #4)",0.9380490584,0.257963491,11,227
+40,8663,"Locke & Key, Vol. 6: Alpha & Omega",9,2767,"Saga, Vol. 3 (Saga, #3)",0.6618610463,0.2316513662,14,286
+40,8663,"Locke & Key, Vol. 6: Alpha & Omega",10,766,Preludes & Nocturnes (The Sandman #1),0.667040604,0.2167881963,13,1005
+5,8815,Story of the Eye,1,349,'Salem's Lot,1,0.8,4,2144
+5,8815,Story of the Eye,2,1555,The Island of Dr. Moreau,1,0.8,4,642
+5,8815,Story of the Eye,3,7309,Death in Venice and Other Tales,0.7931996796,0.7931996796,5,162
+5,8815,Story of the Eye,4,984,Paradise Lost,0.7623862148,0.7623862148,6,1008
+5,8815,Story of the Eye,5,703,Bag of Bones,0.9306669555,0.7445335644,4,1242
+5,8815,Story of the Eye,6,1084,To the Lighthouse,0.7150978488,0.7150978488,9,835
+5,8815,Story of the Eye,7,1664,A Room of One's Own,0.8903345344,0.7122676275,4,597
+5,8815,Story of the Eye,8,116,The Adventures of Tom Sawyer,0.7122635369,0.7122635369,7,4651
+5,8815,Story of the Eye,9,357,All Quiet on the Western Front,0.8571066112,0.6856852889,4,2094
+5,8815,Story of the Eye,10,4602,The Lover,0.8147012102,0.6517609681,4,159
+10,8815,Story of the Eye,1,1084,To the Lighthouse,0.7150978488,0.6435880639,9,835
+10,8815,Story of the Eye,2,116,The Adventures of Tom Sawyer,0.7122635369,0.4985844758,7,4651
+10,8815,Story of the Eye,3,984,Paradise Lost,0.7623862148,0.4574317289,6,1008
+10,8815,Story of the Eye,4,349,'Salem's Lot,1,0.4,4,2144
+10,8815,Story of the Eye,5,1555,The Island of Dr. Moreau,1,0.4,4,642
+10,8815,Story of the Eye,6,7309,Death in Venice and Other Tales,0.7931996796,0.3965998398,5,162
+10,8815,Story of the Eye,7,131,The Grapes of Wrath,0.4385224631,0.3946702168,9,4802
+10,8815,Story of the Eye,8,22,The Lovely Bones,0.6431152113,0.3858691268,6,7468
+10,8815,Story of the Eye,9,45,Life of Pi,0.5391679089,0.3774175362,7,6602
+10,8815,Story of the Eye,10,703,Bag of Bones,0.9306669555,0.3722667822,4,1242
+20,8815,Story of the Eye,1,1084,To the Lighthouse,0.7150978488,0.321794032,9,835
+20,8815,Story of the Eye,2,116,The Adventures of Tom Sawyer,0.7122635369,0.2492922379,7,4651
+20,8815,Story of the Eye,3,984,Paradise Lost,0.7623862148,0.2287158644,6,1008
+20,8815,Story of the Eye,4,349,'Salem's Lot,1,0.2,4,2144
+20,8815,Story of the Eye,5,1555,The Island of Dr. Moreau,1,0.2,4,642
+20,8815,Story of the Eye,6,7309,Death in Venice and Other Tales,0.7931996796,0.1982999199,5,162
+20,8815,Story of the Eye,7,131,The Grapes of Wrath,0.4385224631,0.1973351084,9,4802
+20,8815,Story of the Eye,8,22,The Lovely Bones,0.6431152113,0.1929345634,6,7468
+20,8815,Story of the Eye,9,45,Life of Pi,0.5391679089,0.1887087681,7,6602
+20,8815,Story of the Eye,10,703,Bag of Bones,0.9306669555,0.1861333911,4,1242
+40,8815,Story of the Eye,1,1084,To the Lighthouse,0.7150978488,0.160897016,9,835
+40,8815,Story of the Eye,2,116,The Adventures of Tom Sawyer,0.7122635369,0.124646119,7,4651
+40,8815,Story of the Eye,3,984,Paradise Lost,0.7623862148,0.1143579322,6,1008
+40,8815,Story of the Eye,4,349,'Salem's Lot,1,0.1,4,2144
+40,8815,Story of the Eye,5,1555,The Island of Dr. Moreau,1,0.1,4,642
+40,8815,Story of the Eye,6,7309,Death in Venice and Other Tales,0.7931996796,0.09914995996,5,162
+40,8815,Story of the Eye,7,131,The Grapes of Wrath,0.4385224631,0.0986675542,9,4802
+40,8815,Story of the Eye,8,22,The Lovely Bones,0.6431152113,0.0964672817,6,7468
+40,8815,Story of the Eye,9,45,Life of Pi,0.5391679089,0.09435438405,7,6602
+40,8815,Story of the Eye,10,703,Bag of Bones,0.9306669555,0.09306669555,4,1242
+5,9244,"Fire Burn and Cauldron Bubble (Jolie Wilkins, #1)",1,176,It,1,1,5,3164
+5,9244,"Fire Burn and Cauldron Bubble (Jolie Wilkins, #1)",2,5271,"My Blood Approves (My Blood Approves, #1)",0.9419129404,0.9419129404,5,195
+5,9244,"Fire Burn and Cauldron Bubble (Jolie Wilkins, #1)",3,45,Life of Pi,0.8627179753,0.8627179753,5,6602
+5,9244,"Fire Burn and Cauldron Bubble (Jolie Wilkins, #1)",4,756,"The Iron King (The Iron Fey, #1)",0.8624619453,0.8624619453,5,779
+5,9244,"Fire Burn and Cauldron Bubble (Jolie Wilkins, #1)",5,214,"The Titan's Curse (Percy Jackson and the Olympians, #3)",0.8470428445,0.8470428445,5,2379
+5,9244,"Fire Burn and Cauldron Bubble (Jolie Wilkins, #1)",6,7460,"Flutter (My Blood Approves, #3)",0.838418924,0.838418924,5,117
+5,9244,"Fire Burn and Cauldron Bubble (Jolie Wilkins, #1)",7,218,"Bared to You (Crossfire, #1)",0.7908991596,0.7908991596,9,1341
+5,9244,"Fire Burn and Cauldron Bubble (Jolie Wilkins, #1)",8,861,"Walking Disaster (Beautiful, #2)",0.7624786343,0.7624786343,5,786
+5,9244,"Fire Burn and Cauldron Bubble (Jolie Wilkins, #1)",9,334,"Reflected in You (Crossfire, #2)",0.7543305259,0.7543305259,6,967
+5,9244,"Fire Burn and Cauldron Bubble (Jolie Wilkins, #1)",10,761,Twenties Girl,0.9209759693,0.7367807754,4,760
+10,9244,"Fire Burn and Cauldron Bubble (Jolie Wilkins, #1)",1,218,"Bared to You (Crossfire, #1)",0.7908991596,0.7118092437,9,1341
+10,9244,"Fire Burn and Cauldron Bubble (Jolie Wilkins, #1)",2,151,"The Sea of Monsters (Percy Jackson and the Olympians, #2)",0.6649283371,0.5984355034,9,2608
+10,9244,"Fire Burn and Cauldron Bubble (Jolie Wilkins, #1)",3,309,"City of Fallen Angels (The Mortal Instruments, #4)",0.6312825545,0.5681542991,9,1982
+10,9244,"Fire Burn and Cauldron Bubble (Jolie Wilkins, #1)",4,175,"The Last Olympian (Percy Jackson and the Olympians, #5)",0.5467881807,0.5467881807,11,2519
+10,9244,"Fire Burn and Cauldron Bubble (Jolie Wilkins, #1)",5,1588,"Deadlocked (Sookie Stackhouse, #12)",0.597981951,0.5381837559,9,708
+10,9244,"Fire Burn and Cauldron Bubble (Jolie Wilkins, #1)",6,415,"Evermore (The Immortals, #1)",0.6437518433,0.5150014746,8,1089
+10,9244,"Fire Burn and Cauldron Bubble (Jolie Wilkins, #1)",7,176,It,1,0.5,5,3164
+10,9244,"Fire Burn and Cauldron Bubble (Jolie Wilkins, #1)",8,9,"Angels & Demons  (Robert Langdon, #1)",0.4841096468,0.4841096468,10,8637
+10,9244,"Fire Burn and Cauldron Bubble (Jolie Wilkins, #1)",9,5271,"My Blood Approves (My Blood Approves, #1)",0.9419129404,0.4709564702,5,195
+10,9244,"Fire Burn and Cauldron Bubble (Jolie Wilkins, #1)",10,334,"Reflected in You (Crossfire, #2)",0.7543305259,0.4525983156,6,967
+20,9244,"Fire Burn and Cauldron Bubble (Jolie Wilkins, #1)",1,3,"Twilight (Twilight, #1)",0.4329950448,0.4329950448,28,10887
+20,9244,"Fire Burn and Cauldron Bubble (Jolie Wilkins, #1)",2,218,"Bared to You (Crossfire, #1)",0.7908991596,0.3559046218,9,1341
+20,9244,"Fire Burn and Cauldron Bubble (Jolie Wilkins, #1)",3,34,"Fifty Shades of Grey (Fifty Shades, #1)",0.3024000429,0.3024000429,23,5004
+20,9244,"Fire Burn and Cauldron Bubble (Jolie Wilkins, #1)",4,175,"The Last Olympian (Percy Jackson and the Olympians, #5)",0.5467881807,0.3007334994,11,2519
+20,9244,"Fire Burn and Cauldron Bubble (Jolie Wilkins, #1)",5,151,"The Sea of Monsters (Percy Jackson and the Olympians, #2)",0.6649283371,0.2992177517,9,2608
+20,9244,"Fire Burn and Cauldron Bubble (Jolie Wilkins, #1)",6,309,"City of Fallen Angels (The Mortal Instruments, #4)",0.6312825545,0.2840771495,9,1982
+20,9244,"Fire Burn and Cauldron Bubble (Jolie Wilkins, #1)",7,1588,"Deadlocked (Sookie Stackhouse, #12)",0.597981951,0.269091878,9,708
+20,9244,"Fire Burn and Cauldron Bubble (Jolie Wilkins, #1)",8,1653,"Blood Bound (Mercy Thompson, #2)",0.4318004634,0.2590802781,12,529
+20,9244,"Fire Burn and Cauldron Bubble (Jolie Wilkins, #1)",9,527,"Living Dead in Dallas (Sookie Stackhouse, #2)",0.2866944911,0.258025042,18,1607
+20,9244,"Fire Burn and Cauldron Bubble (Jolie Wilkins, #1)",10,415,"Evermore (The Immortals, #1)",0.6437518433,0.2575007373,8,1089
+40,9244,"Fire Burn and Cauldron Bubble (Jolie Wilkins, #1)",1,3,"Twilight (Twilight, #1)",0.4329950448,0.3030965314,28,10887
+40,9244,"Fire Burn and Cauldron Bubble (Jolie Wilkins, #1)",2,218,"Bared to You (Crossfire, #1)",0.7908991596,0.1779523109,9,1341
+40,9244,"Fire Burn and Cauldron Bubble (Jolie Wilkins, #1)",3,34,"Fifty Shades of Grey (Fifty Shades, #1)",0.3024000429,0.1738800247,23,5004
+40,9244,"Fire Burn and Cauldron Bubble (Jolie Wilkins, #1)",4,175,"The Last Olympian (Percy Jackson and the Olympians, #5)",0.5467881807,0.1503667497,11,2519
+40,9244,"Fire Burn and Cauldron Bubble (Jolie Wilkins, #1)",5,151,"The Sea of Monsters (Percy Jackson and the Olympians, #2)",0.6649283371,0.1496088758,9,2608
+40,9244,"Fire Burn and Cauldron Bubble (Jolie Wilkins, #1)",6,309,"City of Fallen Angels (The Mortal Instruments, #4)",0.6312825545,0.1420385748,9,1982
+40,9244,"Fire Burn and Cauldron Bubble (Jolie Wilkins, #1)",7,1588,"Deadlocked (Sookie Stackhouse, #12)",0.597981951,0.134545939,9,708
+40,9244,"Fire Burn and Cauldron Bubble (Jolie Wilkins, #1)",8,1653,"Blood Bound (Mercy Thompson, #2)",0.4318004634,0.129540139,12,529
+40,9244,"Fire Burn and Cauldron Bubble (Jolie Wilkins, #1)",9,527,"Living Dead in Dallas (Sookie Stackhouse, #2)",0.2866944911,0.129012521,18,1607
+40,9244,"Fire Burn and Cauldron Bubble (Jolie Wilkins, #1)",10,415,"Evermore (The Immortals, #1)",0.6437518433,0.1287503687,8,1089
+5,9324,Capital,1,368,"The Subtle Knife (His Dark Materials, #2)",1,1,5,2238
+5,9324,Capital,2,896,We Need to Talk About Kevin,0.8857127647,0.8857127647,7,849
+5,9324,Capital,3,62,"The Golden Compass (His Dark Materials, #1)",0.8370938407,0.8370938407,8,5278
+5,9324,Capital,4,66,Gone with the Wind,0.8340691322,0.8340691322,6,4942
+5,9324,Capital,5,184,Matilda,0.8267144095,0.8267144095,5,3010
+5,9324,Capital,6,92,"Freakonomics: A Rogue Economist Explores the Hidden Side of Everything (Freakonomics, #1)",1,0.8,4,2941
+5,9324,Capital,7,1001,The Dinner,1,0.8,4,847
+5,9324,Capital,8,1920,The Luminaries,0.7948019491,0.7948019491,6,423
+5,9324,Capital,9,123,"The Firm (Penguin Readers, Level 5)",0.7863753679,0.7863753679,6,3922
+5,9324,Capital,10,1866,The Vacationers,0.9397047183,0.7517637747,4,494
+10,9324,Capital,1,62,"The Golden Compass (His Dark Materials, #1)",0.8370938407,0.6696750726,8,5278
+10,9324,Capital,2,253,"The Cuckoo's Calling (Cormoran Strike, #1)",0.6996376517,0.6296738865,9,2166
+10,9324,Capital,3,896,We Need to Talk About Kevin,0.8857127647,0.6199989353,7,849
+10,9324,Capital,4,673,Americanah,0.5721462669,0.5721462669,12,974
+10,9324,Capital,5,2137,The Children Act,0.5711319846,0.5711319846,13,412
+10,9324,Capital,6,2848,A God in Ruins,0.6866983359,0.5493586687,8,366
+10,9324,Capital,7,37,"The Lion, the Witch, and the Wardrobe (Chronicles of Narnia, #1)",0.6638859091,0.5311087273,8,8378
+10,9324,Capital,8,98,"The Girl Who Played with Fire (Millennium, #2)",0.5246760826,0.5246760826,11,4846
+10,9324,Capital,9,285,"The Rosie Project (Don Tillman, #1)",0.5241623477,0.5241623477,15,2074
+10,9324,Capital,10,66,Gone with the Wind,0.8340691322,0.5004414793,6,4942
+20,9324,Capital,1,285,"The Rosie Project (Don Tillman, #1)",0.5241623477,0.3931217608,15,2074
+20,9324,Capital,2,2137,The Children Act,0.5711319846,0.37123579,13,412
+20,9324,Capital,3,45,Life of Pi,0.3834089938,0.3642385441,19,6602
+20,9324,Capital,4,2018,"Bring Up the Bodies (Thomas Cromwell, #2)",0.4990870705,0.3493609494,14,464
+20,9324,Capital,5,673,Americanah,0.5721462669,0.3432877602,12,974
+20,9324,Capital,6,143,All the Light We Cannot See,0.4538079939,0.3403559954,15,3845
+20,9324,Capital,7,62,"The Golden Compass (His Dark Materials, #1)",0.8370938407,0.3348375363,8,5278
+20,9324,Capital,8,253,"The Cuckoo's Calling (Cormoran Strike, #1)",0.6996376517,0.3148369433,9,2166
+20,9324,Capital,9,896,We Need to Talk About Kevin,0.8857127647,0.3099994676,7,849
+20,9324,Capital,10,98,"The Girl Who Played with Fire (Millennium, #2)",0.5246760826,0.2885718454,11,4846
+40,9324,Capital,1,285,"The Rosie Project (Don Tillman, #1)",0.5241623477,0.1965608804,15,2074
+40,9324,Capital,2,2137,The Children Act,0.5711319846,0.185617895,13,412
+40,9324,Capital,3,45,Life of Pi,0.3834089938,0.182119272,19,6602
+40,9324,Capital,4,2018,"Bring Up the Bodies (Thomas Cromwell, #2)",0.4990870705,0.1746804747,14,464
+40,9324,Capital,5,673,Americanah,0.5721462669,0.1716438801,12,974
+40,9324,Capital,6,143,All the Light We Cannot See,0.4538079939,0.1701779977,15,3845
+40,9324,Capital,7,62,"The Golden Compass (His Dark Materials, #1)",0.8370938407,0.1674187681,8,5278
+40,9324,Capital,8,253,"The Cuckoo's Calling (Cormoran Strike, #1)",0.6996376517,0.1574184716,9,2166
+40,9324,Capital,9,896,We Need to Talk About Kevin,0.8857127647,0.1549997338,7,849
+40,9324,Capital,10,98,"The Girl Who Played with Fire (Millennium, #2)",0.5246760826,0.1442859227,11,4846
+5,9685,Cape Fear,1,50,Where the Sidewalk Ends,1,1,6,5261
+5,9685,Cape Fear,2,6112,Gorillas in the Mist,0.8726174364,0.8726174364,6,143
+5,9685,Cape Fear,3,604,"Girl, Interrupted",0.8627678685,0.8627678685,5,1046
+5,9685,Cape Fear,4,547,The War of the Worlds,0.8609791295,0.8609791295,6,1609
+5,9685,Cape Fear,5,3925,The Icarus Agenda,0.8556991717,0.8556991717,6,195
+5,9685,Cape Fear,6,193,Outliers: The Story of Success,0.85565211,0.85565211,5,2203
+5,9685,Cape Fear,7,4616,"The Third Victim (Quincy & Rainie, #2)",0.8518688918,0.8518688918,5,146
+5,9685,Cape Fear,8,521,"The Lincoln Lawyer (Mickey Haller, #1; Harry Bosch Universe, #16)",0.8395268376,0.8395268376,8,1178
+5,9685,Cape Fear,9,424,The Name of the Rose,0.8359018957,0.8359018957,6,1843
+5,9685,Cape Fear,10,432,"I, Robot (Robot #0.1)",0.8287109787,0.8287109787,6,1618
+10,9685,Cape Fear,1,9104,The Bad Seed,0.7845813824,0.7845813824,13,86
+10,9685,Cape Fear,2,2668,Psycho,0.739613159,0.739613159,16,274
+10,9685,Cape Fear,3,1872,"Ashes to Ashes (Kovac and Liska, #1)",0.8120674792,0.7308607313,9,340
+10,9685,Cape Fear,4,521,"The Lincoln Lawyer (Mickey Haller, #1; Harry Bosch Universe, #16)",0.8395268376,0.6716214701,8,1178
+10,9685,Cape Fear,5,975,Helter Skelter: The True Story of the Manson Murders,0.7447142578,0.670242832,9,810
+10,9685,Cape Fear,6,2203,The Odessa File,0.6545045326,0.6545045326,19,365
+10,9685,Cape Fear,7,3779,The Fourth Protocol,0.7256349441,0.6530714497,9,198
+10,9685,Cape Fear,8,60,The Curious Incident of the Dog in the Night-Time,0.8159947693,0.6527958154,8,5797
+10,9685,Cape Fear,9,48,Fahrenheit 451,0.6708857982,0.6037972184,9,6590
+10,9685,Cape Fear,10,50,Where the Sidewalk Ends,1,0.6,6,5261
+20,9685,Cape Fear,1,2203,The Odessa File,0.6545045326,0.621779306,19,365
+20,9685,Cape Fear,2,2668,Psycho,0.739613159,0.5916905272,16,274
+20,9685,Cape Fear,3,1829,The Omen,0.5677111442,0.5677111442,21,415
+20,9685,Cape Fear,4,9104,The Bad Seed,0.7845813824,0.5099778986,13,86
+20,9685,Cape Fear,5,22,The Lovely Bones,0.5030271475,0.5030271475,23,7468
+20,9685,Cape Fear,6,2223,"The Eagle Has Landed (Liam Devlin, #1)",0.5643392339,0.4796883488,17,344
+20,9685,Cape Fear,7,13,1984,0.5847362073,0.4677889658,16,9314
+20,9685,Cape Fear,8,431,"Red Dragon (Hannibal Lecter, #1)",0.4882711137,0.463857558,19,1604
+20,9685,Cape Fear,9,4657,The Manchurian Candidate (Movie Tie-In Edition),0.4519227781,0.4519227781,27,215
+20,9685,Cape Fear,10,1872,"Ashes to Ashes (Kovac and Liska, #1)",0.8120674792,0.3654303656,9,340
+40,9685,Cape Fear,1,2203,The Odessa File,0.6545045326,0.310889653,19,365
+40,9685,Cape Fear,2,4657,The Manchurian Candidate (Movie Tie-In Edition),0.4519227781,0.3050478752,27,215
+40,9685,Cape Fear,3,1829,The Omen,0.5677111442,0.2980483507,21,415
+40,9685,Cape Fear,4,2668,Psycho,0.739613159,0.2958452636,16,274
+40,9685,Cape Fear,5,22,The Lovely Bones,0.5030271475,0.2892406098,23,7468
+40,9685,Cape Fear,6,9104,The Bad Seed,0.7845813824,0.2549889493,13,86
+40,9685,Cape Fear,7,2223,"The Eagle Has Landed (Liam Devlin, #1)",0.5643392339,0.2398441744,17,344
+40,9685,Cape Fear,8,13,1984,0.5847362073,0.2338944829,16,9314
+40,9685,Cape Fear,9,431,"Red Dragon (Hannibal Lecter, #1)",0.4882711137,0.231928779,19,1604
+40,9685,Cape Fear,10,5999,Marathon Man,0.2827117634,0.2120338225,30,202

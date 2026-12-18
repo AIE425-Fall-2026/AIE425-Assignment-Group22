@@ -1,0 +1,4 @@
+pair,co_rated_books,jaccard,mean_abs_difference,pearson_co_rated
+A-B,8,0.039409,1.625000,-0.433289
+A-C,3,0.012245,1.000000,0.500000
+B-C,11,0.045455,2.454545,-0.149222

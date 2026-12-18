@@ -1,0 +1,4 @@
+stage,seconds
+offline: split training rows into cluster and external-cluster tables (K=5),0.780224132
+Part 1 offline: k-means fitting (all restarts),1.992714799
+Part 1 offline: split rows into cluster tables,0.161992404

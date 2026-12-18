@@ -1,0 +1,25 @@
+{
+  "target_users": 60,
+  "mean_np_at_10": 0.28,
+  "median_np_at_10": 0.25,
+  "std_np_at_10": 0.2245900219646939,
+  "min_np_at_10": 0.0,
+  "max_np_at_10": 0.8,
+  "total_preserved": 168,
+  "total_excluded": 432,
+  "pooled_preserved_percent": 28.0,
+  "users_with_fewer_than_10_eligible": 0,
+  "distribution": {
+    "0.0": 12,
+    "0.1": 9,
+    "0.2": 9,
+    "0.3": 7,
+    "0.4": 8,
+    "0.5": 8,
+    "0.6": 2,
+    "0.7": 4,
+    "0.8": 1,
+    "0.9": 0,
+    "1.0": 0
+  }
+}

@@ -1,0 +1,13 @@
+stage,K,seconds,min_seconds,max_seconds
+feature construction and scaling,,0.193260731,,
+k-means fitting (all restarts),5,1.992714799,,
+k-means fitting (all restarts),10,6.250110601,,
+k-means fitting (all restarts),15,9.891234073,,
+k-means fitting (all restarts),20,13.08942916,,
+k-means fitting (all restarts),30,22.95604262,,
+k-means fitting (all restarts),50,29.47474073,,
+"global similarity (test, 60 users, median of 3)",,7.469081622,7.423564826,7.527962709
+"global prediction (test, 60 users, median of 3)",,4.229211555,4.22378784,4.286366658
+"clustered similarity (test, 60 users, median of 3)",5,2.078042403,2.035810787,2.102087995
+"clustered prediction (test, 60 users, median of 3)",5,1.612783684,1.610259681,1.674923106
+split rows into cluster tables,5,0.161992404,,

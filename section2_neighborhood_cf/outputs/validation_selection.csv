@@ -1,0 +1,7 @@
+mode,method,best_beta,best_k,best_method_in_mode
+user_list,raw_cosine,20,40,False
+user_list,mean_centered_cosine,40,40,False
+user_list,pearson,40,40,True
+item_specific,raw_cosine,5,40,False
+item_specific,mean_centered_cosine,40,40,False
+item_specific,pearson,40,40,True

@@ -1,0 +1,3 @@
+product,mean,n,ci_low,ci_high,shrunk_mean
+Product X,5.000000,2,1.158709,5.000000,3.928507
+Product Y,4.300000,500,4.057055,4.542945,4.173966

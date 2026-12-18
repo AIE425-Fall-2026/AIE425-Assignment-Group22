@@ -1,0 +1,29 @@
+neighborhood,similarity,beta,k,selected,val MAE,val RMSE,val cov %,test MAE,test RMSE,test cov %
+"User, fixed top-k list",Raw cosine,20,5,,0.8197686887,1.099323753,50.29354207,Not measured,Not measured,Not measured
+"User, fixed top-k list",Raw cosine,20,10,,0.818567696,1.072720953,60.07827789,0.7762918539,1.049454048,61.30434783
+"User, fixed top-k list",Raw cosine,20,20,,0.7996704956,1.021756247,71.52641879,Not measured,Not measured,Not measured
+"User, fixed top-k list",Raw cosine,20,40,yes,0.8067265951,1.019151587,81.21330724,0.7656368854,0.9847123455,82.17391304
+"User, fixed top-k list",Mean-centered cosine,40,5,,0.7884221583,1.055525871,44.52054795,Not measured,Not measured,Not measured
+"User, fixed top-k list",Mean-centered cosine,40,10,,0.7204643983,0.9745210021,57.04500978,0.714074234,0.9613533386,61.88405797
+"User, fixed top-k list",Mean-centered cosine,40,20,,0.7207511393,0.9534613015,69.96086106,Not measured,Not measured,Not measured
+"User, fixed top-k list",Mean-centered cosine,40,40,yes,0.6948925643,0.9112513833,80.52837573,0.6544965208,0.8667537129,81.88405797
+"User, fixed top-k list",Pearson,40,5,,0.7861597236,1.048985913,44.22700587,Not measured,Not measured,Not measured
+"User, fixed top-k list",Pearson,40,10,,0.74432552,0.9816493809,57.43639922,0.7139974709,0.9545942525,62.02898551
+"User, fixed top-k list",Pearson,40,20,,0.7255185289,0.9526632515,70.64579256,Not measured,Not measured,Not measured
+"User, fixed top-k list",Pearson,40,40,yes,0.682563203,0.8997653973,80.52837573,0.646182546,0.8571843323,81.01449275
+"User, per book",Raw cosine,5,5,,0.762964197,0.9663904736,100.0,Not measured,Not measured,Not measured
+"User, per book",Raw cosine,5,10,,0.7309185,0.9230166242,100.0,0.696988305,0.8964470007,100.0
+"User, per book",Raw cosine,5,20,,0.728596608,0.9094426482,100.0,Not measured,Not measured,Not measured
+"User, per book",Raw cosine,5,40,yes,0.7266799569,0.9051408224,100.0,0.6937971425,0.8784975452,100.0
+"User, per book",Mean-centered cosine,40,5,,0.6547624809,0.8474918004,100.0,Not measured,Not measured,Not measured
+"User, per book",Mean-centered cosine,40,10,,0.6233616678,0.8076472456,100.0,0.6221695812,0.8145690436,100.0
+"User, per book",Mean-centered cosine,40,20,,0.6226873391,0.7995920589,100.0,Not measured,Not measured,Not measured
+"User, per book",Mean-centered cosine,40,40,yes,0.6168464141,0.7935881852,100.0,0.6024616405,0.7836369621,100.0
+"User, per book",Pearson,40,5,,0.6520448783,0.8371127658,99.90215264,Not measured,Not measured,Not measured
+"User, per book",Pearson,40,10,,0.6314901829,0.8130064356,99.90215264,0.6254669078,0.815335295,99.92753623
+"User, per book",Pearson,40,20,,0.6238836412,0.7979778503,99.90215264,Not measured,Not measured,Not measured
+"User, per book",Pearson,40,40,yes,0.6154427541,0.7916295912,99.90215264,0.6158334843,0.794477276,99.92753623
+"Item, fixed list (supplementary k)",Adjusted cosine,40,5,,0.4946013751,0.8213432053,38.85869565,Not measured,Not measured,Not measured
+"Item, fixed top-10 (primary)",Adjusted cosine,40,10,fixed by assignment,0.5181036239,0.8343338903,44.11231884,0.5305356829,0.8573893168,44.13077573
+"Item, fixed list (supplementary k)",Adjusted cosine,40,20,,0.5849171459,0.8793427648,57.63888889,Not measured,Not measured,Not measured
+"Item, fixed list (supplementary k)",Adjusted cosine,40,40,,0.6402708716,0.9232496321,68.62922705,Not measured,Not measured,Not measured

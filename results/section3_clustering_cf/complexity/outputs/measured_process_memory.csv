@@ -1,0 +1,5 @@
+system,rss_before_run_mb,peak_rss_during_run_mb,run_increase_mb,process_high_water_mb,predictions_match_saved
+baseline,275.1796875,275.2070312,0.02734375,382.4140625,
+global,277.6445312,312.2929688,34.6484375,382.4140625,True
+strict,278.7929688,375.9414062,97.1484375,382.4140625,True
+relaxed,277.3789062,1018.035156,740.65625,1018.097656,True

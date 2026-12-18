@@ -1,0 +1,4 @@
+system,training_rows_read_by_similarity_step,training_rows_in_train,target_users
+global,229496760,3824946,60
+strict K=5,53744875,3824946,60
+relaxed L=10,229496760,3824946,60

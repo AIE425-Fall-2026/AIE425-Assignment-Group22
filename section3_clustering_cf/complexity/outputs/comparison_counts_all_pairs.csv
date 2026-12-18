@@ -1,0 +1,7 @@
+population,K,m,sum_of_cluster_sizes,C_global,C_cluster,reduction_percent,factor,note
+all-pairs (all training users),5,53424,53424,1427035176,325710354,77.17573053,4.381301234,defined
+all-pairs (all training users),10,53424,53424,1427035176,168127286,88.21842034,8.487826158,defined
+all-pairs (all training users),15,53424,53424,1427035176,115343915,91.91723393,12.37200225,defined
+all-pairs (all training users),20,53424,53424,1427035176,88533734,93.79596695,16.11854726,defined
+all-pairs (all training users),30,53424,53424,1427035176,60831749,95.73719345,23.45872344,defined
+all-pairs (all training users),50,53424,53424,1427035176,37469935,97.37428091,38.08480522,defined

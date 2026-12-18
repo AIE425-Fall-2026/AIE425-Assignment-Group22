@@ -1,0 +1,19 @@
+split,group,method,requested,successful,failed,coverage_percent,mae,rmse,common_pairs,common_mae,common_rmse
+validation,frequent,user-based (per book),500,498,2,99.6,0.6663390335,0.8469695246,229,0.6061798552,0.775353412
+validation,frequent,item-based (primary: fixed top-10),500,231,269,46.2,0.4646455097,0.7991626101,229,0.468703549,0.8026448166
+validation,frequent,"user-based (fixed list, reference)",500,445,55,89,0.7557322147,0.9842491514,,,
+validation,infrequent,user-based (per book),232,229,3,98.70689655,0.6667243917,0.8697652361,175,0.6850436495,0.9027743874
+validation,infrequent,item-based (primary: fixed top-10),232,178,54,76.72413793,0.7083877853,1.109353768,175,0.7205315759,1.118822108
+validation,infrequent,"user-based (fixed list, reference)",232,57,175,24.56896552,0.7292560938,1.067924868,,,
+validation,all,user-based (per book),732,727,5,99.31693989,0.6664604187,0.8542156498,404,0.6403411523,0.83294461
+validation,all,item-based (primary: fixed top-10),732,409,323,55.87431694,0.570724055,0.9467344103,404,0.5777874716,0.9525749
+validation,all,"user-based (fixed list, reference)",732,502,230,68.57923497,0.752725962,0.9941046997,,,
+test,frequent,user-based (per book),500,497,3,99.4,0.6452812909,0.8195107622,258,0.6146759056,0.7887636275
+test,frequent,item-based (primary: fixed top-10),500,260,240,52,0.5319680401,0.855421041,258,0.5360918233,0.8587302256
+test,frequent,"user-based (fixed list, reference)",500,457,43,91.4,0.7136035886,0.9393344607,,,
+test,infrequent,user-based (per book),262,258,4,98.47328244,0.5909432187,0.7593631547,200,0.5857645939,0.7591636518
+test,infrequent,item-based (primary: fixed top-10),262,203,59,77.48091603,0.6560403423,0.939470722,200,0.6658809474,0.9464905262
+test,infrequent,"user-based (fixed list, reference)",262,66,196,25.19083969,0.6194988572,0.8147570552,,,
+test,all,user-based (per book),762,755,7,99.08136483,0.6267127841,0.7994661385,458,0.6020508787,0.7759767609
+test,all,item-based (primary: fixed top-10),762,463,299,60.76115486,0.5863669112,0.8932463231,458,0.5927682967,0.8981088867
+test,all,"user-based (fixed list, reference)",762,523,239,68.6351706,0.7017280393,0.9245393825,,,

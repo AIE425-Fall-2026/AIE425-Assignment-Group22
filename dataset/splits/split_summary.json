@@ -1,0 +1,36 @@
+{
+  "total_cleaned_observations": 5976479,
+  "train_observations": 3824946,
+  "validation_observations": 956237,
+  "test_observations": 1195296,
+  "train_percent": 63.999990629934445,
+  "validation_percent": 16.00000602361357,
+  "test_percent": 20.000003346451983,
+  "validation_percent_of_non_test": 20.000008366130306,
+  "train_unique_users": 53424,
+  "train_unique_items": 10000,
+  "validation_unique_users": 53423,
+  "validation_unique_items": 10000,
+  "test_unique_users": 53420,
+  "test_unique_items": 9999,
+  "test_users_absent_from_train": 0,
+  "test_items_absent_from_train": 0,
+  "validation_users_absent_from_train": 0,
+  "validation_items_absent_from_train": 0,
+  "random_seed": 425,
+  "protected_training_rows": 56357,
+  "procedure": [
+    "Clean ratings with load_clean_ratings() and sort by (user_id, book_id).",
+    "Shuffle all rows once with numpy.random.default_rng(425).",
+    "Protect the first shuffled row of every user and of every book; protected rows stay in train.",
+    "Test = first round(0.20 x N) unprotected rows in shuffled order.",
+    "Validation = next round(0.20 x (N - test)) unprotected rows.",
+    "Train = all other rows."
+  ],
+  "numpy_version": "2.5.4",
+  "sha256": {
+    "train": "48b0238201f2184eaf529e4a214351c54a1d96c1ff646846c28663e255fb762a",
+    "validation": "5334066ebd96da4df580a49ea1ada0c24c09b14ee97ba4731b81e4c347abd741",
+    "test": "9ea9d61f337e91823ad9cde8e479ff45b7cd4022023fdd70565190a101abdcfc"
+  }
+}

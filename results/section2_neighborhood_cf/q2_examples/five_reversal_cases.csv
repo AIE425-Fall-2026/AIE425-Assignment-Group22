@@ -1,0 +1,6 @@
+target_id,method_a,method_b,shared_neighbors,replaced,same_position,first_neighbor_a,first_neighbor_b
+17469,raw_cosine,pearson,0,10,0,11572,4452
+26622,raw_cosine,pearson,0,10,0,41977,16637
+51820,raw_cosine,pearson,0,10,0,48421,36060
+52785,raw_cosine,pearson,0,10,0,42156,15881
+4562,raw_cosine,pearson,1,9,0,24618,4075

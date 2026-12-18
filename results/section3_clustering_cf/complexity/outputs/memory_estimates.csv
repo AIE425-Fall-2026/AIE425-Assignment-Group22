@@ -1,0 +1,19 @@
+scenario,K,structure,formula,stored_values,diagonal_included,bytes,MB_decimal,GB_decimal,MiB_binary,GiB_binary
+global user-user,,dense square matrix,m^2 x 8 B,2854123776,True,22832990208,22832.99021,22.83299021,21775.23633,21.26487923
+global user-user,,"symmetric, unique off-diagonal pairs",m(m-1)/2 x 8 B,1427035176,False,11416281408,11416.28141,11.41628141,10887.41437,10.63224059
+cluster-restricted user-user,5,cluster-wise dense squares,sum_c m_c^2 x 8 B,651474132,True,5211793056,5211.793056,5.211793056,4970.35318,4.853860527
+cluster-restricted user-user,5,"cluster-wise symmetric, unique off-diagonal pairs",sum_c m_c(m_c-1)/2 x 8 B,325710354,False,2605682832,2605.682832,2.605682832,2484.972794,2.426731244
+cluster-restricted user-user,10,cluster-wise dense squares,sum_c m_c^2 x 8 B,336307996,True,2690463968,2690.463968,2.690463968,2565.826385,2.50568983
+cluster-restricted user-user,10,"cluster-wise symmetric, unique off-diagonal pairs",sum_c m_c(m_c-1)/2 x 8 B,168127286,False,1345018288,1345.018288,1.345018288,1282.709396,1.252645895
+cluster-restricted user-user,15,cluster-wise dense squares,sum_c m_c^2 x 8 B,230741254,True,1845930032,1845.930032,1.845930032,1760.416061,1.71915631
+cluster-restricted user-user,15,"cluster-wise symmetric, unique off-diagonal pairs",sum_c m_c(m_c-1)/2 x 8 B,115343915,False,922751320,922.75132,0.92275132,880.0042343,0.8593791351
+cluster-restricted user-user,20,cluster-wise dense squares,sum_c m_c^2 x 8 B,177120892,True,1416967136,1416.967136,1.416967136,1351.325165,1.319653481
+cluster-restricted user-user,20,"cluster-wise symmetric, unique off-diagonal pairs",sum_c m_c(m_c-1)/2 x 8 B,88533734,False,708269872,708.269872,0.708269872,675.458786,0.6596277207
+cluster-restricted user-user,30,cluster-wise dense squares,sum_c m_c^2 x 8 B,121716922,True,973735376,973.735376,0.973735376,928.6264191,0.9068617374
+cluster-restricted user-user,30,"cluster-wise symmetric, unique off-diagonal pairs",sum_c m_c(m_c-1)/2 x 8 B,60831749,False,486653992,486.653992,0.486653992,464.1094131,0.4532318488
+cluster-restricted user-user,50,cluster-wise dense squares,sum_c m_c^2 x 8 B,74993294,True,599946352,599.946352,0.599946352,572.1534271,0.5587435812
+cluster-restricted user-user,50,"cluster-wise symmetric, unique off-diagonal pairs",sum_c m_c(m_c-1)/2 x 8 B,37469935,False,299759480,299.75948,0.29975948,285.8729172,0.2791727707
+global item-item (reference),,dense square matrix,n^2 x 8 B,100000000,True,800000000,800,0.8,762.9394531,0.7450580597
+global item-item (reference),,"symmetric, unique off-diagonal pairs",n(n-1)/2 x 8 B,49995000,False,399960000,399.96,0.39996,381.4315796,0.3724917769
+"as implemented: target rows only, global",,60 target rows x up to (m-1) candidates,60 x (m-1) x 8 B,3205380,False,25643040,25.64304,0.02564304,24.45510864,0.02388194203
+"as implemented: target rows only, strict K=5",5,60 target rows x cluster-mates,sum_targets (m_c-1) x 8 B,731167,False,5849336,5.849336,0.005849336,5.578361511,0.005447618663

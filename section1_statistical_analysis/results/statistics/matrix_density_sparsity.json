@@ -1,0 +1,9 @@
+{
+  "m_users": 53424,
+  "n_items": 10000,
+  "observed_ratings": 5976479,
+  "possible_ratings": 534240000,
+  "density_percent": 1.1186880428271937,
+  "sparsity_percent": 98.8813119571728,
+  "sum_percent": 99.99999999999999
+}

@@ -1,0 +1,13 @@
+method,beta,predictions lost,predictions gained
+raw_cosine,5,6,8
+raw_cosine,10,95,182
+raw_cosine,20,81,279
+raw_cosine,40,72,294
+mean_centered_cosine,5,41,91
+mean_centered_cosine,10,81,229
+mean_centered_cosine,20,61,304
+mean_centered_cosine,40,64,301
+pearson,5,1,0
+pearson,10,96,176
+pearson,20,95,248
+pearson,40,91,247

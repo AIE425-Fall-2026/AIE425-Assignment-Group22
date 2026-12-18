@@ -1,0 +1,6 @@
+target_user_id,candidate_user_id,corated,mean_abs_diff,target_total,candidate_total,raw_cosine,cosine_is_exactly_1,jaccard,relative_overlap_target,relative_overlap_candidate,overlap_group
+8723,12944,59,1.135593,85,133,0.917428,False,0.371069,0.694118,0.443609,high
+46702,35645,59,0.830508,135,157,0.963096,False,0.253219,0.437037,0.375796,high
+42727,11911,45,0.555556,121,170,0.986551,False,0.182927,0.371901,0.264706,high
+42079,12193,33,0.848485,114,174,0.976879,False,0.129412,0.289474,0.189655,high
+3324,46398,32,1.218750,90,157,0.956417,False,0.148837,0.355556,0.203822,high

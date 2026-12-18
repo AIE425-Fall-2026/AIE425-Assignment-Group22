@@ -1,0 +1,8 @@
+similarity,CF type,neighborhood,centering,overlap evidence,discounting,beta,k,val MAE,val RMSE,test MAE,test RMSE,test cov %,stability (beta effect),runtime
+Raw cosine,User-based,"User, fixed top-k list",none,median 3 common books (candidate pairs),DS applied,20,40,0.8067265951,1.019151587,0.7656368854,0.9847123455,82.17391304,99.5% replaced,Not measured
+Mean-centered cosine,User-based,"User, fixed top-k list",user's overall mean,median 3 common books (candidate pairs),DS applied,40,40,0.6948925643,0.9112513833,0.6544965208,0.8667537129,81.88405797,92.5% replaced,Not measured
+Pearson,User-based,"User, fixed top-k list",user means over common books,median 3 common books (candidate pairs),DS applied,40,40,0.682563203,0.8997653973,0.646182546,0.8571843323,81.01449275,95.7% replaced,120 ms per user (timed in Part 2 run)
+Raw cosine,User-based,"User, per book",none,median 3 common books (candidate pairs),DS applied,5,40,0.7266799569,0.9051408224,0.6937971425,0.8784975452,100.0,Not measured,Not measured
+Mean-centered cosine,User-based,"User, per book",user's overall mean,median 3 common books (candidate pairs),DS applied,40,40,0.6168464141,0.7935881852,0.6024616405,0.7836369621,100.0,Not measured,Not measured
+Pearson,User-based,"User, per book",user means over common books,median 3 common books (candidate pairs),DS applied,40,40,0.6154427541,0.7916295912,0.6158334843,0.794477276,99.92753623,Not measured,120 ms per user (timed in Part 2 run)
+Adjusted cosine,Item-based,"Item, fixed top-10 (primary)",user's training mean,median 35 common raters (retained top-10),DS applied,40,10,0.5181036239,0.8343338903,0.5305356829,0.8573893168,44.13077573,98.0% replaced,5.4 ms per book (similarities only)
